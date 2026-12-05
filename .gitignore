@@ -1,0 +1,8 @@
+hf_cache/
+sdqa_dataset/
+hf_home/
+voicebench/
+__pycache__/
+*.parquet
+*.arrow
+*.wav
