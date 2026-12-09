@@ -1,0 +1,11 @@
+### Question
+{prompt}
+
+### Reference answer
+{reference}
+
+### Candidate answer
+{response}
+
+Is the candidate answer correct based on the question and reference answer? 
+Please only output a single "Yes" or "No". Do not output anything else.

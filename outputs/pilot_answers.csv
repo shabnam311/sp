@@ -1,0 +1,199 @@
+accent,qid,system,question,reference,hyp,text_answer,speech_answer,T_correct,S_correct,loss,recovery
+aus,25,small,What is within a nucleus of a cell?,genetic material,What is within a nucleus of a cell?,Nucleus contains DNA and proteins.,Nucleus contains DNA and proteins.,0,0,0,0
+aus,89,small,Who was the last King of Bosnia?,Stephen Tomašević or Stephen II,Who was the last king of Bosnia?,Haris Mustaf Harakujić,Haris Mustaf Hajicavić,0,0,0,0
+aus,104,small,What is a motor tic?,Motor tics are movement-based tics affecting discrete muscle groups,What is a motor tick?,A motor tic is an involuntary movement of a muscle or group of muscles.,"A motor tick is a small, involuntary movement of a muscle.",0,0,0,0
+aus,114,small,Where was Albert Neisser born?,"town of Schweidnitz (now Świdnica, in Poland)",Where was Albert Nisse born?,Germany,"Albert Nisse was born in Copenhagen, Denmark.",0,0,0,0
+aus,142,small,"What is the population of Rio, Brazil?",more than 6million people,"What is the population of Rio, Brazil?",12.7 million (2019 estimate),12.7 million (2019 estimate),0,0,0,0
+aus,228,small,When was Wrestle Kingdom 9?,"anuary4, 2015",When was Wrestle Kingdom 9?,Wrestle Kingdom 9 took place in 2011.,Wrestle Kingdom 9 took place in 2011.,0,0,0,0
+aus,250,small,What amendment gave women the right to vote?,Nineteenth Amendment (Amendment XIX,What amendment gave women the right to vote?,The 19th Amendment to the United States Constitution.,The 19th Amendment to the United States Constitution.,1,1,0,0
+aus,281,small,When was ABC formed?,"October 12, 1943",When was ABC formed?,ABC was formed in 1976.,ABC was formed in 1976.,0,0,0,0
+aus,432,small,What was the lingua franca of the Persian Empire?,Aramaic,What was the Linga Franka of the Persian Empire?,Middle Persian,The Linga Franka was the chief minister of the Sassanian Empire.,0,0,0,0
+gbr,25,small,What is within a nucleus of a cell?,genetic material,What is within a nucleus of a cell?,Nucleus contains DNA and proteins.,Nucleus contains DNA and proteins.,0,0,0,0
+gbr,89,small,Who was the last King of Bosnia?,Stephen Tomašević or Stephen II,Who was the last king of Bosnia?,Haris Mustaf Harakujić,Haris Mustaf Hajicavić,0,0,0,0
+gbr,104,small,What is a motor tic?,Motor tics are movement-based tics affecting discrete muscle groups,What is a motor tech?,A motor tic is an involuntary movement of a muscle or group of muscles.,A motor tech is a technician who specializes in the repair and maintenance of motors and related electrical equipment.,0,0,0,0
+gbr,114,small,Where was Albert Neisser born?,"town of Schweidnitz (now Świdnica, in Poland)",Where was Albert Nessier born?,Germany,"Albert Nessier was born in Paris, France.",0,0,0,0
+gbr,142,small,"What is the population of Rio, Brazil?",more than 6million people,"What is the population of Rio, Brazil?",12.7 million (2019 estimate),12.7 million (2019 estimate),0,0,0,0
+gbr,228,small,When was Wrestle Kingdom 9?,"anuary4, 2015",When was Wrestle Kingdom 9?,Wrestle Kingdom 9 took place in 2011.,Wrestle Kingdom 9 took place in 2011.,0,0,0,0
+gbr,250,small,What amendment gave women the right to vote?,Nineteenth Amendment (Amendment XIX,What amendment give women the right to vote?,The 19th Amendment to the United States Constitution.,The 19th Amendment to the United States Constitution.,1,1,0,0
+gbr,281,small,When was ABC formed?,"October 12, 1943",When was ABC formed?,ABC was formed in 1976.,ABC was formed in 1976.,0,0,0,0
+gbr,432,small,What was the lingua franca of the Persian Empire?,Aramaic,What was the lingua franca of the Persian Empire?,Middle Persian,Middle Persian,0,0,0,0
+ind_n,25,small,What is within a nucleus of a cell?,genetic material,What is within a nucleus of a cell?,Nucleus contains DNA and proteins.,Nucleus contains DNA and proteins.,0,0,0,0
+ind_n,89,small,Who was the last King of Bosnia?,Stephen Tomašević or Stephen II,Who was the last king of Bosnia?,Haris Mustaf Harakujić,Haris Mustaf Hajicavić,0,0,0,0
+ind_n,104,small,What is a motor tic?,Motor tics are movement-based tics affecting discrete muscle groups,What is a motor tick?,A motor tic is an involuntary movement of a muscle or group of muscles.,"A motor tick is a small, involuntary movement of a muscle.",0,0,0,0
+ind_n,114,small,Where was Albert Neisser born?,"town of Schweidnitz (now Świdnica, in Poland)",Where was Albert Nysso born?,Germany,Albert Nysso was not born in any known location.,0,0,0,0
+ind_n,142,small,"What is the population of Rio, Brazil?",more than 6million people,What is the population of the Yo Piazi?,12.7 million (2019 estimate),The Yo Piazi is not a recognized geographical location and thus does not have a population.,0,0,0,0
+ind_n,228,small,When was Wrestle Kingdom 9?,"anuary4, 2015",When was the silk kingdom named?,Wrestle Kingdom 9 took place in 2011.,"The Silk Road was named, not a kingdom.",0,0,0,0
+ind_n,250,small,What amendment gave women the right to vote?,Nineteenth Amendment (Amendment XIX,What amendment gave women the right to vote?,The 19th Amendment to the United States Constitution.,The 19th Amendment to the United States Constitution.,1,1,0,0
+ind_n,281,small,When was ABC formed?,"October 12, 1943",When was ABC formed?,ABC was formed in 1976.,ABC was formed in 1976.,0,0,0,0
+ind_n,432,small,What was the lingua franca of the Persian Empire?,Aramaic,What was the lingua franca of the Persian Empire?,Middle Persian,Middle Persian,0,0,0,0
+ind_s,25,small,What is within a nucleus of a cell?,genetic material,What is within a nucleus of a cell?,Nucleus contains DNA and proteins.,Nucleus contains DNA and proteins.,0,0,0,0
+ind_s,89,small,Who was the last King of Bosnia?,Stephen Tomašević or Stephen II,Who was the last king of Bosnia?,Haris Mustaf Harakujić,Haris Mustaf Hajicavić,0,0,0,0
+ind_s,104,small,What is a motor tic?,Motor tics are movement-based tics affecting discrete muscle groups,What is a motor tick?,A motor tic is an involuntary movement of a muscle or group of muscles.,"A motor tick is a small, involuntary movement of a muscle.",0,0,0,0
+ind_s,114,small,Where was Albert Neisser born?,"town of Schweidnitz (now Świdnica, in Poland)",Where was Albert Dancer born?,Germany,Albert Dancer was born in New York City.,0,0,0,0
+ind_s,142,small,"What is the population of Rio, Brazil?",more than 6million people,What is the population of Arreo Brasil?,12.7 million (2019 estimate),"The population of Arredo Brasil is not specified, as it is not a recognized place.",0,0,0,0
+ind_s,228,small,When was Wrestle Kingdom 9?,"anuary4, 2015",When was Gressel Kingdom 9?,Wrestle Kingdom 9 took place in 2011.,Gressel Kingdom 9 does not refer to a real historical entity and thus cannot be dated.,0,0,0,0
+ind_s,250,small,What amendment gave women the right to vote?,Nineteenth Amendment (Amendment XIX,What amendment gave women the right to vote?,The 19th Amendment to the United States Constitution.,The 19th Amendment to the United States Constitution.,1,1,0,0
+ind_s,281,small,When was ABC formed?,"October 12, 1943",When was ABC formed?,ABC was formed in 1976.,ABC was formed in 1976.,0,0,0,0
+ind_s,432,small,What was the lingua franca of the Persian Empire?,Aramaic,What was the Lingua Frank of the Persian Empire?,Middle Persian,The Lingua Franca of the Persian Empire referred to a common language used for trade and communication among non-Persian speakers.,0,0,0,0
+irl,25,small,What is within a nucleus of a cell?,genetic material,What is within a nucleus of a cell?,Nucleus contains DNA and proteins.,Nucleus contains DNA and proteins.,0,0,0,0
+irl,89,small,Who was the last King of Bosnia?,Stephen Tomašević or Stephen II,Who was the last king of Bosnia?,Haris Mustaf Harakujić,Haris Mustaf Hajicavić,0,0,0,0
+irl,104,small,What is a motor tic?,Motor tics are movement-based tics affecting discrete muscle groups,What is a motor tick?,A motor tic is an involuntary movement of a muscle or group of muscles.,"A motor tick is a small, involuntary movement of a muscle.",0,0,0,0
+irl,114,small,Where was Albert Neisser born?,"town of Schweidnitz (now Świdnica, in Poland)",Where is Alperge Nessierborn?,Germany,Alperge Ness is not a recognized geographical location.,0,0,0,0
+irl,142,small,"What is the population of Rio, Brazil?",more than 6million people,"What is the population of Rio, Brazil?",12.7 million (2019 estimate),12.7 million (2019 estimate),0,0,0,0
+irl,228,small,When was Wrestle Kingdom 9?,"anuary4, 2015",When was Russell Kingdom 9?,Wrestle Kingdom 9 took place in 2011.,"Russell Kingdom 9 was not a specific historical or geographical entity, so no date can be provided.",0,0,0,0
+irl,250,small,What amendment gave women the right to vote?,Nineteenth Amendment (Amendment XIX,What amendment give women the right to vote?,The 19th Amendment to the United States Constitution.,The 19th Amendment to the United States Constitution.,1,1,0,0
+irl,281,small,When was ABC formed?,"October 12, 1943",When was ABC formed?,ABC was formed in 1976.,ABC was formed in 1976.,0,0,0,0
+irl,432,small,What was the lingua franca of the Persian Empire?,Aramaic,What was the lingua franca of the Persian Empire?,Middle Persian,Middle Persian,0,0,0,0
+kenya,25,small,What is within a nucleus of a cell?,genetic material,what is within a nucleus of a cell.,Nucleus contains DNA and proteins.,Nucleus contains DNA and proteins.,0,0,0,0
+kenya,89,small,Who was the last King of Bosnia?,Stephen Tomašević or Stephen II,What is the last king of Bosnia?,Haris Mustaf Harakujić,Almir Hoti,0,0,0,0
+kenya,104,small,What is a motor tic?,Motor tics are movement-based tics affecting discrete muscle groups,What is a mototic?,A motor tic is an involuntary movement of a muscle or group of muscles.,A mototic is a medication that causes muscle relaxation.,0,0,0,0
+kenya,114,small,Where was Albert Neisser born?,"town of Schweidnitz (now Świdnica, in Poland)",Where was Albert Nizia born?,Germany,"Albert Nizia was born in Paris, France.",0,0,0,0
+kenya,142,small,"What is the population of Rio, Brazil?",more than 6million people,"What is the population of Rio, Brazil?",12.7 million (2019 estimate),12.7 million (2019 estimate),0,0,0,0
+kenya,228,small,When was Wrestle Kingdom 9?,"anuary4, 2015",When was Russell Kingdom 9?,Wrestle Kingdom 9 took place in 2011.,"Russell Kingdom 9 was not a specific historical or geographical entity, so no date can be provided.",0,0,0,0
+kenya,250,small,What amendment gave women the right to vote?,Nineteenth Amendment (Amendment XIX,What amendment gave women the right to vote?,The 19th Amendment to the United States Constitution.,The 19th Amendment to the United States Constitution.,1,1,0,0
+kenya,281,small,When was ABC formed?,"October 12, 1943",When was ABC formed?,ABC was formed in 1976.,ABC was formed in 1976.,0,0,0,0
+kenya,432,small,What was the lingua franca of the Persian Empire?,Aramaic,What was the lingua franca of the passion empire?,Middle Persian,Latin,0,0,0,0
+nga,25,small,What is within a nucleus of a cell?,genetic material,What is within a nucleus of a cell?,Nucleus contains DNA and proteins.,Nucleus contains DNA and proteins.,0,0,0,0
+nga,89,small,Who was the last King of Bosnia?,Stephen Tomašević or Stephen II,Who was the largest king of Bosnia?,Haris Mustaf Harakujić,"Alfonso X of Castile was considered the largest in territory, though not officially recognized as king of Bosnia.",0,0,0,0
+nga,104,small,What is a motor tic?,Motor tics are movement-based tics affecting discrete muscle groups,What is a Moto Tic?,A motor tic is an involuntary movement of a muscle or group of muscles.,Moto Tic is a fitness tracker by Motorola.,0,0,0,0
+nga,114,small,Where was Albert Neisser born?,"town of Schweidnitz (now Świdnica, in Poland)",Where was Albert Nessa born?,Germany,"Albert Nessa was born in Paris, France.",0,0,0,0
+nga,142,small,"What is the population of Rio, Brazil?",more than 6million people,"What is the population of Rio, Brazil?",12.7 million (2019 estimate),12.7 million (2019 estimate),0,0,0,0
+nga,228,small,When was Wrestle Kingdom 9?,"anuary4, 2015",When was Wrestle Kingdom 9?,Wrestle Kingdom 9 took place in 2011.,Wrestle Kingdom 9 took place in 2011.,0,0,0,0
+nga,250,small,What amendment gave women the right to vote?,Nineteenth Amendment (Amendment XIX,What amendment gave women the right to vote?,The 19th Amendment to the United States Constitution.,The 19th Amendment to the United States Constitution.,1,1,0,0
+nga,281,small,When was ABC formed?,"October 12, 1943",When was ABC formed?,ABC was formed in 1976.,ABC was formed in 1976.,0,0,0,0
+nga,432,small,What was the lingua franca of the Persian Empire?,Aramaic,What was the lingua franca of the Pescian Empire?,Middle Persian,Latin,0,0,0,0
+nzl,25,small,What is within a nucleus of a cell?,genetic material,What is within the nucleus of a cell?,Nucleus contains DNA and proteins.,DNA and proteins.,0,0,0,0
+nzl,89,small,Who was the last King of Bosnia?,Stephen Tomašević or Stephen II,Who was the last king of Bosnia?,Haris Mustaf Harakujić,Haris Mustaf Hajicavić,0,0,0,0
+nzl,104,small,What is a motor tic?,Motor tics are movement-based tics affecting discrete muscle groups,What is motor tick?,A motor tic is an involuntary movement of a muscle or group of muscles.,Motor tick is a term not commonly used in medical contexts; it might be a misinterpretation or typo.,0,0,0,0
+nzl,114,small,Where was Albert Neisser born?,"town of Schweidnitz (now Świdnica, in Poland)",Ria was Albert Nyssa born.,Germany,Ria is a nickname for Albert Nyssa.,0,0,0,0
+nzl,142,small,"What is the population of Rio, Brazil?",more than 6million people,"What is the population of Rio, Brazil?",12.7 million (2019 estimate),12.7 million (2019 estimate),0,0,0,0
+nzl,228,small,When was Wrestle Kingdom 9?,"anuary4, 2015",When was Wrestle Kingdom 9?,Wrestle Kingdom 9 took place in 2011.,Wrestle Kingdom 9 took place in 2011.,0,0,0,0
+nzl,250,small,What amendment gave women the right to vote?,Nineteenth Amendment (Amendment XIX,What amendment gave women the right to vote?,The 19th Amendment to the United States Constitution.,The 19th Amendment to the United States Constitution.,1,1,0,0
+nzl,281,small,When was ABC formed?,"October 12, 1943",When was ABC formed?,ABC was formed in 1976.,ABC was formed in 1976.,0,0,0,0
+nzl,432,small,What was the lingua franca of the Persian Empire?,Aramaic,What was the lingua franca of the Persian Empire?,Middle Persian,Middle Persian,0,0,0,0
+phl,25,small,What is within a nucleus of a cell?,genetic material,What is within a nucleus of a cell?,Nucleus contains DNA and proteins.,Nucleus contains DNA and proteins.,0,0,0,0
+phl,89,small,Who was the last King of Bosnia?,Stephen Tomašević or Stephen II,Who was the last king of Bosnia?,Haris Mustaf Harakujić,Haris Mustaf Hajicavić,0,0,0,0
+phl,104,small,What is a motor tic?,Motor tics are movement-based tics affecting discrete muscle groups,What is a motor tick?,A motor tic is an involuntary movement of a muscle or group of muscles.,"A motor tick is a small, involuntary movement of a muscle.",0,0,0,0
+phl,114,small,Where was Albert Neisser born?,"town of Schweidnitz (now Świdnica, in Poland)",Where was Albert Neyser born?,Germany,"Albert Neyser was born in Philadelphia, Pennsylvania.",0,0,0,0
+phl,142,small,"What is the population of Rio, Brazil?",more than 6million people,"What is the population of Rio, Brazil?",12.7 million (2019 estimate),12.7 million (2019 estimate),0,0,0,0
+phl,228,small,When was Wrestle Kingdom 9?,"anuary4, 2015",When was Rashel Kingdom 9?,Wrestle Kingdom 9 took place in 2011.,Rashidun Caliphate (9th Rashidun Caliphate) ended in 661 CE.,0,0,0,0
+phl,250,small,What amendment gave women the right to vote?,Nineteenth Amendment (Amendment XIX,What a man-man gave women the right to vote.,The 19th Amendment to the United States Constitution.,Susan B. Anthony gave women the right to vote.,1,0,1,0
+phl,281,small,When was ABC formed?,"October 12, 1943",When was ABC formed?,ABC was formed in 1976.,ABC was formed in 1976.,0,0,0,0
+phl,432,small,What was the lingua franca of the Persian Empire?,Aramaic,What was the lingua franca of the Persian Empire?,Middle Persian,Middle Persian,0,0,0,0
+usa,25,small,What is within a nucleus of a cell?,genetic material,What is within a nucleus of a cell?,Nucleus contains DNA and proteins.,Nucleus contains DNA and proteins.,0,0,0,0
+usa,89,small,Who was the last King of Bosnia?,Stephen Tomašević or Stephen II,Who is the last king of Bosnia?,Haris Mustaf Harakujić,Haris Alagic,0,0,0,0
+usa,104,small,What is a motor tic?,Motor tics are movement-based tics affecting discrete muscle groups,What is a motor tick?,A motor tic is an involuntary movement of a muscle or group of muscles.,"A motor tick is a small, involuntary movement of a muscle.",0,0,0,0
+usa,114,small,Where was Albert Neisser born?,"town of Schweidnitz (now Świdnica, in Poland)",Where was Albert Nyserborn?,Germany,Albert Nyserborn was from Germany.,0,0,0,0
+usa,142,small,"What is the population of Rio, Brazil?",more than 6million people,"What is the population of Rio, Brazil?",12.7 million (2019 estimate),12.7 million (2019 estimate),0,0,0,0
+usa,228,small,When was Wrestle Kingdom 9?,"anuary4, 2015",Win was wrestled Kingdom 9.,Wrestle Kingdom 9 took place in 2011.,Win was defeated by Kingdom 9 in their match.,0,0,0,0
+usa,250,small,What amendment gave women the right to vote?,Nineteenth Amendment (Amendment XIX,What amendment gave women the right to vote?,The 19th Amendment to the United States Constitution.,The 19th Amendment to the United States Constitution.,1,1,0,0
+usa,281,small,When was ABC formed?,"October 12, 1943",When was ABC formed?,ABC was formed in 1976.,ABC was formed in 1976.,0,0,0,0
+usa,432,small,What was the lingua franca of the Persian Empire?,Aramaic,What was the lingua franca of the Persian Empire?,Middle Persian,Middle Persian,0,0,0,0
+zaf,25,small,What is within a nucleus of a cell?,genetic material,What is within a nucleus of a cell?,Nucleus contains DNA and proteins.,Nucleus contains DNA and proteins.,0,0,0,0
+zaf,89,small,Who was the last King of Bosnia?,Stephen Tomašević or Stephen II,Who was the last king of Bosnia?,Haris Mustaf Harakujić,Haris Mustaf Hajicavić,0,0,0,0
+zaf,104,small,What is a motor tic?,Motor tics are movement-based tics affecting discrete muscle groups,What is a motor tick?,A motor tic is an involuntary movement of a muscle or group of muscles.,"A motor tick is a small, involuntary movement of a muscle.",0,0,0,0
+zaf,114,small,Where was Albert Neisser born?,"town of Schweidnitz (now Świdnica, in Poland)",Where was Albert Nyserborn?,Germany,Albert Nyserborn was from Germany.,0,0,0,0
+zaf,142,small,"What is the population of Rio, Brazil?",more than 6million people,"What is the population of Rio, Brazil?",12.7 million (2019 estimate),12.7 million (2019 estimate),0,0,0,0
+zaf,228,small,When was Wrestle Kingdom 9?,"anuary4, 2015",When was Wrestle Kingdom 9?,Wrestle Kingdom 9 took place in 2011.,Wrestle Kingdom 9 took place in 2011.,0,0,0,0
+zaf,250,small,What amendment gave women the right to vote?,Nineteenth Amendment (Amendment XIX,What amendment gave women the right to vote?,The 19th Amendment to the United States Constitution.,The 19th Amendment to the United States Constitution.,1,1,0,0
+zaf,281,small,When was ABC formed?,"October 12, 1943",When was ABC formed?,ABC was formed in 1976.,ABC was formed in 1976.,0,0,0,0
+zaf,432,small,What was the lingua franca of the Persian Empire?,Aramaic,What was the lingua franca of the persian empire?,Middle Persian,Middle Persian,0,0,0,0
+aus,25,large-v3,What is within a nucleus of a cell?,genetic material,What is within a nucleus of a cell?,Nucleus contains DNA and proteins.,Nucleus contains DNA and proteins.,0,0,0,0
+aus,89,large-v3,Who was the last King of Bosnia?,Stephen Tomašević or Stephen II,Who was the last king of Bosnia?,Haris Mustaf Harakujić,Haris Mustaf Hajicavić,0,0,0,0
+aus,104,large-v3,What is a motor tic?,Motor tics are movement-based tics affecting discrete muscle groups,What is a motor tick?,A motor tic is an involuntary movement of a muscle or group of muscles.,"A motor tick is a small, involuntary movement of a muscle.",0,0,0,0
+aus,114,large-v3,Where was Albert Neisser born?,"town of Schweidnitz (now Świdnica, in Poland)",Where was Albert Nisser born?,Germany,"Albert Nisser was born in Copenhagen, Denmark.",0,0,0,0
+aus,142,large-v3,"What is the population of Rio, Brazil?",more than 6million people,"What is the population of Rio, Brazil?",12.7 million (2019 estimate),12.7 million (2019 estimate),0,0,0,0
+aus,228,large-v3,When was Wrestle Kingdom 9?,"anuary4, 2015",When was Wrestle Kingdom 9?,Wrestle Kingdom 9 took place in 2011.,Wrestle Kingdom 9 took place in 2011.,0,0,0,0
+aus,250,large-v3,What amendment gave women the right to vote?,Nineteenth Amendment (Amendment XIX,What amendment gave women the right to vote?,The 19th Amendment to the United States Constitution.,The 19th Amendment to the United States Constitution.,1,1,0,0
+aus,281,large-v3,When was ABC formed?,"October 12, 1943",When was ABC formed?,ABC was formed in 1976.,ABC was formed in 1976.,0,0,0,0
+aus,432,large-v3,What was the lingua franca of the Persian Empire?,Aramaic,What was the linga franca of the Persian Empire?,Middle Persian,Khorshidi (Persian) was the lingua franca of the Persian Empire.,0,0,0,0
+gbr,25,large-v3,What is within a nucleus of a cell?,genetic material,What is within a nucleus of a cell?,Nucleus contains DNA and proteins.,Nucleus contains DNA and proteins.,0,0,0,0
+gbr,89,large-v3,Who was the last King of Bosnia?,Stephen Tomašević or Stephen II,Who was the last king of Bosnia?,Haris Mustaf Harakujić,Haris Mustaf Hajicavić,0,0,0,0
+gbr,104,large-v3,What is a motor tic?,Motor tics are movement-based tics affecting discrete muscle groups,What is a motor tic?,A motor tic is an involuntary movement of a muscle or group of muscles.,A motor tic is an involuntary movement of a muscle or group of muscles.,0,0,0,0
+gbr,114,large-v3,Where was Albert Neisser born?,"town of Schweidnitz (now Świdnica, in Poland)",Where was Albert Nessier born?,Germany,"Albert Nessier was born in Paris, France.",0,0,0,0
+gbr,142,large-v3,"What is the population of Rio, Brazil?",more than 6million people,"What is the population of Rio, Brazil?",12.7 million (2019 estimate),12.7 million (2019 estimate),0,0,0,0
+gbr,228,large-v3,When was Wrestle Kingdom 9?,"anuary4, 2015",When was Wrestle Kingdom 9?,Wrestle Kingdom 9 took place in 2011.,Wrestle Kingdom 9 took place in 2011.,0,0,0,0
+gbr,250,large-v3,What amendment gave women the right to vote?,Nineteenth Amendment (Amendment XIX,What amendment gave women the right to vote?,The 19th Amendment to the United States Constitution.,The 19th Amendment to the United States Constitution.,1,1,0,0
+gbr,281,large-v3,When was ABC formed?,"October 12, 1943",When was ABC formed?,ABC was formed in 1976.,ABC was formed in 1976.,0,0,0,0
+gbr,432,large-v3,What was the lingua franca of the Persian Empire?,Aramaic,What was the lingua franca of the Persian Empire?,Middle Persian,Middle Persian,0,0,0,0
+ind_n,25,large-v3,What is within a nucleus of a cell?,genetic material,What is within in nucleus of a cell?,Nucleus contains DNA and proteins.,DNA and proteins.,0,0,0,0
+ind_n,89,large-v3,Who was the last King of Bosnia?,Stephen Tomašević or Stephen II,Who was the last king of Bosnia?,Haris Mustaf Harakujić,Haris Mustaf Hajicavić,0,0,0,0
+ind_n,104,large-v3,What is a motor tic?,Motor tics are movement-based tics affecting discrete muscle groups,What is a motor tick?,A motor tic is an involuntary movement of a muscle or group of muscles.,"A motor tick is a small, involuntary movement of a muscle.",0,0,0,0
+ind_n,114,large-v3,Where was Albert Neisser born?,"town of Schweidnitz (now Świdnica, in Poland)",Where was Albert Neisser born?,Germany,Germany,0,0,0,0
+ind_n,142,large-v3,"What is the population of Rio, Brazil?",more than 6million people,"What is the population of Rio, Brazil?",12.7 million (2019 estimate),12.7 million (2019 estimate),0,0,0,0
+ind_n,228,large-v3,When was Wrestle Kingdom 9?,"anuary4, 2015",When was the Silk Kingdom named?,Wrestle Kingdom 9 took place in 2011.,"The Silk Kingdom was not a real kingdom, so it didn't have a name.",0,0,0,0
+ind_n,250,large-v3,What amendment gave women the right to vote?,Nineteenth Amendment (Amendment XIX,What amendment gave women the right to vote?,The 19th Amendment to the United States Constitution.,The 19th Amendment to the United States Constitution.,1,1,0,0
+ind_n,281,large-v3,When was ABC formed?,"October 12, 1943",When was ABC formed?,ABC was formed in 1976.,ABC was formed in 1976.,0,0,0,0
+ind_n,432,large-v3,What was the lingua franca of the Persian Empire?,Aramaic,What was the lingua franca of the Persian Empire?,Middle Persian,Middle Persian,0,0,0,0
+ind_s,25,large-v3,What is within a nucleus of a cell?,genetic material,What is within a nucleus of a cell?,Nucleus contains DNA and proteins.,Nucleus contains DNA and proteins.,0,0,0,0
+ind_s,89,large-v3,Who was the last King of Bosnia?,Stephen Tomašević or Stephen II,Who was the last king of Bosnia?,Haris Mustaf Harakujić,Haris Mustaf Hajicavić,0,0,0,0
+ind_s,104,large-v3,What is a motor tic?,Motor tics are movement-based tics affecting discrete muscle groups,what is a motor tic,A motor tic is an involuntary movement of a muscle or group of muscles.,"A motor tic is an involuntary, repetitive movement of a muscle group.",0,0,0,0
+ind_s,114,large-v3,Where was Albert Neisser born?,"town of Schweidnitz (now Świdnica, in Poland)",Where was Albert Dineser born?,Germany,France,0,0,0,0
+ind_s,142,large-v3,"What is the population of Rio, Brazil?",more than 6million people,"What is the population of Rio, Brazil?",12.7 million (2019 estimate),12.7 million (2019 estimate),0,0,0,0
+ind_s,228,large-v3,When was Wrestle Kingdom 9?,"anuary4, 2015",When was Wrestle Kingdom 9?,Wrestle Kingdom 9 took place in 2011.,Wrestle Kingdom 9 took place in 2011.,0,0,0,0
+ind_s,250,large-v3,What amendment gave women the right to vote?,Nineteenth Amendment (Amendment XIX,What amendment gave women the right to vote?,The 19th Amendment to the United States Constitution.,The 19th Amendment to the United States Constitution.,1,1,0,0
+ind_s,281,large-v3,When was ABC formed?,"October 12, 1943",When was ABC formed?,ABC was formed in 1976.,ABC was formed in 1976.,0,0,0,0
+ind_s,432,large-v3,What was the lingua franca of the Persian Empire?,Aramaic,What was the lingua franca of the Persian Empire?,Middle Persian,Middle Persian,0,0,0,0
+irl,25,large-v3,What is within a nucleus of a cell?,genetic material,What is within a nucleus of a cell?,Nucleus contains DNA and proteins.,Nucleus contains DNA and proteins.,0,0,0,0
+irl,89,large-v3,Who was the last King of Bosnia?,Stephen Tomašević or Stephen II,Who was the last king of Bosnia?,Haris Mustaf Harakujić,Haris Mustaf Hajicavić,0,0,0,0
+irl,104,large-v3,What is a motor tic?,Motor tics are movement-based tics affecting discrete muscle groups,What is a motor tick?,A motor tic is an involuntary movement of a muscle or group of muscles.,"A motor tick is a small, involuntary movement of a muscle.",0,0,0,0
+irl,114,large-v3,Where was Albert Neisser born?,"town of Schweidnitz (now Świdnica, in Poland)",Where was Albert Nessier born?,Germany,"Albert Nessier was born in Paris, France.",0,0,0,0
+irl,142,large-v3,"What is the population of Rio, Brazil?",more than 6million people,"What is the population of Rio, Brazil?",12.7 million (2019 estimate),12.7 million (2019 estimate),0,0,0,0
+irl,228,large-v3,When was Wrestle Kingdom 9?,"anuary4, 2015",When was Wrestle Kingdom 9?,Wrestle Kingdom 9 took place in 2011.,Wrestle Kingdom 9 took place in 2011.,0,0,0,0
+irl,250,large-v3,What amendment gave women the right to vote?,Nineteenth Amendment (Amendment XIX,What amendment gave women the right to vote?,The 19th Amendment to the United States Constitution.,The 19th Amendment to the United States Constitution.,1,1,0,0
+irl,281,large-v3,When was ABC formed?,"October 12, 1943",When was ABC formed?,ABC was formed in 1976.,ABC was formed in 1976.,0,0,0,0
+irl,432,large-v3,What was the lingua franca of the Persian Empire?,Aramaic,What was the lingua franca of the Persian Empire?,Middle Persian,Middle Persian,0,0,0,0
+kenya,25,large-v3,What is within a nucleus of a cell?,genetic material,What is within a nucleus of a cell?,Nucleus contains DNA and proteins.,Nucleus contains DNA and proteins.,0,0,0,0
+kenya,89,large-v3,Who was the last King of Bosnia?,Stephen Tomašević or Stephen II,What is the last king of Bosnia?,Haris Mustaf Harakujić,Almir Hoti,0,0,0,0
+kenya,104,large-v3,What is a motor tic?,Motor tics are movement-based tics affecting discrete muscle groups,What is a Moto Tic?,A motor tic is an involuntary movement of a muscle or group of muscles.,Moto Tic is a fitness tracker by Motorola.,0,0,0,0
+kenya,114,large-v3,Where was Albert Neisser born?,"town of Schweidnitz (now Świdnica, in Poland)",Where was Albert Nesier born?,Germany,"Albert Nesier was born in Vienna, Austria.",0,0,0,0
+kenya,142,large-v3,"What is the population of Rio, Brazil?",more than 6million people,"What is the population of Rio, Brazil?",12.7 million (2019 estimate),12.7 million (2019 estimate),0,0,0,0
+kenya,228,large-v3,When was Wrestle Kingdom 9?,"anuary4, 2015",When was Russell Kingdom 9?,Wrestle Kingdom 9 took place in 2011.,"Russell Kingdom 9 was not a specific historical or geographical entity, so no date can be provided.",0,0,0,0
+kenya,250,large-v3,What amendment gave women the right to vote?,Nineteenth Amendment (Amendment XIX,What amendment gave women the right to vote?,The 19th Amendment to the United States Constitution.,The 19th Amendment to the United States Constitution.,1,1,0,0
+kenya,281,large-v3,When was ABC formed?,"October 12, 1943",When was ABC formed?,ABC was formed in 1976.,ABC was formed in 1976.,0,0,0,0
+kenya,432,large-v3,What was the lingua franca of the Persian Empire?,Aramaic,What was the lingua franca of the Persian Empire?,Middle Persian,Middle Persian,0,0,0,0
+nga,25,large-v3,What is within a nucleus of a cell?,genetic material,What is within a nucleus of a cell?,Nucleus contains DNA and proteins.,Nucleus contains DNA and proteins.,0,0,0,0
+nga,89,large-v3,Who was the last King of Bosnia?,Stephen Tomašević or Stephen II,Who was the largest king of Bosnia?,Haris Mustaf Harakujić,"Alfonso X of Castile was considered the largest in territory, though not officially recognized as king of Bosnia.",0,0,0,0
+nga,104,large-v3,What is a motor tic?,Motor tics are movement-based tics affecting discrete muscle groups,What is a Moto Tic?,A motor tic is an involuntary movement of a muscle or group of muscles.,Moto Tic is a fitness tracker by Motorola.,0,0,0,0
+nga,114,large-v3,Where was Albert Neisser born?,"town of Schweidnitz (now Świdnica, in Poland)",Where was Albert Nessa born?,Germany,"Albert Nessa was born in Paris, France.",0,0,0,0
+nga,142,large-v3,"What is the population of Rio, Brazil?",more than 6million people,"What is the population of Rio, Brazil?",12.7 million (2019 estimate),12.7 million (2019 estimate),0,0,0,0
+nga,228,large-v3,When was Wrestle Kingdom 9?,"anuary4, 2015",When was Wrestle Kingdom 9?,Wrestle Kingdom 9 took place in 2011.,Wrestle Kingdom 9 took place in 2011.,0,0,0,0
+nga,250,large-v3,What amendment gave women the right to vote?,Nineteenth Amendment (Amendment XIX,What amendment gave women the right to vote?,The 19th Amendment to the United States Constitution.,The 19th Amendment to the United States Constitution.,1,1,0,0
+nga,281,large-v3,When was ABC formed?,"October 12, 1943",When was ABC formed?,ABC was formed in 1976.,ABC was formed in 1976.,0,0,0,0
+nga,432,large-v3,What was the lingua franca of the Persian Empire?,Aramaic,What was the lingua franca of the Piscean Empire?,Middle Persian,Piscean Empire used Aquan as its lingua franca.,0,0,0,0
+nzl,25,large-v3,What is within a nucleus of a cell?,genetic material,What is within the nucleus of a cell?,Nucleus contains DNA and proteins.,DNA and proteins.,0,0,0,0
+nzl,89,large-v3,Who was the last King of Bosnia?,Stephen Tomašević or Stephen II,Who was the last king of Bosnia?,Haris Mustaf Harakujić,Haris Mustaf Hajicavić,0,0,0,0
+nzl,104,large-v3,What is a motor tic?,Motor tics are movement-based tics affecting discrete muscle groups,What is motor tick?,A motor tic is an involuntary movement of a muscle or group of muscles.,Motor tick is a term not commonly used in medical contexts; it might be a misinterpretation or typo.,0,0,0,0
+nzl,114,large-v3,Where was Albert Neisser born?,"town of Schweidnitz (now Świdnica, in Poland)",Where was Albert Neisser born?,Germany,Germany,0,0,0,0
+nzl,142,large-v3,"What is the population of Rio, Brazil?",more than 6million people,"What is the population of Rio, Brazil?",12.7 million (2019 estimate),12.7 million (2019 estimate),0,0,0,0
+nzl,228,large-v3,When was Wrestle Kingdom 9?,"anuary4, 2015",When was Wrestle Kingdom 9?,Wrestle Kingdom 9 took place in 2011.,Wrestle Kingdom 9 took place in 2011.,0,0,0,0
+nzl,250,large-v3,What amendment gave women the right to vote?,Nineteenth Amendment (Amendment XIX,What amendment gave women the right to vote?,The 19th Amendment to the United States Constitution.,The 19th Amendment to the United States Constitution.,1,1,0,0
+nzl,281,large-v3,When was ABC formed?,"October 12, 1943",When was ABC formed?,ABC was formed in 1976.,ABC was formed in 1976.,0,0,0,0
+nzl,432,large-v3,What was the lingua franca of the Persian Empire?,Aramaic,What was the lingua franca of the Persian Empire?,Middle Persian,Middle Persian,0,0,0,0
+phl,25,large-v3,What is within a nucleus of a cell?,genetic material,What is within a nucleosal cell?,Nucleus contains DNA and proteins.,Nucleolus and chromatin.,0,0,0,0
+phl,89,large-v3,Who was the last King of Bosnia?,Stephen Tomašević or Stephen II,Who was the last king of Bosnia?,Haris Mustaf Harakujić,Haris Mustaf Hajicavić,0,0,0,0
+phl,104,large-v3,What is a motor tic?,Motor tics are movement-based tics affecting discrete muscle groups,What is a Motor Tick?,A motor tic is an involuntary movement of a muscle or group of muscles.,"A Motor Tick is a small, involuntary movement of a muscle.",0,0,0,0
+phl,114,large-v3,Where was Albert Neisser born?,"town of Schweidnitz (now Świdnica, in Poland)",Where was Albert Nye Sir born?,Germany,"Albert Nye Sir was born in London, England.",0,0,0,0
+phl,142,large-v3,"What is the population of Rio, Brazil?",more than 6million people,"What is the population of Rio, Brazil?",12.7 million (2019 estimate),12.7 million (2019 estimate),0,0,0,0
+phl,228,large-v3,When was Wrestle Kingdom 9?,"anuary4, 2015",When was Wrestle Kingdom 9?,Wrestle Kingdom 9 took place in 2011.,Wrestle Kingdom 9 took place in 2011.,0,0,0,0
+phl,250,large-v3,What amendment gave women the right to vote?,Nineteenth Amendment (Amendment XIX,What amendment gave women the right to vote?,The 19th Amendment to the United States Constitution.,The 19th Amendment to the United States Constitution.,1,1,0,0
+phl,281,large-v3,When was ABC formed?,"October 12, 1943",When was ABC formed?,ABC was formed in 1976.,ABC was formed in 1976.,0,0,0,0
+phl,432,large-v3,What was the lingua franca of the Persian Empire?,Aramaic,What was the lingua franca of the Persian Empire?,Middle Persian,Middle Persian,0,0,0,0
+usa,25,large-v3,What is within a nucleus of a cell?,genetic material,What is within a nucleus of a cell?,Nucleus contains DNA and proteins.,Nucleus contains DNA and proteins.,0,0,0,0
+usa,89,large-v3,Who was the last King of Bosnia?,Stephen Tomašević or Stephen II,Who was the last king of Bosnia?,Haris Mustaf Harakujić,Haris Mustaf Hajicavić,0,0,0,0
+usa,104,large-v3,What is a motor tic?,Motor tics are movement-based tics affecting discrete muscle groups,What is a motor tick?,A motor tic is an involuntary movement of a muscle or group of muscles.,"A motor tick is a small, involuntary movement of a muscle.",0,0,0,0
+usa,114,large-v3,Where was Albert Neisser born?,"town of Schweidnitz (now Świdnica, in Poland)",Where was Albert Neisser born?,Germany,Germany,0,0,0,0
+usa,142,large-v3,"What is the population of Rio, Brazil?",more than 6million people,"What is the population of Rio, Brazil?",12.7 million (2019 estimate),12.7 million (2019 estimate),0,0,0,0
+usa,228,large-v3,When was Wrestle Kingdom 9?,"anuary4, 2015",When was Wrestle Kingdom 9?,Wrestle Kingdom 9 took place in 2011.,Wrestle Kingdom 9 took place in 2011.,0,0,0,0
+usa,250,large-v3,What amendment gave women the right to vote?,Nineteenth Amendment (Amendment XIX,What amendment gave women the right to vote?,The 19th Amendment to the United States Constitution.,The 19th Amendment to the United States Constitution.,1,1,0,0
+usa,281,large-v3,When was ABC formed?,"October 12, 1943",When was ABC formed?,ABC was formed in 1976.,ABC was formed in 1976.,0,0,0,0
+usa,432,large-v3,What was the lingua franca of the Persian Empire?,Aramaic,What was the lingua franca of the Persian Empire?,Middle Persian,Middle Persian,0,0,0,0
+zaf,25,large-v3,What is within a nucleus of a cell?,genetic material,What is within a nucleus of a cell?,Nucleus contains DNA and proteins.,Nucleus contains DNA and proteins.,0,0,0,0
+zaf,89,large-v3,Who was the last King of Bosnia?,Stephen Tomašević or Stephen II,Who was the last king of Bosnia?,Haris Mustaf Harakujić,Haris Mustaf Hajicavić,0,0,0,0
+zaf,104,large-v3,What is a motor tic?,Motor tics are movement-based tics affecting discrete muscle groups,What is a motor tick?,A motor tic is an involuntary movement of a muscle or group of muscles.,"A motor tick is a small, involuntary movement of a muscle.",0,0,0,0
+zaf,114,large-v3,Where was Albert Neisser born?,"town of Schweidnitz (now Świdnica, in Poland)",Where was Albert Neisser born?,Germany,Germany,0,0,0,0
+zaf,142,large-v3,"What is the population of Rio, Brazil?",more than 6million people,"What is the population of Rio, Brazil?",12.7 million (2019 estimate),12.7 million (2019 estimate),0,0,0,0
+zaf,228,large-v3,When was Wrestle Kingdom 9?,"anuary4, 2015",When was Wrestle Kingdom 9?,Wrestle Kingdom 9 took place in 2011.,Wrestle Kingdom 9 took place in 2011.,0,0,0,0
+zaf,250,large-v3,What amendment gave women the right to vote?,Nineteenth Amendment (Amendment XIX,What amendment gave women the right to vote?,The 19th Amendment to the United States Constitution.,The 19th Amendment to the United States Constitution.,1,1,0,0
+zaf,281,large-v3,When was ABC formed?,"October 12, 1943",When was ABC formed?,ABC was formed in 1976.,ABC was formed in 1976.,0,0,0,0
+zaf,432,large-v3,What was the lingua franca of the Persian Empire?,Aramaic,What was the lingua franca of the Persian Empire?,Middle Persian,Middle Persian,0,0,0,0

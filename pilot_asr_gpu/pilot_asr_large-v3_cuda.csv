@@ -1,0 +1,100 @@
+accent,qid,system,device,truth,hyp,avg_logprob,no_speech_prob,seconds
+aus,25,large-v3,cuda,What is within a nucleus of a cell?,What is within a nucleus of a cell?,-0.3613281150658925,0.0946044921875,0.67
+aus,89,large-v3,cuda,Who was the last King of Bosnia?,Who was the last king of Bosnia?,-0.3981119717160861,0.157958984375,0.64
+aus,104,large-v3,cuda,What is a motor tic?,What is a motor tick?,-0.3780381944444444,0.07745361328125,0.63
+aus,114,large-v3,cuda,Where was Albert Neisser born?,Where was Albert Nisser born?,-0.22402343451976775,0.0106048583984375,0.61
+aus,142,large-v3,cuda,"What is the population of Rio, Brazil?","What is the population of Rio, Brazil?",-0.4690755208333333,0.1260986328125,0.66
+aus,228,large-v3,cuda,When was Wrestle Kingdom 9?,When was Wrestle Kingdom 9?,-0.2152777777777778,0.1705322265625,0.6
+aus,250,large-v3,cuda,What amendment gave women the right to vote?,What amendment gave women the right to vote?,-0.2851562375823657,0.05157470703125,0.65
+aus,281,large-v3,cuda,When was ABC formed?,When was ABC formed?,-0.2792968787252903,0.09124755859375,0.61
+aus,432,large-v3,cuda,What was the lingua franca of the Persian Empire?,What was the linga franca of the Persian Empire?,-0.26796875,0.1129150390625,0.72
+gbr,25,large-v3,cuda,What is within a nucleus of a cell?,What is within a nucleus of a cell?,-0.3587239508827527,0.065673828125,0.64
+gbr,89,large-v3,cuda,Who was the last King of Bosnia?,Who was the last king of Bosnia?,-0.260091133415699,0.093017578125,0.65
+gbr,104,large-v3,cuda,What is a motor tic?,What is a motor tic?,-0.5249999821186065,0.0655517578125,0.64
+gbr,114,large-v3,cuda,Where was Albert Neisser born?,Where was Albert Nessier born?,-0.3817471590909091,0.12347412109375,0.64
+gbr,142,large-v3,cuda,"What is the population of Rio, Brazil?","What is the population of Rio, Brazil?",-0.3028971453507741,0.2064208984375,0.67
+gbr,228,large-v3,cuda,When was Wrestle Kingdom 9?,When was Wrestle Kingdom 9?,-0.4800347222222222,0.1470947265625,0.61
+gbr,250,large-v3,cuda,What amendment gave women the right to vote?,What amendment gave women the right to vote?,-0.3059895783662796,0.06396484375,0.65
+gbr,281,large-v3,cuda,When was ABC formed?,When was ABC formed?,-0.2349853515625,0.14208984375,0.61
+gbr,432,large-v3,cuda,What was the lingua franca of the Persian Empire?,What was the lingua franca of the Persian Empire?,-0.32135417858759563,0.056182861328125,0.7
+ind_n,25,large-v3,cuda,What is within a nucleus of a cell?,What is within in nucleus of a cell?,-0.5198567907015482,0.01898193359375,0.69
+ind_n,89,large-v3,cuda,Who was the last King of Bosnia?,Who was the last king of Bosnia?,-0.2682291567325592,0.1500244140625,0.73
+ind_n,104,large-v3,cuda,What is a motor tic?,What is a motor tick?,-0.3938802083333333,0.127197265625,0.61
+ind_n,114,large-v3,cuda,Where was Albert Neisser born?,Where was Albert Neisser born?,-0.2908203095197678,0.0712890625,0.67
+ind_n,142,large-v3,cuda,"What is the population of Rio, Brazil?","What is the population of Rio, Brazil?",-0.3505859275658925,0.06396484375,0.68
+ind_n,228,large-v3,cuda,When was Wrestle Kingdom 9?,When was the Silk Kingdom named?,-0.6722656488418579,0.004428863525390625,0.61
+ind_n,250,large-v3,cuda,What amendment gave women the right to vote?,What amendment gave women the right to vote?,-0.3974609375,0.04034423828125,0.67
+ind_n,281,large-v3,cuda,When was ABC formed?,When was ABC formed?,-0.48876953125,0.0311431884765625,0.56
+ind_n,432,large-v3,cuda,What was the lingua franca of the Persian Empire?,What was the lingua franca of the Persian Empire?,-0.14505207935969036,0.08685302734375,0.73
+ind_s,25,large-v3,cuda,What is within a nucleus of a cell?,What is within a nucleus of a cell?,-0.4641927232344945,0.12139892578125,0.64
+ind_s,89,large-v3,cuda,Who was the last King of Bosnia?,Who was the last king of Bosnia?,-0.20100911582509676,0.01092529296875,0.67
+ind_s,104,large-v3,cuda,What is a motor tic?,what is a motor tic,-0.5815972222222222,0.042388916015625,0.59
+ind_s,114,large-v3,cuda,Where was Albert Neisser born?,Where was Albert Dineser born?,-0.3288352218541232,0.011260986328125,0.62
+ind_s,142,large-v3,cuda,"What is the population of Rio, Brazil?","What is the population of Rio, Brazil?",-0.4563802033662796,0.1446533203125,0.67
+ind_s,228,large-v3,cuda,When was Wrestle Kingdom 9?,When was Wrestle Kingdom 9?,-0.3216145833333333,0.005878448486328125,0.62
+ind_s,250,large-v3,cuda,What amendment gave women the right to vote?,What amendment gave women the right to vote?,-0.1998697854578495,0.01226806640625,0.66
+ind_s,281,large-v3,cuda,When was ABC formed?,When was ABC formed?,-0.4123535268008709,0.01708984375,0.58
+ind_s,432,large-v3,cuda,What was the lingua franca of the Persian Empire?,What was the lingua franca of the Persian Empire?,-0.21080729762713116,0.0084991455078125,0.73
+irl,25,large-v3,cuda,What is within a nucleus of a cell?,What is within a nucleus of a cell?,-0.22965493549903235,0.09442138671875,0.71
+irl,89,large-v3,cuda,Who was the last King of Bosnia?,Who was the last king of Bosnia?,-0.09342448227107525,0.017120361328125,0.66
+irl,104,large-v3,cuda,What is a motor tic?,What is a motor tick?,-0.1875,0.01873779296875,0.61
+irl,114,large-v3,cuda,Where was Albert Neisser born?,Where was Albert Nessier born?,-0.31640624458139593,0.0219573974609375,0.65
+irl,142,large-v3,cuda,"What is the population of Rio, Brazil?","What is the population of Rio, Brazil?",-0.4231770758827527,0.12249755859375,0.64
+irl,228,large-v3,cuda,When was Wrestle Kingdom 9?,When was Wrestle Kingdom 9?,-0.423828125,0.14501953125,0.6
+irl,250,large-v3,cuda,What amendment gave women the right to vote?,What amendment gave women the right to vote?,-0.3221028596162796,0.07611083984375,0.68
+irl,281,large-v3,cuda,When was ABC formed?,When was ABC formed?,-0.2216796763241291,0.0887451171875,0.53
+irl,432,large-v3,cuda,What was the lingua franca of the Persian Empire?,What was the lingua franca of the Persian Empire?,-0.1917968769868215,0.150390625,0.7
+kenya,25,large-v3,cuda,What is within a nucleus of a cell?,What is within a nucleus of a cell?,-0.19824218625823656,0.0004489421844482422,0.66
+kenya,89,large-v3,cuda,Who was the last King of Bosnia?,What is the last king of Bosnia?,-0.21272786830862364,0.0022182464599609375,0.66
+kenya,104,large-v3,cuda,What is a motor tic?,What is a Moto Tic?,-0.5195312261581421,0.0193634033203125,0.6
+kenya,114,large-v3,cuda,Where was Albert Neisser born?,Where was Albert Nesier born?,-0.4928977381099354,0.005069732666015625,0.63
+kenya,142,large-v3,cuda,"What is the population of Rio, Brazil?","What is the population of Rio, Brazil?",-0.2895507936676343,0.0006537437438964844,0.71
+kenya,228,large-v3,cuda,When was Wrestle Kingdom 9?,When was Russell Kingdom 9?,-0.279296875,0.0005970001220703125,0.55
+kenya,250,large-v3,cuda,What amendment gave women the right to vote?,What amendment gave women the right to vote?,-0.3317057167490323,0.0037078857421875,0.74
+kenya,281,large-v3,cuda,When was ABC formed?,When was ABC formed?,-0.360595703125,0.0038604736328125,0.56
+kenya,432,large-v3,cuda,What was the lingua franca of the Persian Empire?,What was the lingua franca of the Persian Empire?,-0.21875,0.0019893646240234375,0.71
+nga,25,large-v3,cuda,What is within a nucleus of a cell?,What is within a nucleus of a cell?,-0.3188476612170537,0.00885772705078125,0.67
+nga,89,large-v3,cuda,Who was the last King of Bosnia?,Who was the largest king of Bosnia?,-0.3473307291666667,0.034698486328125,0.7
+nga,104,large-v3,cuda,What is a motor tic?,What is a Moto Tic?,-0.6000000178813935,0.042327880859375,0.62
+nga,114,large-v3,cuda,Where was Albert Neisser born?,Where was Albert Nessa born?,-0.41523438692092896,0.08648681640625,0.62
+nga,142,large-v3,cuda,"What is the population of Rio, Brazil?","What is the population of Rio, Brazil?",-0.2884114633003871,0.026824951171875,0.69
+nga,228,large-v3,cuda,When was Wrestle Kingdom 9?,When was Wrestle Kingdom 9?,-0.5186631944444444,0.03546142578125,0.6
+nga,250,large-v3,cuda,What amendment gave women the right to vote?,What amendment gave women the right to vote?,-0.3304036483168602,0.003551483154296875,0.68
+nga,281,large-v3,cuda,When was ABC formed?,When was ABC formed?,-0.3681640662252903,0.0615234375,0.55
+nga,432,large-v3,cuda,What was the lingua franca of the Persian Empire?,What was the lingua franca of the Piscean Empire?,-0.30517579056322575,0.0175628662109375,0.77
+nzl,25,large-v3,cuda,What is within a nucleus of a cell?,What is within the nucleus of a cell?,-0.3906250099341075,0.039703369140625,0.65
+nzl,89,large-v3,cuda,Who was the last King of Bosnia?,Who was the last king of Bosnia?,-0.3531900917490323,0.09564208984375,0.64
+nzl,104,large-v3,cuda,What is a motor tic?,What is motor tick?,-0.4770507737994194,0.0538330078125,0.58
+nzl,114,large-v3,cuda,Where was Albert Neisser born?,Where was Albert Neisser born?,-0.3244140654802322,0.1748046875,0.68
+nzl,142,large-v3,cuda,"What is the population of Rio, Brazil?","What is the population of Rio, Brazil?",-0.3365885416666667,0.1351318359375,0.65
+nzl,228,large-v3,cuda,When was Wrestle Kingdom 9?,When was Wrestle Kingdom 9?,-0.5282118055555556,0.055511474609375,0.64
+nzl,250,large-v3,cuda,What amendment gave women the right to vote?,What amendment gave women the right to vote?,-0.3369140724341075,0.028106689453125,0.67
+nzl,281,large-v3,cuda,When was ABC formed?,When was ABC formed?,-0.4780273586511612,0.06854248046875,0.58
+nzl,432,large-v3,cuda,What was the lingua franca of the Persian Empire?,What was the lingua franca of the Persian Empire?,-0.12838542064030964,0.0127105712890625,0.72
+phl,25,large-v3,cuda,What is within a nucleus of a cell?,What is within a nucleosal cell?,-0.5957031100988388,0.0197296142578125,0.73
+phl,89,large-v3,cuda,Who was the last King of Bosnia?,Who was the last king of Bosnia?,-0.34375,0.0310821533203125,0.74
+phl,104,large-v3,cuda,What is a motor tic?,What is a Motor Tick?,-0.556250023841858,0.01806640625,0.62
+phl,114,large-v3,cuda,Where was Albert Neisser born?,Where was Albert Nye Sir born?,-0.4378551244735718,0.03387451171875,0.63
+phl,142,large-v3,cuda,"What is the population of Rio, Brazil?","What is the population of Rio, Brazil?",-0.3837890550494194,0.07818603515625,0.69
+phl,228,large-v3,cuda,When was Wrestle Kingdom 9?,When was Wrestle Kingdom 9?,-0.6028645833333334,0.1690673828125,0.59
+phl,250,large-v3,cuda,What amendment gave women the right to vote?,What amendment gave women the right to vote?,-0.2874348983168602,0.007904052734375,0.67
+phl,281,large-v3,cuda,When was ABC formed?,When was ABC formed?,-0.5659179612994194,0.11090087890625,0.56
+phl,432,large-v3,cuda,What was the lingua franca of the Persian Empire?,What was the lingua franca of the Persian Empire?,-0.29348958333333336,0.2744140625,0.8
+usa,25,large-v3,cuda,What is within a nucleus of a cell?,What is within a nucleus of a cell?,-0.3281249875823657,0.020751953125,0.61
+usa,89,large-v3,cuda,Who was the last King of Bosnia?,Who was the last king of Bosnia?,-0.2838541691501935,0.1015625,0.65
+usa,104,large-v3,cuda,What is a motor tic?,What is a motor tick?,-0.5620659722222222,0.0293731689453125,0.62
+usa,114,large-v3,cuda,Where was Albert Neisser born?,Where was Albert Neisser born?,-0.3363281160593033,0.037445068359375,0.64
+usa,142,large-v3,cuda,"What is the population of Rio, Brazil?","What is the population of Rio, Brazil?",-0.3312174479166667,0.2156982421875,0.65
+usa,228,large-v3,cuda,When was Wrestle Kingdom 9?,When was Wrestle Kingdom 9?,-0.3897569444444444,0.047332763671875,0.67
+usa,250,large-v3,cuda,What amendment gave women the right to vote?,What amendment gave women the right to vote?,-0.4342447941501935,0.036163330078125,0.67
+usa,281,large-v3,cuda,When was ABC formed?,When was ABC formed?,-0.418701171875,0.05303955078125,0.6
+usa,432,large-v3,cuda,What was the lingua franca of the Persian Empire?,What was the lingua franca of the Persian Empire?,-0.241406253973643,0.0555419921875,0.73
+zaf,25,large-v3,cuda,What is within a nucleus of a cell?,What is within a nucleus of a cell?,-0.3365885416666667,0.03887939453125,0.66
+zaf,89,large-v3,cuda,Who was the last King of Bosnia?,Who was the last king of Bosnia?,-0.3688151041666667,0.07659912109375,0.65
+zaf,104,large-v3,cuda,What is a motor tic?,What is a motor tick?,-0.4748263888888889,0.0712890625,0.61
+zaf,114,large-v3,cuda,Where was Albert Neisser born?,Where was Albert Neisser born?,-0.56953125,0.08026123046875,0.64
+zaf,142,large-v3,cuda,"What is the population of Rio, Brazil?","What is the population of Rio, Brazil?",-0.2871093675494194,0.14111328125,0.66
+zaf,228,large-v3,cuda,When was Wrestle Kingdom 9?,When was Wrestle Kingdom 9?,-0.1962890625,0.074462890625,0.59
+zaf,250,large-v3,cuda,What amendment gave women the right to vote?,What amendment gave women the right to vote?,-0.23486329118410745,0.08099365234375,0.66
+zaf,281,large-v3,cuda,When was ABC formed?,When was ABC formed?,-0.34521484375,0.160400390625,0.55
+zaf,432,large-v3,cuda,What was the lingua franca of the Persian Empire?,What was the lingua franca of the Persian Empire?,-0.359374992052714,0.188232421875,0.77
