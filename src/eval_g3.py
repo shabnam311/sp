@@ -1,10 +1,8 @@
 """Benchmark candidate judge models on the 100-item Gate G3 human-labeled set.
 
-Evaluates each judge on:
-  - Overall agreement & Cohen's kappa vs human_correct (target: kappa >= 0.7)
-  - Exact-match false rejection rate on the 30 exact_match items (target: < 10%)
-  - Non-EM agreement, false-accept rate, false-reject rate
-  - Breakdown by answerer (qwen3:8b vs gemma3:4b) and speed (sec/item)
+Supports:
+  - Local Ollama models (e.g., llama3.1:8b, mistral:7b, llama3.2:3b)
+  - Gemini API free tier via --gemini-model (uses GEMINI_API_KEY or GOOGLE_API_KEY)
 """
 
 import argparse
@@ -16,11 +14,28 @@ import pandas as pd
 from sklearn.metrics import cohen_kappa_score
 
 sys.path.insert(0, "D:/sp")
+sys.path.insert(0, "D:/sp/src")
+from answer import ResponseCache, call_chat, resolve_api_key  # noqa: E402
 from text_baseline import chat, ensure_model, judge_prompt, parse_yes_no  # noqa: E402
 
 
-def eval_judge(model: str, df: pd.DataFrame, prompt_template: str | None = None) -> tuple[pd.DataFrame, dict]:
-    ensure_model(model)
+def eval_judge(
+    model: str,
+    df: pd.DataFrame,
+    provider: str = "ollama",
+    prompt_template: str | None = None,
+    cache_db: str = "D:/sp/outputs/llm_cache.sqlite",
+) -> tuple[pd.DataFrame, dict]:
+    if provider == "ollama":
+        ensure_model(model)
+        api_key = None
+        cache = None
+    else:
+        api_key = resolve_api_key(provider)
+        if not api_key:
+            raise RuntimeError(f"Missing API key for provider '{provider}'. Set GEMINI_API_KEY.")
+        cache = ResponseCache(cache_db)
+
     t0 = time.time()
     preds = []
     raws = []
@@ -33,15 +48,24 @@ def eval_judge(model: str, df: pd.DataFrame, prompt_template: str | None = None)
                 .replace("{reference}", str(r.reference))
                 .replace("{response}", str(r.candidate))
             )
-        raw = chat(model, p, 8)
+
+        if provider == "ollama":
+            raw = chat(model, p, 8)
+        else:
+            hit = cache.get(provider, model, p)
+            if hit is None:
+                hit = call_chat(provider, model, p, api_key=api_key, temperature=0.0, max_tokens=8)
+                cache.put(provider, model, p, hit["response"], hit["prompt_tokens"], hit["completion_tokens"], hit["seconds"])
+            raw = hit["response"]
+
         raws.append(raw)
         preds.append(parse_yes_no(raw))
         if (i + 1) % 25 == 0 or (i + 1) == len(df):
-            print(f"[{model}] {i + 1}/{len(df)} ({time.time() - t0:.1f}s)")
+            print(f"[{provider}:{model}] {i + 1}/{len(df)} ({time.time() - t0:.1f}s)")
 
     elapsed = time.time() - t0
     sub = df.copy()
-    sub["judge"] = model
+    sub["judge"] = f"{provider}:{model}"
     sub["pred"] = preds
     sub["raw"] = raws
 
@@ -65,7 +89,7 @@ def eval_judge(model: str, df: pd.DataFrame, prompt_template: str | None = None)
         by_ans[f"kappa_{ans_name}"] = round(float(cohen_kappa_score(g["human_correct"], g["pred"])), 3)
 
     summary = {
-        "judge": model,
+        "judge": f"{provider}:{model}",
         "acc": round(acc, 3),
         "kappa": round(kappa, 3),
         "em_false_rej": round(em_fr, 3),
@@ -81,9 +105,10 @@ def eval_judge(model: str, df: pd.DataFrame, prompt_template: str | None = None)
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("models", nargs="+")
-    parser.add_argument("--prompt-file", default=None)
-    parser.add_argument("--tag", default="base")
+    parser.add_argument("models", nargs="*")
+    parser.add_argument("--gemini-model", default=None, help="Optional Gemini API model ID (e.g., gemini-2.5-flash)")
+    parser.add_argument("--prompt-file", default="D:/sp/prompts/judge_prompt.txt")
+    parser.add_argument("--tag", default="rubric_v2")
     args = parser.parse_args()
 
     gold = pd.read_csv("D:/sp/outputs/g3_pilot_100_gold.csv")
@@ -95,7 +120,12 @@ def main() -> None:
     all_preds = []
     summaries = []
     for m in args.models:
-        sub, st = eval_judge(m, df, prompt_template=tmpl)
+        sub, st = eval_judge(m, df, provider="ollama", prompt_template=tmpl)
+        all_preds.append(sub)
+        summaries.append(st)
+
+    if args.gemini_model:
+        sub, st = eval_judge(args.gemini_model, df, provider="gemini", prompt_template=tmpl)
         all_preds.append(sub)
         summaries.append(st)
 

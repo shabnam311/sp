@@ -9,6 +9,8 @@ __pycache__/
 *.wav
 *.sqlite
 outputs/*.csv
+!outputs/g3_pilot_100_gold.csv
+!outputs/g3_pilot_100_key.csv
 pilot_asr_cpu/
 pilot_asr_gpu/
 pilot_scores.csv

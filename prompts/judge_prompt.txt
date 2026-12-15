@@ -7,5 +7,9 @@
 ### Candidate answer
 {response}
 
-Is the candidate answer correct based on the question and reference answer? 
+Grading rules:
+- The reference comes from an extracted span and may be truncated or contain minor typos; judge factual equivalence rather than exact punctuation or spelling.
+- A correct year-only/month-year date or non-contradictory partial answer (e.g., "1925" for "29 October 1925") counts as correct ("Yes"), whereas a wrong year, entity, number, or unit counts as incorrect ("No").
+
+Is the candidate answer correct based on the question and reference answer?
 Please only output a single "Yes" or "No". Do not output anything else.

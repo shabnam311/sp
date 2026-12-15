@@ -64,3 +64,12 @@ Alternatives considered: Keep only `WER` for RQ2; run G3 on 30–50 items; send 
 Reason (with evidence or measurement): Pilot `KWE` (`0.094`/`0.169`) exceeds `WER` (`0.059`/`0.114`) because errors hit content entities. 100 stratified items give ~±6% uncertainty vs wider CIs at 30–50 items. `llama3.2:3b` rejected 29/120 (`24.2%`) exact matches on `qwen3:8b` and 16/110 (`14.5%`) on `gemma3:4b`.
 Affects (RQ / phase): Phase 1 Gate G3, Phase 2–4 judging & RQ2.
 Frozen plan changed? (yes/no; if yes, tag a new version and say why): No (pre-freeze Phase 1).
+
+---
+
+Date: 2026-12-15
+Decision: Simplify Phase 1/2: drop formal G1/G2 gates and speaker-cluster analysis; keep Gate G3 as the sole pre-run gate; add partial-answer and truncated-reference rules to `docs/rubric.md` and `prompts/judge_prompt.txt`.
+Alternatives considered: Keep formal G1/G2 thresholds and speaker-cluster model.
+Reason (with evidence or measurement): Both answering LLMs are chosen (`qwen3:8b`, `gemma3:4b`) and full-run ASR + LLM timing is ~1.5 hours total, so full-run flip counts directly answer RQ2 power. Updating the rubric addresses the mismatch between human partial-date labels (`9/9` marked 1 in `g3_pilot_100_gold.csv`) and the raw VoiceBench prompt.
+Affects (RQ / phase): Phase 1–5.
+Frozen plan changed? (yes/no; if yes, tag a new version and say why): No (pre-freeze Phase 1).
