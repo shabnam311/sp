@@ -82,3 +82,9 @@ Alternatives considered: Pull and benchmark `llama3.1:8b` and Gemini API; reuse 
 Reason (with evidence or measurement): On `outputs/g3_pilot_100_gold.csv` (n=100), `mistral:7b` achieved `0.970` agreement (Wilson 95% CI `[0.915, 0.990]`), `kappa = 0.911` (`0.914` pre-rubric-edit, `outputs/g3/g3_eval_rubric_v2_local.csv` & `outputs/g3/g3_eval_mistral7b.csv`), and `0/30` exact-match false rejections—beating `phi4-mini` (`kappa = 0.794`, `outputs/g3/g3_eval_phi4mini.csv`) and `llama3.2:3b` (`kappa = 0.668` post-rubric, `0.544` pre-rubric). Reusing G3 items for PPI would violate i.i.d. / non-double-dipping assumptions.
 Affects (RQ / phase): Phase 1 freeze, Phase 2–4 judging & RQ3/PPI.
 Frozen plan changed? (yes/no; if yes, tag a new version and say why): Frozen prior to Phase 2.
+
+## 2026-12-15: Final answerers
+Decision: qwen3:14b (bdbd181c33f2) and gemma3:12b (b92b218582c5), think=False, Q4_K_M; judge mistral:7b (6577803aa9a0). Runtime: Ollama on A100.
+Evidence (judge-correct /553): gemma3:12b 410, qwen3:14b 409, qwen3:8b 368, gemma3:4b 339.
+Reason: 14B beats 8B by ~11% and 12B beats 4B by ~21%, so more clean-correct items can flip under ASR. Different families. Chosen before any accent results. 70B not used (outside scope).
+Caveat: the judge was validated earlier on 8B/4B answers; re-checked on 20 sampled long answers (about 16/19 readable rows fine; judge lenient on partial dates and some near-misses, to be quantified in the Phase 3 human sample) and covered again in the Phase 3 human sample.

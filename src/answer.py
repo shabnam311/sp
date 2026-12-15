@@ -25,7 +25,7 @@ PROVIDERS = {
     "groq": "https://api.groq.com/openai/v1/chat/completions",
     "deepseek": "https://api.deepseek.com/v1/chat/completions",
     "gemini": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
-    "ollama": "http://localhost:11434/api/chat",
+    "ollama": "http://127.0.0.1:11435/api/chat",
     "anthropic": "https://api.anthropic.com/v1/messages",
 }
 
