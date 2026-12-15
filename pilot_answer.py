@@ -1,68 +1,81 @@
-import os, time
-import pandas as pd, ollama
+import sys, time
+from pathlib import Path
+import pandas as pd
 from datasets import load_from_disk
 
-MODEL = "qwen2.5:3b"
+from text_baseline import chat, ans_prompt, judge_prompt, ensure_model, norm_text, token_f1, parse_yes_no
 
-ANSWER_PROMPT = ("Answer the question with a short factual answer "
-                 "(a few words or one sentence). Do not explain.\nQuestion: {q}")
+ANS = sys.argv[1] if len(sys.argv) > 1 else "qwen3:8b"
+JDG = sys.argv[2] if len(sys.argv) > 2 else "llama3.2:3b"
+SCORES_CSV = sys.argv[3] if len(sys.argv) > 3 else "D:/sp/outputs/pilot_scores_greedy.csv"
 
-# TEMPORARY pilot judge prompt (my own wording). On Day 4 you will replace it
-# with the VoiceBench Appendix B prompt, copied from the paper by you.
-JUDGE_PROMPT = ("You are grading a quiz answer.\n"
-                "Question: {q}\nReference answer: {ref}\nCandidate answer: {cand}\n"
-                "Does the candidate answer state the same fact as the reference answer? "
-                "Reply with only Yes or No.")
-
-def chat(prompt, max_tokens):
-    r = ollama.chat(model=MODEL,
-                    messages=[{"role": "user", "content": prompt}],
-                    options={"temperature": 0, "seed": 42, "num_predict": max_tokens})
-    return r["message"]["content"].strip()
-
-ans_cache, judge_cache = {}, {}
-
-def answer(text):
-    if text not in ans_cache:
-        ans_cache[text] = chat(ANSWER_PROMPT.format(q=text), 60)
-    return ans_cache[text]
-
-def judge(q, ref, cand):
-    key = (q, ref, cand)
-    if key not in judge_cache:
-        out = chat(JUDGE_PROMPT.format(q=q, ref=ref, cand=cand), 5)
-        judge_cache[key] = int(out.lower().startswith("yes"))
-    return judge_cache[key]
+ensure_model(ANS)
+if JDG != ANS:
+    ensure_model(JDG)
 
 t0 = time.time()
-df = pd.read_csv("D:/sp/pilot_scores.csv")
+df = pd.read_csv(SCORES_CSV)
 ds = load_from_disk("D:/sp/sdqa_dataset")
-refs = ds["usa"]["reference"]          # same row = same question in every accent
+refs = ds["usa"]["reference"]
 
-# T: answer from the correct text, once per question
-T, text_answer = {}, {}
+# Pass 1: answer all unique clean-text prompts and ASR hypotheses (no VRAM model swapping)
+unique_texts = {}
 for q in sorted(df["qid"].unique()):
     truth = df.loc[df["qid"] == q, "truth"].iloc[0]
-    text_answer[q] = answer(truth)
-    T[q] = judge(truth, refs[q], text_answer[q])
+    unique_texts[truth] = None
+for h in df["hyp"]:
+    s = "" if pd.isna(h) else str(h)
+    unique_texts[s] = None
+
+for idx, txt in enumerate(unique_texts):
+    unique_texts[txt] = "" if not txt.strip() else chat(ANS, ans_prompt(txt), 64)
+print(f"[answer] {len(unique_texts)} unique prompts done ({(time.time() - t0) / 60:.1f} min)")
+
+# Pass 2: judge all unique (question, reference, candidate) triples
+judge_cache = {}
+for q in sorted(df["qid"].unique()):
+    truth = df.loc[df["qid"] == q, "truth"].iloc[0]
+    ta = unique_texts[truth]
+    key = (truth, str(refs[q]), ta)
+    if key not in judge_cache:
+        judge_cache[key] = parse_yes_no(chat(JDG, judge_prompt(*key), 5)) if ta else 0
 
 rows = []
 for r in df.itertuples():
     hyp = "" if pd.isna(r.hyp) else str(r.hyp)
-    a = answer(hyp)
-    rows.append(dict(accent=r.accent, qid=r.qid, system=r.system,
-                     question=r.truth, reference=refs[r.qid], hyp=hyp,
-                     text_answer=text_answer[r.qid], speech_answer=a,
-                     T_correct=T[r.qid],
-                     S_correct=judge(r.truth, refs[r.qid], a)))
+    ta = unique_texts[r.truth]
+    sa = unique_texts[hyp]
+    t_key = (r.truth, str(refs[r.qid]), ta)
+    s_key = (r.truth, str(refs[r.qid]), sa)
+    if s_key not in judge_cache:
+        judge_cache[s_key] = parse_yes_no(chat(JDG, judge_prompt(*s_key), 5)) if sa else 0
+
+    ref_s = str(refs[r.qid])
+    n_ta, n_sa, n_ref = norm_text(ta), norm_text(sa), norm_text(ref_s)
+    rows.append(dict(
+        accent=r.accent, qid=r.qid, system=r.system,
+        question=r.truth, reference=ref_s, hyp=hyp,
+        wer=r.wer, semdist=r.semdist,
+        text_answer=ta, speech_answer=sa,
+        T_correct=judge_cache[t_key], S_correct=judge_cache[s_key],
+        T_f1=int(token_f1(ta, ref_s) >= 0.5), S_f1=int(token_f1(sa, ref_s) >= 0.5),
+        T_em=int(n_ta == n_ref and n_ref != ""), S_em=int(n_sa == n_ref and n_ref != ""),
+        T_cont=int(n_ref in n_ta and n_ref != ""), S_cont=int(n_ref in n_sa and n_ref != ""),
+        consistent=int(n_ta == n_sa),
+    ))
+
 out = pd.DataFrame(rows)
-out["loss"] = ((out["T_correct"] == 1) & (out["S_correct"] == 0)).astype(int)
-out["recovery"] = ((out["T_correct"] == 0) & (out["S_correct"] == 1)).astype(int)
-out.to_csv("D:/sp/outputs/pilot_answers.csv", index=False)
+out["loss_judge"] = ((out["T_correct"] == 1) & (out["S_correct"] == 0)).astype(int)
+out["loss_f1"] = ((out["T_f1"] == 1) & (out["S_f1"] == 0)).astype(int)
+out["recovery_judge"] = ((out["T_correct"] == 0) & (out["S_correct"] == 1)).astype(int)
+
+safe_ans, safe_jdg = ANS.replace(":", "_"), JDG.replace(":", "_")
+out_path = Path(f"D:/sp/outputs/pilot_answers_{safe_ans}__{safe_jdg}.csv")
+out_path.parent.mkdir(parents=True, exist_ok=True)
+out.to_csv(out_path, index=False)
 
 print("\nOverall by system (share of rows):")
-print(out.groupby("system")[["T_correct", "S_correct", "loss", "recovery"]].mean().round(3))
-print("\nCounts by system and accent:")
-print(out.groupby(["system", "accent"])[["S_correct", "loss", "recovery"]].sum())
-print("\nsaved D:/sp/outputs/pilot_answers.csv")
-print("minutes:", round((time.time() - t0) / 60, 2))
+print(out.groupby("system")[["T_correct", "S_correct", "loss_judge", "T_f1", "S_f1", "loss_f1", "consistent"]].mean().round(3))
+print("\nGate G2 (count of clean-text-correct & ASR-flipped items):")
+print(out.groupby("system")[["loss_judge", "loss_f1"]].sum())
+print(f"\nsaved {out_path} ({round((time.time() - t0) / 60, 2)} min)")

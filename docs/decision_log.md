@@ -1,0 +1,66 @@
+# Decision Log
+
+Use this template for every design, model, gate, or scope decision:
+
+```text
+Date:
+Decision:
+Alternatives considered:
+Reason (with evidence or measurement):
+Affects (RQ / phase):
+Frozen plan changed? (yes/no; if yes, tag a new version and say why)
+```
+
+---
+
+Date: 2026-12-05
+Decision: Use dataset row index (`0..552`) as `qid` across all 11 VoiceBench `sd-qa` splits, and decode audio via `Audio(decode=False)` + `soundfile` + `librosa`.
+Alternatives considered: Align by prompt text; install `torchcodec` + `ffmpeg`.
+Reason (with evidence or measurement): Verified 0 prompt mismatches and 0 reference mismatches across all 11 splits (553 rows each). `datasets>=5` raises `torchcodec` `ImportError` on default decoding; `decode=False` avoids it cleanly.
+Affects (RQ / phase): All phases.
+Frozen plan changed? (yes/no; if yes, tag a new version and say why): No (pre-freeze Phase 1).
+
+---
+
+Date: 2026-12-05
+Decision: Keep speaker-cluster sensitivity analysis in the appendix and state accent–speaker confounding in Limitations.
+Alternatives considered: Include speaker random intercepts in the primary paper model; drop speaker metadata completely.
+Reason (with evidence or measurement): VoiceBench `sd-qa` contains no speaker IDs, but `ffaisal93/SD-QA` `asr_output_with_metadata_eng.csv` (`test` + `dev`) maps 551/553 questions to `user_id` (8–28 unique speakers per accent; 4–7 in `test`). See `data_check.md`.
+Affects (RQ / phase): RQ1, RQ2, Limitations (Phase 4–5).
+Frozen plan changed? (yes/no; if yes, tag a new version and say why): No (pre-freeze Phase 1).
+
+---
+
+Date: 2026-12-14
+Decision: Keep `qwen3:8b` (`think=False`) as Primary answerer and delete `qwen2.5:3b` (not needed; skip conditional `Qwen3-4B-Instruct-2507` unless `gemma3:4b` also needs fallback).
+Alternatives considered: Add `Qwen/Qwen3-4B-Instruct-2507` unconditionally.
+Reason (with evidence or measurement): On all 553 clean-text questions (`outputs/text_baseline_qwen3_8b__llama3.2_3b.csv`), `qwen3:8b` scored `242/553` (0.438) under `token_f1 >= 0.5` and `154/553` (0.278) under `ref_in_answer`, clearing Gate G1 (~150).
+Affects (RQ / phase): Phase 1 Gate G1, Phase 2–4.
+Frozen plan changed? (yes/no; if yes, tag a new version and say why): No (pre-freeze Phase 1).
+
+---
+
+Date: 2026-12-14
+Decision: Reject `llama3.2:3b` as the main LLM judge; select and validate a replacement judge via Gate G3 before freezing.
+Alternatives considered: Keep `llama3.2:3b` as local judge.
+Reason (with evidence or measurement): On `outputs/text_baseline_qwen3_8b__llama3.2_3b.csv`, `llama3.2:3b` marked 29/120 (24.2%) normalized exact-match answers as `"No"` (e.g., `"London Breed"`, `"Chechen."`, `"1997."`, `"Tsai Ing-wen"`).
+Affects (RQ / phase): RQ3, Phase 1 Gate G3, Phase 2–3.
+Frozen plan changed? (yes/no; if yes, tag a new version and say why): No (pre-freeze Phase 1).
+
+---
+
+Date: 2026-12-14
+Decision: Switch ASR decoding in `pilot_asr.py` and `src/asr.py` from `beam_size=5` to greedy decoding (`beam_size=1`, `temperature=0.0`).
+Alternatives considered: Keep `beam_size=5`.
+Reason (with evidence or measurement): Aligns code with Section 1.1 of the updated 14 Dec 2026 plan before running Phase 1 Gate G2 and Phase 2.
+Affects (RQ / phase): Phase 1–2 ASR runs.
+Frozen plan changed? (yes/no; if yes, tag a new version and say why): No (pre-freeze Phase 1).
+
+---
+
+Date: 2026-12-15
+Decision: Record quantized Ollama GGUF specs (`ollama 0.40.22`: `qwen3:8b` ID `500a1f067a9f` `Q4_K_M`, `gemma3:4b` ID `68ceab7e468a` `Q4_K_M`), add `KWE` + `SemDist` alongside `WER` as RQ2 predictors, short-circuit normalized exact matches before calling the judge, and test candidate different-family judges on a 100-item stratified G3 set (`kappa >= 0.7`, `<10%` false rejection on exact matches).
+Alternatives considered: Keep only `WER` for RQ2; run G3 on 30–50 items; send exact matches to the LLM judge.
+Reason (with evidence or measurement): Pilot `KWE` (`0.094`/`0.169`) exceeds `WER` (`0.059`/`0.114`) because errors hit content entities. 100 stratified items give ~±6% uncertainty vs wider CIs at 30–50 items. `llama3.2:3b` rejected 29/120 (`24.2%`) exact matches on `qwen3:8b` and 16/110 (`14.5%`) on `gemma3:4b`.
+Affects (RQ / phase): Phase 1 Gate G3, Phase 2–4 judging & RQ2.
+Frozen plan changed? (yes/no; if yes, tag a new version and say why): No (pre-freeze Phase 1).

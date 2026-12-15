@@ -3,6 +3,13 @@ sdqa_dataset/
 hf_home/
 voicebench/
 __pycache__/
+*.pyc
 *.parquet
 *.arrow
 *.wav
+*.sqlite
+outputs/*.csv
+pilot_asr_cpu/
+pilot_asr_gpu/
+pilot_scores.csv
+.env

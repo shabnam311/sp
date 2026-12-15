@@ -90,6 +90,7 @@ def run_model_on_qids(
     model_name: str,
     compute_type: str,
     qids_by_accent: dict[str, list[int]],
+    beam_size: int = 1,
     out_partial_path: Path | None = None,
     save_every: int = 100,
 ) -> tuple[pd.DataFrame, dict]:
@@ -122,7 +123,7 @@ def run_model_on_qids(
             segs, _info = model.transcribe(
                 arr,
                 language="en",
-                beam_size=5,
+                beam_size=beam_size,
                 temperature=0.0,
                 condition_on_previous_text=False,
             )
@@ -184,6 +185,7 @@ def main() -> None:
     parser.add_argument("--mode", choices=["pilot", "full"], default="pilot")
     parser.add_argument("--models", nargs="+", default=["small", "large-v3"])
     parser.add_argument("--compute-type", default="int8_float16")
+    parser.add_argument("--beam-size", type=int, default=1)
     parser.add_argument("--seed", type=int, default=42)
     args = parser.parse_args()
 
@@ -210,6 +212,7 @@ def main() -> None:
             model_name=model_name,
             compute_type=args.compute_type,
             qids_by_accent=qids_by_accent,
+            beam_size=args.beam_size,
             out_partial_path=partial,
         )
         dfs.append(df_m)

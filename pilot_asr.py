@@ -1,14 +1,17 @@
-# ---- Windows GPU fix: tell Python where the NVIDIA DLL files are ----
-import os, site, glob
+# ---- Windows GPU fix: tell Python where the NVIDIA / PyTorch DLL files are ----
+import os, site
 for base in site.getsitepackages():
-    for sub in ("cublas", "cudnn"):
-        p = os.path.join(base, "nvidia", sub, "bin")
+    for p in (
+        os.path.join(base, "torch", "lib"),
+        os.path.join(base, "nvidia", "cublas", "bin"),
+        os.path.join(base, "nvidia", "cudnn", "bin"),
+    ):
         if os.path.isdir(p):
             os.add_dll_directory(p)
             os.environ["PATH"] = p + os.pathsep + os.environ["PATH"]
-            print("added DLL folder:", p)
 
 import io, sys, time, random
+from pathlib import Path
 import numpy as np, pandas as pd, soundfile as sf, librosa
 from datasets import load_from_disk, Audio
 from faster_whisper import WhisperModel
@@ -37,7 +40,6 @@ def load_audio(a):
 def build_model(dev):
     compute = "int8_float16" if dev == "cuda" else "int8"
     m = WhisperModel(model_name, device=dev, compute_type=compute)
-    # Warm-up: the missing-DLL error only appears when transcribing, so test it here
     segs, _ = m.transcribe(np.zeros(16000, dtype=np.float32), language="en")
     list(segs)
     return m
@@ -59,8 +61,13 @@ for acc in ds.keys():
     for q in qids:
         audio = load_audio(d[q]["audio"])
         t0 = time.time()
-        segs, info = model.transcribe(audio, language="en", beam_size=5,
-                                      temperature=0.0, condition_on_previous_text=False)
+        segs, info = model.transcribe(
+            audio,
+            language="en",
+            beam_size=1,                     # frozen greedy decoding (no beam search)
+            temperature=0.0,
+            condition_on_previous_text=False,
+        )
         segs = list(segs)
         rows.append(dict(
             accent=acc, qid=q, system=model_name, device=device,
@@ -71,7 +78,8 @@ for acc in ds.keys():
             seconds=round(time.time() - t0, 2)))
         print(acc, q, rows[-1]["hyp"])
 
-out = f"D:/sp/pilot_asr_{model_name}_{device}.csv"
+out = Path(f"D:/sp/outputs/pilot_asr_{model_name}_{device}_greedy.csv")
+out.parent.mkdir(parents=True, exist_ok=True)
 pd.DataFrame(rows).to_csv(out, index=False)
 print("saved:", out)
 print("average seconds per clip:", round(np.mean([r["seconds"] for r in rows]), 2))
