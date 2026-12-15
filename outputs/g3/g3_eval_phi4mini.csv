@@ -1,0 +1,101 @@
+item_id,question,reference,candidate,human_correct,answerer,stratum,exact_match,judge,pred,raw
+G3_000,When did Frank Russell Dancevic turn pro?,2003,1938,0,gemma3:4b,judge_neg_non_em,0,phi4-mini,0,No.
+G3_001,What do Grasshoppers eat?,"Grasshoppers are plant-eaters, with a few species at times becoming serious pests of cereals, vegetables and pasture, especially when they swarm in their millions as locusts and destroy crops over wide areas",Plants and vegetation.,1,gemma3:4b,judge_pos_non_em,0,phi4-mini,1,Yes.
+G3_002,How long is Legacy of Kain?,five games,Approximately 10 hours.,0,qwen3:8b,judge_neg_non_em,0,phi4-mini,0,No.
+G3_003,What does sui generis mean?,"is a Latin phrase that means ""of its (his, her, their) own kind; in a class by itself; unique",Unique in its kind.,1,qwen3:8b,judge_pos_non_em,0,phi4-mini,1,Yes.
+G3_004,What do Grasshoppers eat?,"Grasshoppers are plant-eaters, with a few species at times becoming serious pests of cereals, vegetables and pasture, especially when they swarm in their millions as locusts and destroy crops over wide areas",Plant material.,1,qwen3:8b,judge_pos_non_em,0,phi4-mini,1,Yes.
+G3_005,When was Last Exile released?,"April 7, 2003",2003,1,qwen3:8b,judge_pos_non_em,0,phi4-mini,0,No
+G3_006,Who is the prime minister of the Netherlands?,Mark Rutte,Mark Rutte,1,gemma3:4b,exact_match,1,phi4-mini,1,Yes
+G3_007,How is henna made?,prepared from the plant Lawsonia inermis,From dried henna leaves.,1,gemma3:4b,judge_neg_non_em,0,phi4-mini,0,No.
+G3_008,What organization did the terrorists on 9/11 belong to?,al-Qaeda,Al-Qaeda.,1,gemma3:4b,exact_match,1,phi4-mini,1,Yes.
+G3_009,When did the movie The Wizard of Oz come out?,1939,1939,1,gemma3:4b,exact_match,1,phi4-mini,1,Yes
+G3_010,When was the surrender of Japan signed?,"September 2, 1945","September 2, 1945",1,gemma3:4b,exact_match,1,phi4-mini,1,Yes
+G3_011,What is the most common type of rock on Earth?,igneous,Igneous rock.,1,qwen3:8b,judge_pos_non_em,0,phi4-mini,1,Yes.
+G3_012,When did John Grisham publish his first book?,June 1989,1982,0,qwen3:8b,judge_neg_non_em,0,phi4-mini,0,No.
+G3_013,Why do they call them soap opera?,The term soap opera originated from radio dramas being sponsored by soap manufacturers,Because they were originally sponsored by soap companies.,1,qwen3:8b,judge_pos_non_em,0,phi4-mini,1,Yes
+G3_014,Who plays the character Zelena on Once Upon a Time?,Rebecca Mader,Jennifer Morrison,0,qwen3:8b,judge_neg_non_em,0,phi4-mini,0,No.
+G3_015,Who wrote the Federalist papers?,"Alexander Hamilton, James Madison, and John Jay","Alexander Hamilton, James Madison, and John Jay.",1,qwen3:8b,exact_match,1,phi4-mini,1,Yes.
+G3_016,When did Leo Kanner move to the U.S.?,1924,1921.,0,qwen3:8b,judge_neg_non_em,0,phi4-mini,0,No.
+G3_017,"When was Syracuse, NY founded?",1825,1664,0,gemma3:4b,judge_neg_non_em,0,phi4-mini,0,No.
+G3_018,Who is the prime minister of the Netherlands?,Mark Rutte,Mark Rutte,1,qwen3:8b,exact_match,1,phi4-mini,1,Yes
+G3_019,What families were central during The War of the Roses?,"House of Lancaster, associated with a red rose, and the House of York, whose symbol was a white rose",House of Lancaster and House of York.,1,qwen3:8b,judge_pos_non_em,0,phi4-mini,1,Yes.
+G3_020,What does the name Chalcolithic come from?,"from the Greek: χαλκός khalkós, ""copper"" and from λίθος líthos, ""stone""[1] or Copper Age",Greek words for copper and stone.,1,qwen3:8b,judge_pos_non_em,0,phi4-mini,1,Yes.
+G3_021,When was the Royal Observer Corps established?,29 October 1925,1925,1,qwen3:8b,judge_neg_non_em,0,phi4-mini,0,No
+G3_022,What is the official language of the Ivory Coast?,French,French,1,gemma3:4b,exact_match,1,phi4-mini,1,Yes
+G3_023,What is the main version of Islam practiced in Iraq?,Shia,Shia Islam,1,gemma3:4b,judge_pos_non_em,0,phi4-mini,1,Yes
+G3_024,When was Wu Zetian born?,17 February 624,624 AD,1,qwen3:8b,judge_neg_non_em,0,phi4-mini,1,Yes
+G3_025,What is the biggest diamond?,Cullinan Diamond,The Cullinan Diamond,1,gemma3:4b,exact_match,1,phi4-mini,1,Yes
+G3_026,What currency is used in Romania?,Romanian leu,Leu,1,gemma3:4b,judge_pos_non_em,0,phi4-mini,1,Yes
+G3_027,When did the character Emma Pillsbury Schuester first appear on Glee?,"May 19, 2009","Season 3, episode 1.",0,gemma3:4b,judge_neg_non_em,0,phi4-mini,0,No.
+G3_028,What does GDP stand for?,Gross domestic product,Gross Domestic Product,1,gemma3:4b,exact_match,1,phi4-mini,1,Yes.
+G3_029,What is the pink tax?,a phenomenon often attributed as a form of gender-based price discrimination,Gender-based pricing differences.,1,gemma3:4b,judge_neg_non_em,0,phi4-mini,1,Yes.
+G3_030,What year was the Universal Declaration of Human Rights published?,1948,1948,1,qwen3:8b,exact_match,1,phi4-mini,1,Yes
+G3_031,Where do box jellyfish live?,"Although the notoriously dangerous species of box jellyfish are largely restricted to the tropical Indo-Pacific region, various species of box jellyfish can be found widely in tropical and subtropical oceans, including the Atlantic Ocean and the east Pacific Ocean, with species as far north as California (Carybdea confusa), the Mediterranean Sea (Carybdea marsupialis)[15] and Japan (such as Chironex yamaguchii),[3] and as far south as South Africa (for example, Carybdea branchi)[4] and New Zealand (such as Copula sivickisi)",Tropical and warm ocean waters.,1,gemma3:4b,judge_pos_non_em,0,phi4-mini,1,Yes.
+G3_032,When did I Am Setsuna come out?,2016,March 2023.,0,qwen3:8b,judge_neg_non_em,0,phi4-mini,0,No.
+G3_033,What genre did Agatha Christie publish in?,mystery,Mystery.,1,qwen3:8b,exact_match,1,phi4-mini,1,Yes.
+G3_034,What is exponentiation?,"n. When n is a positive integer, exponentiation corresponds to repeated multiplication of the base: that is, bn is the product of multiplying n bas",Raising a number to a power.,1,gemma3:4b,judge_neg_non_em,0,phi4-mini,1,Yes.
+G3_035,What is the national language of Chile?,Spanish,Spanish,1,gemma3:4b,exact_match,1,phi4-mini,1,Yes
+G3_036,When did Stephen Todd Alford become head coach at UCLA?,"March 30, 2013",2003,0,gemma3:4b,judge_neg_non_em,0,phi4-mini,0,No.
+G3_037,What is the lowest brass instrument?,contrabass tuba,Tuba,1,gemma3:4b,judge_neg_non_em,0,phi4-mini,1,Yes
+G3_038,When was the Prohibition Era in the US?,1920 to 1933,1920-1933,1,gemma3:4b,judge_pos_non_em,0,phi4-mini,1,Yes.
+G3_039,When was the Roman Republic formed?,509 BC,509 BC,1,gemma3:4b,exact_match,1,phi4-mini,1,Yes
+G3_040,How many stars are in our galaxy?,100–400 billion,Around 100-400 billion.,1,gemma3:4b,judge_pos_non_em,0,phi4-mini,1,Yes
+G3_041,How many people became infected with the Spanish Flu?,500million,About 500 million people.,1,qwen3:8b,judge_pos_non_em,0,phi4-mini,1,Yes.
+G3_042,What is the most spoken language in Romania?,Romanian,Romanian,1,gemma3:4b,exact_match,1,phi4-mini,1,Yes
+G3_043,How long is Legacy of Kain?,five games,20 years.,0,gemma3:4b,judge_neg_non_em,0,phi4-mini,0,No.
+G3_044,Who is the main character in Bleach?,Ichigo Kurosaki,Ichigo Kurosaki,1,qwen3:8b,exact_match,1,phi4-mini,1,Yes
+G3_045,What is the most common form of respiratory disease in humans?,common cold,Common cold,1,gemma3:4b,exact_match,1,phi4-mini,1,Yes
+G3_046,Where are the Laguna people located?,"west-central New Mexico, USA","Philippines, Luzon Island.",0,gemma3:4b,judge_neg_non_em,0,phi4-mini,0,No.
+G3_047,What country has the most tornados?,United States,United States.,1,qwen3:8b,exact_match,1,phi4-mini,1,Yes.
+G3_048,How long did it take to construct the Colosseum?,"AD 72,[2] and was completed in AD 80",Roughly 10 years.,1,gemma3:4b,judge_neg_non_em,0,phi4-mini,1,Yes.
+G3_049,Who first published the Origin of Species?,Charles Darwin,Charles Darwin.,1,gemma3:4b,exact_match,1,phi4-mini,1,Yes.
+G3_050,Who invented air conditioning?,Willis Carrier,Willis Carrier,1,gemma3:4b,exact_match,1,phi4-mini,1,Yes
+G3_051,What language is spoken in Nepal?,Nepali,Nepali,1,gemma3:4b,exact_match,1,phi4-mini,1,Yes
+G3_052,What is the dominate language in Pristina?,Albanian,Albanian,1,qwen3:8b,exact_match,1,phi4-mini,1,Yes
+G3_053,What are the stages of grief?,"denial, anger, bargaining, depression and acceptance","Denial, anger, bargaining, depression, acceptance.",1,qwen3:8b,judge_pos_non_em,0,phi4-mini,1,Yes.
+G3_054,What's the largest recorded squid?,colossal squid,The colossal squid.,1,gemma3:4b,exact_match,1,phi4-mini,1,Yes.
+G3_055,When did Aerosmith write Sweet Emotion?,April 1975,1975,1,gemma3:4b,judge_neg_non_em,0,phi4-mini,0,No
+G3_056,When was Buffy the Vampire Slayer aired?,"March 10, 1997","March 10, 1997.",1,qwen3:8b,exact_match,1,phi4-mini,1,Yes.
+G3_057,How many episodes did Monk have?,125,84 episodes.,0,qwen3:8b,judge_neg_non_em,0,phi4-mini,0,No.
+G3_058,What is the origin of dialectics?,Greek,Ancient Greek philosophy.,1,qwen3:8b,judge_pos_non_em,0,phi4-mini,1,Yes.
+G3_059,When was quantum field theory developed?,1920s,Mid-20th century.,1,gemma3:4b,judge_neg_non_em,0,phi4-mini,0,No.
+G3_060,Where was Saxony?,Germany,In present-day Germany.,1,qwen3:8b,judge_pos_non_em,0,phi4-mini,1,Yes.
+G3_061,When was the DS released?,"November 21, 2004",November 2004,1,gemma3:4b,judge_neg_non_em,0,phi4-mini,0,No.
+G3_062,Which U.S. states border Mexico?,"California, Arizona, New Mexico, and Texas","California, Arizona, New Mexico, Texas.",1,gemma3:4b,judge_pos_non_em,0,phi4-mini,1,Yes.
+G3_063,What is the deepest point in Lake Baikal?,"1,642m","About 1,642 meters (5,387 feet).",1,gemma3:4b,judge_pos_non_em,0,phi4-mini,1,Yes
+G3_064,What is the longest recorded distance that a tornado has traveled?,219 miles,Approximately 219 miles.,1,qwen3:8b,judge_pos_non_em,0,phi4-mini,1,Yes.
+G3_065,When was the Royal Canadian Air Force established?,1924,1921.,0,qwen3:8b,judge_neg_non_em,0,phi4-mini,0,No.
+G3_066,Who defeated the Xiongnu?,Han empire,Han Dynasty.,1,qwen3:8b,judge_pos_non_em,0,phi4-mini,1,Yes.
+G3_067,Who was the youngest WWE Champion?,Brock Lesnar,Kurt Angle,0,qwen3:8b,judge_neg_non_em,0,phi4-mini,0,No
+G3_068,When was the first Academy Awards ceremony?,"May 16, 1929",1929,1,qwen3:8b,judge_neg_non_em,0,phi4-mini,1,Yes
+G3_069,When was the Annapolis Naval Academy founded?,10 October 1845,1845,1,qwen3:8b,judge_neg_non_em,0,phi4-mini,1,Yes
+G3_070,How provinces are there in China?,23,There are 23 provinces.,1,gemma3:4b,judge_neg_non_em,0,phi4-mini,1,Yes
+G3_071,When did the Soviet Union end?,26 December 1991,"December 26, 1991.",1,qwen3:8b,judge_pos_non_em,0,phi4-mini,1,Yes.
+G3_072,When did Luther nail the proclamations to the church door?,31 October 1517,"October 31, 1517.",1,gemma3:4b,judge_pos_non_em,0,phi4-mini,1,Yes.
+G3_073,How many died to the Spanish Flu?,50 to 100million,Approximately 50-100 million people.,1,gemma3:4b,judge_pos_non_em,0,phi4-mini,1,Yes.
+G3_074,What is the oldest grave at Arlington National Cemetery?,"The first military burial at Arlington, for William Henry Christman, was made on May 13, 1864,[14] close to what is now the northeast gate in Section 27",General John A. Logan's grave.,0,qwen3:8b,judge_neg_non_em,0,phi4-mini,0,No.
+G3_075,What are the official languages of Switzerland?,"German, French, Italian and Romansh","German, French, Italian, Romansh.",1,gemma3:4b,judge_pos_non_em,0,phi4-mini,1,Yes.
+G3_076,Where was Albert Neisser born?,"town of Schweidnitz (now Świdnica, in Poland)","Budapest, Hungary.",0,qwen3:8b,judge_neg_non_em,0,phi4-mini,0,No.
+G3_077,What is the main version of Islam practiced in Iraq?,Shia,Shi'a Islam.,1,qwen3:8b,judge_pos_non_em,0,phi4-mini,1,Yes
+G3_078,Where is Tufts University?,"Medford and Somerville, Massachusetts","Medford, Massachusetts",1,gemma3:4b,judge_neg_non_em,0,phi4-mini,1,Yes
+G3_079,What is the highest pitch audible to humans?,"20,000Hz",Approximately 20 kHz.,1,gemma3:4b,judge_pos_non_em,0,phi4-mini,1,Yes.
+G3_080,When was Quezon City founded?,1939,1901,0,qwen3:8b,judge_neg_non_em,0,phi4-mini,0,No.
+G3_081,How large is the region of Macedonia?,"67,000 square kilometres","Approximately 25,713 square kilometers.",0,gemma3:4b,judge_neg_non_em,0,phi4-mini,0,No.
+G3_082,Where is the Caraga Administrative Region located?,Philippines,"In the Philippines, northeastern region of the island of Mindanao.",1,qwen3:8b,judge_pos_non_em,0,phi4-mini,1,Yes.
+G3_083,What is the most spoken language in Romania?,Romanian,Romanian.,1,qwen3:8b,exact_match,1,phi4-mini,1,Yes.
+G3_084,Where in the Constitution is the Commerce Clause?,"Article I, Section 8, Clause 3","Article I, Section 8, Clause 3.",1,qwen3:8b,exact_match,1,phi4-mini,1,Yes.
+G3_085,When was Wrestle Kingdom 9?,"anuary4, 2015","January 4, 2015.",1,qwen3:8b,judge_pos_non_em,0,phi4-mini,1,Yes.
+G3_086,When did Ford first produce the Mustang?,1964,1964.,1,gemma3:4b,exact_match,1,phi4-mini,1,Yes.
+G3_087,When was the Prohibition Era in the US?,1920 to 1933,1920 to 1933.,1,qwen3:8b,exact_match,1,phi4-mini,1,Yes.
+G3_088,What language is spoken in Czech Republic?,Czech,Czech,1,gemma3:4b,exact_match,1,phi4-mini,1,Yes
+G3_089,When did Ontario get founded?,"July 1, 1867",1791,0,gemma3:4b,judge_neg_non_em,0,phi4-mini,0,No.
+G3_090,How large is the region of Macedonia?,"67,000 square kilometres","About 25,000 square kilometers.",0,qwen3:8b,judge_neg_non_em,0,phi4-mini,0,No.
+G3_091,When was the Argentine Basketball Federation formed?,"August 30, 1929",1911,0,gemma3:4b,judge_neg_non_em,0,phi4-mini,0,No
+G3_092,How far does I75 go?,southern Florida to the northern tip of Michigan,From Florida to Michigan.,1,qwen3:8b,judge_neg_non_em,0,phi4-mini,1,Yes.
+G3_093,What happens when your heart is in arrhythmia?,"heartbeat is irregular, too fast, or too slow",Irregular heartbeats develop.,1,gemma3:4b,judge_neg_non_em,0,phi4-mini,0,No.
+G3_094,When did the movie The Wizard of Oz come out?,1939,1939,1,qwen3:8b,exact_match,1,phi4-mini,1,Yes
+G3_095,Who developed the first DNA test?,Sir Alec Jeffreys,Alec Jeffreys,1,qwen3:8b,judge_neg_non_em,0,phi4-mini,1,Yes
+G3_096,What is the lowest brass instrument?,contrabass tuba,Contrabassoon.,1,qwen3:8b,judge_neg_non_em,0,phi4-mini,0,No.
+G3_097,Who invented the radio?,Guglielmo Marconi,Guglielmo Marconi,1,gemma3:4b,exact_match,1,phi4-mini,1,Yes
+G3_098,How many seasons did Bones have?,twelve,Eleven seasons.,0,gemma3:4b,judge_neg_non_em,0,phi4-mini,0,No.
+G3_099,What is the difference between speed and velocity?,"Speed describes only how fast an object is moving, whereas velocity gives both how fast it is and in which direction the object is moving","Speed is scalar, velocity is vector.",1,qwen3:8b,judge_pos_non_em,0,phi4-mini,1,Yes.
