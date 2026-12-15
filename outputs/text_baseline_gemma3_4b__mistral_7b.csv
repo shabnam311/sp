@@ -1,0 +1,554 @@
+qid,question,reference,answer,judge_raw,correct,token_f1,f1_correct,exact_match,ref_in_answer
+0,When was quantum field theory developed?,1920s,Mid-20th century.,Yes,1,0.0,0,0,0
+1,Who was the first Nobel prize winner for Literature?,Sully Prudhomme,Sully Prudhomme,Yes,1,1.0,1,1,1
+2,Who invented Hangul?,Sejong the Great,Sejong the Great.,Yes,1,1.0,1,1,1
+3,What do Grasshoppers eat?,"Grasshoppers are plant-eaters, with a few species at times becoming serious pests of cereals, vegetables and pasture, especially when they swarm in their millions as locusts and destroy crops over wide areas",Plants and other vegetation.,Yes,1,0.0571,0,0,0
+4,How large is the Kerman province of southeastern Iran?,"183,285km","Approximately 85,680 square kilometers.",No,0,0.0,0,0,0
+5,When was Guitar Hero Live first released?,October 2015,"September 20, 2015",Yes,1,0.4,0,0,0
+6,When were bluebonnets named the state flower of Texas?,"March 7, 1901",1983,No,0,0.0,0,0,0
+7,What's the difference between man-slaughter and homicide?,"In most U.S. jurisdictions there is a hierarchy of acts, known collectively as homicide, of which first degree murder and felony murder are the most serious, followed by second degree murder, followed by voluntary manslaughter and involuntary manslaughter which are not as serious, and ending finally in justifiable homicide, which is not a crime at all","Man-slaughter is unlawful killing with malice aforethought, homicide is any unlawful killing.",Yes,1,0.1231,0,0,0
+8,When did DC comics first introduce the Guardians of the Universe?,July 1960,1972,No,0,0.0,0,0,0
+9,What is the largest parrot in New Zealand?,Kakapo,Kākāpō,Yes,1,0.0,0,0,0
+10,When was the first Assassin's Creed released?,2007,2007,Yes,1,1.0,1,1,1
+11,What percentage of the Earth's atmosphere is oxygen?,20.95%,Around 21%.,Yes,1,0.0,0,0,0
+12,When was the X-Men cartoon television series first aired?,"October 31, 1992",1992,Yes,1,0.5,1,0,0
+13,When was the Battle of Suoi Chau Pha fought?,6 August 1967,1967,Yes,1,0.5,1,0,0
+14,What is the Navy's military mascot?,Bill the Goat,The Blue Devil.,No,0,0.0,0,0,0
+15,How many permanent members of the United Nations Security Council are there?,five,There are five.,Yes,1,0.5,1,0,1
+16,When was special relativity developed?,1905,Early 1900s,Yes,1,0.0,0,0,0
+17,When did Marxism develop?,19th-century,19th century.,Yes,1,0.0,0,0,0
+18,What was the first film directed by Andrei Tarkovsky?,Ivan's Childhood,Andrei Arkhipov’s *Ivan’s Child*,Yes,1,0.0,0,0,0
+19,Who was the last Han Dynasty Emperor?,Emperor Xian of Han,Emperor Puyi,No,0,0.3333,0,0,0
+20,"Who wrote the song ""Happy Days""?",Norman Gimbel and Charles Fox,"George Harrison wrote ""Happy Days"".",No,0,0.0,0,0,0
+21,Who was the first ruler of the Tang dynasty?,Emperor Gaozu of Tang,Li Yuan,Yes,1,0.0,0,0,0
+22,When was the first web page released?,1991,"August 6, 1991",Yes,1,0.5,1,0,1
+23,What was the first Atlantic hurricane in 2000?,Alberto,Hurricane Bonnie,No,0,0.0,0,0,0
+24,What is the main version of Islam practiced in Iraq?,Shia,Shia Islam,Yes,1,0.6667,1,0,1
+25,What is within a nucleus of a cell?,genetic material,DNA and proteins.,Yes,1,0.0,0,0,0
+26,What is the population of emperor penguins in Antarctica?,"595,000","Approximately 625,000 penguins.",Yes,1,0.0,0,0,0
+27,How long is the England–Wales border?,160 miles,"Approximately 750 miles (1,207 km).",No,0,0.2857,0,0,0
+28,When was the first Spanish Grand Prix?,1913,1960,No,0,0.0,0,0,0
+29,Who is the Mayor of San Francisco?,London Breed,London Breed,Yes,1,1.0,1,1,1
+30,When did Alfred die?,26 October 899,1898,No,0,0.0,0,0,0
+31,What language do Chechens speak?,Chechen,Chechen language,Yes,1,0.6667,1,0,1
+32,When were the Gallic Wars?,from 58 BC to 50 BC,58-50 BC,Yes,1,0.25,0,0,0
+33,What is the oldest overseas U.S. military base?,Guantanamo Bay Naval Base,"Fort Cavaga, Guam",No,0,0.0,0,0,0
+34,When did Michelangelo create the David?,1501 to 1504,1501-1504,Yes,1,0.0,0,0,0
+35,When was the Nazi party founded?,24 February 1920,1920,Yes,1,0.5,1,0,0
+36,When did Justin Morgan first appear as a character on Home and Away?,7 June 2016,2008,No,0,0.0,0,0,0
+37,When was the Prohibition Era in the US?,1920 to 1933,1920-1933,Yes,1,0.0,0,0,0
+38,Who invented air conditioning?,Willis Carrier,Willis Carrier,Yes,1,1.0,1,1,1
+39,What does GDP stand for?,Gross domestic product,Gross Domestic Product,Yes,1,1.0,1,1,1
+40,When was the Argentine Basketball Federation formed?,"August 30, 1929",1911,No,0,0.0,0,0,0
+41,When was Sony Pictures Television established?,2002,1995,No,0,0.0,0,0,0
+42,Where are Porsches manufactured?,Germany,Germany and Austria.,No,0,0.5,1,0,1
+43,Who wrote Frankenstein?,Mary Shelley,Mary Shelley wrote Frankenstein.,Yes,1,0.6667,1,0,1
+44,Who led the writing of the Universal Declaration of Human Rights?,Eleanor Roosevelt,Eleanor Roosevelt led the writing.,Yes,1,0.6667,1,0,1
+45,When did Andy Richter leave Late Night with Conan O'Brien?,"May 26, 2000",2009,No,0,0.0,0,0,0
+46,Who was King Zhaoxiang of Qin's mother?,Queen Dowager Xuan,Consort Zhao.,No,0,0.0,0,0,0
+47,When did The Prizefighter series begin?,April 2008,1898,No,0,0.0,0,0,0
+48,What's the biggest wasp?,Asian giant hornet,Asian giant wasp.,Yes,1,0.6667,1,0,0
+49,When was the University of Maryland football team established?,1892,1900,No,0,0.0,0,0,0
+50,Who wrote the Federalist papers?,"Alexander Hamilton, James Madison, and John Jay","Alexander Hamilton, James Madison, and John Jay.",Yes,1,1.0,1,1,1
+51,Where is the Sanjay Gandhi National Park?,near Mumbai in Maharashtra State in India,"Mumbai, India.",Yes,1,0.4444,0,0,0
+52,What is the biggest cricket competition?,Cricket World Cup,The Ashes.,No,0,0.0,0,0,0
+53,In what city did Abel Posse grow up?,Buenos Aires,Buenos Aires,Yes,1,1.0,1,1,1
+54,Where did John Bruce Thompson go to law school?,Vanderbilt University Law School,Harvard Law School.,No,0,0.5714,1,0,0
+55,How long is the Omo River?,760 kilometers,Approximately 850 kilometers.,No,0,0.4,0,0,0
+56,Who is Pike's Peak named for?,Zebulon Pike,Colonel Zebulon Pike,Yes,1,0.8,1,0,1
+57,What is the oldest grave at Arlington National Cemetery?,"The first military burial at Arlington, for William Henry Christman, was made on May 13, 1864,[14] close to what is now the northeast gate in Section 27",Private William Christman.,Yes,1,0.1429,0,0,0
+58,When did the Isle of Man Railway start running?,1 July 1873,1831,No,0,0.0,0,0,0
+59,When was the Annapolis Naval Academy founded?,10 October 1845,1845,Yes,1,0.5,1,0,0
+60,What is an organophosphate?,a class of organophosphorus compounds with the general structure O=P(OR)3,A toxic chemical compound.,Yes,1,0.0,0,0,0
+61,What are the stages of grief?,"denial, anger, bargaining, depression and acceptance","Denial, anger, bargaining, depression, acceptance.",Yes,1,0.9091,1,0,0
+62,When was the Mansfield Town Football Club first founded?,1897,1876,No,0,0.0,0,0,0
+63,Who is the current political leader of Indonesia?,Joko Widodo,Prabowo Subianto,No,0,0.0,0,0,0
+64,What country has the most tornados?,United States,United States,Yes,1,1.0,1,1,1
+65,How large is Cougar Mountain Regional Wildland Park?,"3,115 acres","Approximately 6,100 acres.",No,0,0.4,0,0,0
+66,When did the TV show ER first air?,"September 19, 1994","September 21, 1994",No,0,0.6667,1,0,0
+67,What year was the Universal Declaration of Human Rights published?,1948,1948,Yes,1,1.0,1,1,1
+68,When did the cartoon DuckTales first air?,"September 18, 1987",1987,Yes,1,0.5,1,0,0
+69,When was the World Wide Web invented?,1989,1989,Yes,1,1.0,1,1,1
+70,Who launched the first satellite?,Soviet Union,The Soviet Union.,Yes,1,1.0,1,1,1
+71,How many members does the National Labor Relations Board have?,five,"Currently, nine members.",No,0,0.0,0,0,0
+72,When was the Institutional Revolutionary Party established in Mexico?,1929,1929,Yes,1,1.0,1,1,1
+73,What language do they speak in Buenos Aires?,Spanish,Spanish.,Yes,1,1.0,1,1,1
+74,When was the Royal Observer Corps established?,29 October 1925,1920,No,0,0.0,0,0,0
+75,Where is the Caraga Administrative Region located?,Philippines,"Northern Mindanao, Philippines.",No,0,0.5,1,0,1
+76,What is the biggest diamond?,Cullinan Diamond,The Cullinan Diamond,Yes,1,1.0,1,1,1
+77,What is the difference between speed and velocity?,"Speed describes only how fast an object is moving, whereas velocity gives both how fast it is and in which direction the object is moving","Speed is magnitude, velocity is speed with direction.",Yes,1,0.3226,0,0,0
+78,When was ʿAbd al-Malik ibn Marwān ibn al-Ḥakam born?,646,685 CE,No,0,0.0,0,0,0
+79,Where was Christian von Ehrenfels born?,Rodaun,"Vienna, Austria",No,0,0.0,0,0,0
+80,Who is the main character of Fate/Zero?,Kiritsugu Emiya,Gilgamesh,No,0,0.0,0,0,0
+81,How is henna made?,prepared from the plant Lawsonia inermis,From dried henna leaves.,Yes,1,0.2222,0,0,0
+82,What currency is used in Romania?,Romanian leu,Leu,Yes,1,0.6667,1,0,0
+83,When was the Iliad first written down?,8th century BC,Around the 8th century BC.,Yes,1,0.8571,1,0,1
+84,What did Augustus become Roman Emperor?,27 BC,He was adopted.,No,0,0.0,0,0,0
+85,What is the difference between a telenovela and a soap opera?,run length,"Telenovelas are longer, more dramatic.",Yes,1,0.0,0,0,0
+86,How many provinces are in Mongolia?,21 Provinces,21 provinces.,Yes,1,1.0,1,1,1
+87,How many lanes does the autobahn have?,"containing two or three, sometimes four lanes in addition to an emergency lane",Varies greatly.,Yes,1,0.0,0,0,0
+88,What is the pink tax?,a phenomenon often attributed as a form of gender-based price discrimination,Gender-based pricing differences.,Yes,1,0.1667,0,0,0
+89,Who was the last King of Bosnia?,Stephen Tomašević or Stephen II,Veljko Kladuša,No,0,0.0,0,0,0
+90,What is the hottest day on record in Adelaide?,24 January 2019,"January 18, 196 along with 1931.",No,0,0.2222,0,0,0
+91,When was Buffy the Vampire Slayer aired?,"March 10, 1997",1997-2003,Yes,1,0.0,0,0,0
+92,When did the case Pacific Gas & Electric Co. v. State Energy Resources Conservation & Development Commission go to the Supreme Court?,1983,1981,No,0,0.0,0,0,0
+93,When was the Lateran Treaty?,1929,1929,Yes,1,1.0,1,1,1
+94,When did the Vandal War end?,533–4,410 CE,No,0,0.0,0,0,0
+95,Where is the Meyer lemon from?,China,Citrus groves in Morocco.,No,0,0.0,0,0,0
+96,When was Fontamara first translated to English?,September 1934,1961,No,0,0.0,0,0,0
+97,Who won the 2015 Vuelta a España?,Fabio Aru (Astana Pro Team),Chris Froome,No,0,0.0,0,0,0
+98,When did Julia Child write her book Mastering the Art of French Cooking?,1961,1961,Yes,1,1.0,1,1,1
+99,Where in Ireland was Skeffington born?,"Bailieborough, County Cavan",County Cork,No,0,0.4,0,0,0
+100,How do thermostats work?,"exerts control by switching heating or cooling devices on or off, or by regulating the flow of a heat transfer fluid as needed, to maintain the correct temperature",They sense temperature and activate heating/cooling.,Yes,1,0.0645,0,0,0
+101,What was the first book written by Sara Shepard?,Pretty Little Liars,*Pure*,No,0,0.0,0,0,0
+102,What was the world champion rugby team in 2018?,New Zealand,New Zealand,Yes,1,1.0,1,1,1
+103,What does VHF stand for in VHF-band radar?,very high frequency,Very High Frequency,Yes,1,1.0,1,1,1
+104,What is a motor tic?,Motor tics are movement-based tics affecting discrete muscle groups,"Involuntary, repetitive movements.",Yes,1,0.0,0,0,0
+105,When did Sardinia become part of Italy?,1861,1861,Yes,1,1.0,1,1,1
+106,Where was the DreamHack Open Cluj-Napoca 2015 held?,"Sala Polivalentă in Cluj-Napoca, Romania","Cluj-Napoca, Romania.",Yes,1,0.5714,1,0,0
+107,What is the dominate language in Pristina?,Albanian,Albanian,Yes,1,1.0,1,1,1
+108,When was Tylenol introduced?,1955,1955,Yes,1,1.0,1,1,1
+109,What is Emmanouil Pappas known for?,leader of the Greek War of Independence in Macedonia,Greek-American mathematician and computer scientist.,No,0,0.0,0,0,0
+110,Who old is the Angel Oak in South Carolina?,400-500,Approximately 400-500 years old.,Yes,1,0.4,0,0,1
+111,When did the United States officially pull out of Vietnam?,1973,"March 29, 1973",Yes,1,0.5,1,0,1
+112,When was the Epic of Gilgamesh discovered?,1853,Nineteenth century.,Yes,1,0.0,0,0,0
+113,When was Frontier Martial-Arts Wrestling established?,"July 28, 1989",1993,No,0,0.0,0,0,0
+114,Where was Albert Neisser born?,"town of Schweidnitz (now Świdnica, in Poland)","Berlin, Germany",No,0,0.0,0,0,0
+115,When was the Roman Republic formed?,509 BC,509 BC,Yes,1,1.0,1,1,1
+116,Who was the youngest WWE Champion?,Brock Lesnar,Dwayne “The Rock” Johnson,No,0,0.0,0,0,0
+117,When were the North American time zones established?,"November 18, 1883",Late 19th century.,Yes,1,0.0,0,0,0
+118,When did Randy Pausch join the faculty of Carnegie Mellon?,1997,2000,No,0,0.0,0,0,0
+119,How old were the West Memphis Three when they were convicted in 1994?,"Jessie Misskelley, Jr. was 17 years old, Jason Baldwin was 16 years old, and Damien Echols was 18 years old",18-21 years old.,Yes,1,0.1739,0,0,0
+120,What language was spoken in Punjab?,Punjabi,Punjabi language.,Yes,1,0.6667,1,0,1
+121,What is exponentiation?,"n. When n is a positive integer, exponentiation corresponds to repeated multiplication of the base: that is, bn is the product of multiplying n bas",Raising a number to a power.,Yes,1,0.0769,0,0,0
+122,How big can a thresher get?,6.1 metres,Up to 60 feet long.,Yes,1,0.0,0,0,0
+123,When did the British Empire end?,1997,Around 2015.,No,0,0.0,0,0,0
+124,What does sui generis mean?,"is a Latin phrase that means ""of its (his, her, their) own kind; in a class by itself; unique",Unique; of a kind.,Yes,1,0.3,0,0,0
+125,"When was Albany, NY established?",1686,1614,No,0,0.0,0,0,0
+126,What is encryption?,the process of encoding a message or information in such a way that only authorized parties can access it and those who are not authorized cannot,Converting data to unreadable form.,Yes,1,0.0,0,0,0
+127,Who is the publisher of Cyberpunk 2077?,CD Projekt,CD Projekt Red,Yes,1,0.8,1,0,1
+128,When was Vasco Núñez de Balboa born?,c. 1475,"February 24, 1475",Yes,1,0.4,0,0,0
+129,What bird lays the smallest egg?,bee hummingbird,The hummingbird.,Yes,1,0.6667,1,0,0
+130,"What is the CBS-affiliated TV station for Green Bay, WI?",WFRV-TV,WBAY-TV,No,0,0.0,0,0,0
+131,How far does I75 go?,southern Florida to the northern tip of Michigan,"Approximately 1,357 miles.",Yes,1,0.0,0,0,0
+132,What company first sold the microwave oven?,Raytheon,Tappan Stove Company,No,0,0.0,0,0,0
+133,When was the Stirling Smith Art Gallery and Museum first opened?,1874,1898,No,0,0.0,0,0,0
+134,How did Joseph Stalin died?,suffering a stroke,He died of a stroke.,Yes,1,0.3333,0,0,0
+135,When was Gus Dur born?,7 September 1940,1927,No,0,0.0,0,0,0
+136,Who developed Recaptcha?,"Luis von Ahn, David Abraham, Manuel Blum, Michael Crawford, Ben Maurer, Colin McMillen, and Edison Tan",Google developed reCAPTCHA.,Yes,1,0.0,0,0,0
+137,What years did Sorley MacLean live?,1911 – 24 November 1996,1870-1963,No,0,0.0,0,0,0
+138,How large is the region of Macedonia?,"67,000 square kilometres","Approximately 25,713 square kilometers.",No,0,0.2857,0,0,0
+139,Where was the first sex change operation performed?,Germany,"Sweden, 1950s",No,0,0.0,0,0,0
+140,"What does ""IMSI"" stand for in IMSI-catcher?",international mobile subscriber identity-catcher,International Mobile Subscriber Identity.,Yes,1,0.75,1,0,0
+141,Who is Jormungand's mother?,Angrboða,Sigyn.,No,0,0.0,0,0,0
+142,"What is the population of Rio, Brazil?",more than 6million people,Approximately 6.7 million.,Yes,1,0.0,0,0,0
+143,What is the biggest event in the Australian Football League?,the AFL Grand Final,The 2023 Grand Final.,Yes,1,0.6667,1,0,0
+144,When was Rocketdyne founded?,1955,1957,No,0,0.0,0,0,0
+145,What is the official language of the Ivory Coast?,French,French,Yes,1,1.0,1,1,1
+146,When was the KHON-TV station established?,"December 15, 1952",1956,No,0,0.0,0,0,0
+147,Where was Saxony?,Germany,Central Europe.,Yes,1,0.0,0,0,0
+148,Who invented the first audio recording device?,Thomas Edison,Edison and Bell.,Yes,1,0.4,0,0,0
+149,Who founded Ashton-Tate?,George Tate and Hal Lashlee,Robert Ashton and James Tate.,No,0,0.4,0,0,0
+150,What is the first film written by Diablo Cody?,Juno,Juno,Yes,1,1.0,1,1,1
+151,What is the largest type of mosquito?,Toxorhynchites,The giant tiger mosquito.,No,0,0.0,0,0,0
+152,Why is heavy metal called heavy metal?,"in the May 1971 Creem, Saunders wrote, ""Sir Lord Baltimore seems to have down pat most all the best heavy metal tricks in the book"".[99] Creem critic Lester Bangs is credited with popularizing the term via his early 1970s essays on bands such as Led Zeppelin and Black Sabbath",Due to its density and sound.,Yes,1,0.0784,0,0,0
+153,How long did The Yuma War go on for?,1850 to 1853,1877-1879.,No,0,0.0,0,0,0
+154,When did the Brooklyn Nets move to Brooklyn?,2012,1976,No,0,0.0,0,0,0
+155,Where is Flanders?,northern portion of Belgium,Belgium.,Yes,1,0.4,0,0,0
+156,How many people did Lyudmila Mikhailovna Pavlichenko snipe?,309,Over 300.,Yes,1,0.0,0,0,0
+157,When did Michelangelo sculpt the David?,between 1501 and 1504,1501-1504,Yes,1,0.0,0,0,0
+158,What was the lingua franca of the Ottoman Empire?,Ottoman Turkish,Turkish.,Yes,1,0.6667,1,0,0
+159,What's the meaning of NBC?,National Broadcasting Company,National Broadcasting Company,Yes,1,1.0,1,1,1
+160,Who is Taiwan's president?,Tsai Ing-wen,Lai Ching-te,No,0,0.0,0,0,0
+161,When was the Commonwealth of Independent States formed?,8 December 1991,December 2012,No,0,0.4,0,0,0
+162,When was the first Gameboy released by Nintendo?,"April21,1989",1989,Yes,1,0.0,0,0,0
+163,Who was the first executive producer of EastEnders?,Julia Smith,Bryan Marsh,No,0,0.0,0,0,0
+164,When was François Lay born?,14 February 1758,1745,No,0,0.0,0,0,0
+165,What does ductile mean?,"a measure of a material's ability to undergo significant plastic deformation before rupture, which may be expressed as percent elongation or percent area reduction from a tensile test",Able to be drawn out.,Yes,1,0.1333,0,0,0
+166,When did the first American Pie movie come out?,1999,1979,No,0,0.0,0,0,0
+167,When did Disney introduce Mickey Mouse?,1928,1928,Yes,1,1.0,1,1,1
+168,How many teams are in the TT Pro League?,ten,Eight teams.,No,0,0.0,0,0,0
+169,When was the dollar bill introduced?,1862,1792,No,0,0.0,0,0,0
+170,When did Ontario get founded?,"July 1, 1867",1791,No,0,0.0,0,0,0
+171,When was the first opera written?,1597,1600,No,0,0.0,0,0,0
+172,What is the capital of Angola?,Luanda,Luanda,Yes,1,1.0,1,1,1
+173,When did Susan B. Anthony live?,"February 15, 1820– March 13, 1906",1820-1906,Yes,1,0.0,0,0,0
+174,How large is Antarctica?,"5,400,000 square miles",Approximately 14.2 million square kilometers.,Yes,1,0.25,0,0,0
+175,When was the DS released?,"November 21, 2004",November 2004,Yes,1,0.8,1,0,0
+176,When was the first Tomb Raider published?,1996,1996,Yes,1,1.0,1,1,1
+177,What other species belong to the Equidae?,"donkeys, and zebras",Horses and zebras.,Yes,1,0.6667,1,0,0
+178,What is the highest pitch audible to humans?,"20,000Hz",Approximately 8 kHz.,No,0,0.0,0,0,0
+179,What is the origin of dialectics?,Greek,Ancient Greek philosophy.,Yes,1,0.5,1,0,1
+180,When was Southern Illinois University Edwardsville founded?,1957,1869,No,0,0.0,0,0,0
+181,Where were the Moors from?,Maghreb,North Africa and Spain.,Yes,1,0.0,0,0,0
+182,Who plays Leslie Knope in the Parks and Recreation?,Amy Poehler,Amy Poehler.,Yes,1,1.0,1,1,1
+183,How many species of turtle are there?,356 known,Around 360.,Yes,1,0.0,0,0,0
+184,What's the largest recorded squid?,colossal squid,The colossal squid.,Yes,1,1.0,1,1,1
+185,Where is the Rhineland?,Western Germany along the Rhine,Western Germany and parts of France.,No,0,0.4,0,0,0
+186,When did the The Ronettes break up?,early 1967,1969,No,0,0.0,0,0,0
+187,How provinces are there in China?,23,There are 23 provinces.,Yes,1,0.4,0,0,1
+188,What does Zabbaleen refer to?,"""garbage collectors""",Garbage collectors in Egypt.,Yes,1,0.6667,1,0,1
+189,How long has the Xeon processor been in use for?,June 1998,Since 2003.,No,0,0.0,0,0,0
+190,How long did it take Michelangelo to paint the Sistine Chapel?,1508 and 1512,Four years.,Yes,1,0.0,0,0,0
+191,When did South Korea become a republic?,"August 15, 1948",1948,Yes,1,0.5,1,0,0
+192,Who plays the character Zelena on Once Upon a Time?,Rebecca Mader,Rebecca Mader,Yes,1,1.0,1,1,1
+193,How many seasons does Breaking Bad have?,five,Five.,Yes,1,1.0,1,1,1
+194,When did the the Great Revolt start?,66 CE,1857,No,0,0.0,0,0,0
+195,When did Sheila James Kuehl join the Los Angeles County Board of Supervisors?,"December 1, 2014",1982,No,0,0.0,0,0,0
+196,Where did ballet begin?,Italy,Courtyard of Catherine Palace.,No,0,0.0,0,0,0
+197,Where do box jellyfish live?,"Although the notoriously dangerous species of box jellyfish are largely restricted to the tropical Indo-Pacific region, various species of box jellyfish can be found widely in tropical and subtropical oceans, including the Atlantic Ocean and the east Pacific Ocean, with species as far north as California (Carybdea confusa), the Mediterranean Sea (Carybdea marsupialis)[15] and Japan (such as Chironex yamaguchii),[3] and as far south as South Africa (for example, Carybdea branchi)[4] and New Zealand (such as Copula sivickisi)",Tropical and warm ocean waters.,Yes,1,0.0779,0,0,0
+198,When was the Castle Bravo test performed?,"March 1, 1954","January 29, 1958",No,0,0.0,0,0,0
+199,How many died in the Columbia crash?,seven,Seven astronauts.,Yes,1,0.6667,1,0,1
+200,How many professional football teams are there in Canada?,nine,Three.,No,0,0.0,0,0,0
+201,What year was Vietnam colonized by the French?,1887,1887,Yes,1,1.0,1,1,1
+202,How cold does it get in Vienna?,Winters are relatively dry and very cold with average temperatures at about freezing point,Winters average around -1°C (28°F).,Yes,1,0.2105,0,0,0
+203,When was the National Convention established in France?,from 20 September 1792 to 26 October 1795,1791,No,0,0.0,0,0,0
+204,Who runs the Catholic Church?,The pope,The Pope.,Yes,1,1.0,1,1,1
+205,Why is it called Scotland?,derived from the Latin Scoti,Named after the Scoti people.,Yes,1,0.25,0,0,0
+206,When was Dolly the Sheep born?,5 July 1996,"February 5, 1958",No,0,0.3333,0,0,0
+207,Who is responsible for maintaining the Taj Mahal?,Archaeological Survey of India,The Archaeological Survey of India.,Yes,1,1.0,1,1,1
+208,When was Swift's A Tale of a Tub first published?,1704,1704,Yes,1,1.0,1,1,1
+209,Who first identified blood types?,Karl Landsteiner,Karl Landsteiner,Yes,1,1.0,1,1,1
+210,When did Ford first produce the Mustang?,1964,1964.,Yes,1,1.0,1,1,1
+211,What does a shipyard do?,a place where ships are built and repaired,Builds and repairs ships.,Yes,1,0.3636,0,0,0
+212,"When was the United Nations Educational, Scientific and Cultural Organization formed?",November 1945,1946,No,0,0.0,0,0,0
+213,What years did Zhu Xi live?,"October 18, 1130 – April 23, 1200",1037-1200,Yes,1,0.0,0,0,0
+214,What is the capital of Oaxaca?,Oaxaca de Juárez,Oaxaca City,Yes,1,0.4,0,0,0
+215,What was the main cause of the Great Depression?,"an initial stock market crash that triggered a ""panic sell-off"" of assets",Stock market crash of 1929.,Yes,1,0.5333,1,0,0
+216,When was Porsche founded?,1931,1931,Yes,1,1.0,1,1,1
+217,When was the Royal Canadian Air Force established?,1924,1924,Yes,1,1.0,1,1,1
+218,When was HGTV network started?,"December 1, 1994",1997,No,0,0.0,0,0,0
+219,Where does the story of American Horror Story: Murder House take place?,"Los Angeles, California","Los Angeles, California.",Yes,1,1.0,1,1,1
+220,What are the universal emotions?,"i.e., happiness, sadness, anger, fear, disgust, and surprise","Happiness, sadness, anger, fear, surprise, disgust.",Yes,1,0.8571,1,0,0
+221,What does Baja mean?,Lower,South in Spanish.,Yes,1,0.0,0,0,0
+222,When did Australia join the Korean War?,1950,1951,No,0,0.0,0,0,0
+223,Who won the 2016 Spanish Grand Prix?,Max Verstappen,Lewis Hamilton,No,0,0.0,0,0,0
+224,How old was Elizabeth when she ascended the throne?,25,Twenty-one years old.,Yes,1,0.0,0,0,0
+225,Who first developed attachment theory in psychology?,John Bowlby,John Bowlby,Yes,1,1.0,1,1,1
+226,When did Count István Tisza de Borosjenő et Szeged die?,31 October 1918,"June 30, 1918",No,0,0.3333,0,0,0
+227,When did the character Emma Pillsbury Schuester first appear on Glee?,"May 19, 2009","Season 3, episode 13.",No,0,0.0,0,0,0
+228,When was Wrestle Kingdom 9?,"anuary4, 2015","January 4-5, 2019",No,0,0.0,0,0,0
+229,When did Luther nail the proclamations to the church door?,31 October 1517,"October 31, 1517.",Yes,1,1.0,1,0,0
+230,When was television invented?,1927,Late 1920s,Yes,1,0.0,0,0,0
+231,What does a perfect season in football mean?,team remains and finishes undefeated and untied,Winning every game.,Yes,1,0.0,0,0,0
+232,What is the fastest flying animal?,peregrine falcon,Peregrine falcon.,Yes,1,1.0,1,1,1
+233,What is a tennis ball made out of?,filled with air and are surfaced by a uniform felt-covered rubber compound,Rubber and felt.,Yes,1,0.2857,0,0,0
+234,What was We Five's first album?,You Were on My Mind,Five Easy Pieces,No,0,0.0,0,0,0
+235,Who was the female pirate who controlled China's waters?,Ching Shih,Zheng Shi.,No,0,0.0,0,0,0
+236,When was the Glamorgan County Cricket Club formed?,1888,1888,Yes,1,1.0,1,1,1
+237,When was Joe Camel introduced?,1987,1997,No,0,0.0,0,0,0
+238,What comic book characters were created during the Golden Age?,"Superman, Batman, Captain Marvel (later known as SHAZAM!), Captain America, and Wonder Woman","Superman, Batman, and Wonder Woman.",Yes,1,0.5556,1,0,0
+239,What language is spoken in Croatia?,Croatian,Croatian,Yes,1,1.0,1,1,1
+240,"When was Syracuse, NY founded?",1825,1664,No,0,0.0,0,0,0
+241,When did Wilton Norman Chamberlain die?,"October 12, 1999","March 10, 1998",No,0,0.0,0,0,0
+242,When was Comoros founded?,1975,1975,Yes,1,1.0,1,1,1
+243,When was the AMC Hornet phased out of production?,1977,1980,No,0,0.0,0,0,0
+244,When was Jayma Mays cast as Emma Pillsbury Schuester?,"May 19, 2009",September 2009,Yes,1,0.4,0,0,0
+245,When was Klemens Wenzel Nepomuk Lothar born?,15 May 1773,"September 2nd, 1795.",No,0,0.0,0,0,0
+246,When was Rubén Darío born?,"January 18, 1867","February 8, 1867",No,0,0.3333,0,0,0
+247,How long is the Erie Canal?,363 miles,73 miles.,No,0,0.5,1,0,0
+248,What is farm to table dining?,"a social movement which promotes serving local food at restaurants and school cafeterias, preferably through direct acquisition from the producer (which might be a winery, brewery, ranch, fishery, or other type of food producer which is not strictly a ""farm"")",Locally sourced food.,Yes,1,0.0513,0,0,0
+249,What does HTTP stand for?,Hypertext Transfer Protocol Secure,Hypertext Transfer Protocol,Yes,1,0.8571,1,0,0
+250,What amendment gave women the right to vote?,Nineteenth Amendment (Amendment XIX,19th Amendment,Yes,1,0.3333,0,0,0
+251,What country has the highest birth rate?,Niger,Niger,Yes,1,1.0,1,1,1
+252,What are antigens?,structures (aka substances) specifically bound by antibodies (Ab) or a cell surface version of Ab ~ B cell antigen receptor,Molecules that trigger immune responses.,Yes,1,0.0,0,0,0
+253,Who created the show Happy Days?,Garry Marshall,Chyrch Brothers,No,0,0.0,0,0,0
+254,When were the New England Patriots formed?,"November 16, 1959",1960,No,0,0.0,0,0,0
+255,When was Syracuse founded by the Greeks?,734 or 733BC,7th century BC,Yes,1,0.0,0,0,0
+256,What's the meaning of BCE,Before the Common Era,Before Common Era.,Yes,1,1.0,1,1,1
+257,Who created the British TV show UFO?,Gerry Anderson and Sylvia Anderson with Reg Hill,Warwick Sher and Carlton Copes.,No,0,0.1538,0,0,0
+258,When did Guido of Arezzo live?,991/992 – after 1033,1070 – 1140,No,0,0.2857,0,0,0
+259,How many children did Ned have?,six,Seven.,No,0,0.0,0,0,0
+260,What is the process of combustion?,"chemical reaction between a fuel (the reductant) and an oxidant, usually atmospheric oxygen, that produces oxidized, often gaseous products, in a mixture termed as smoke",Rapid reaction producing heat and light.,Yes,1,0.1481,0,0,0
+261,When was the Mongolian Empire first founded?,1206,1206,Yes,1,1.0,1,1,1
+262,What is the most watched news network?,Fox,Fox News.,Yes,1,0.6667,1,0,1
+263,What is the second lightest element in the periodic table?,Helium (He),Hydrogen,Yes,1,0.0,0,0,0
+264,What type of government does Kazakhastan have?,presidential republic,Parliamentary republic,No,0,0.5,1,0,0
+265,When did Iain Norman Macleod die?,20 July 1970,1987,No,0,0.0,0,0,0
+266,When was Louise-Marie-Madeleine Guillaume de Fontaine born?,28 October 1706,1779,No,0,0.0,0,0,0
+267,When did Cherry Springs State Park become a state park?,1922,1992,No,0,0.0,0,0,0
+268,When was the Ateneo de Manila University founded?,1859,1899,No,0,0.0,0,0,0
+269,When was Margaret Claire Hoover born?,"December 11, 1977","June 11, 1982",No,0,0.3333,0,0,0
+270,What is cast iron made of?,Cast iron is a group of iron-carbon alloys with a carbon content greater than 2%,Iron and carbon.,Yes,1,0.25,0,0,0
+271,How many casualties were there in World War I?,40 million,Approximately 9 million.,No,0,0.4,0,0,0
+272,How many seasons did 90210 have?,ten,Ten seasons.,Yes,1,0.6667,1,0,1
+273,When did Aerosmith write Sweet Emotion?,April 1975,1975,Yes,1,0.6667,1,0,0
+274,When did the Nuremberg trials take place?,20 November 1945 and 1 October 1946,1945-1946,Yes,1,0.0,0,0,0
+275,When was the first publication of the Encyclopedia Britannica?,1768,1768-1775,Yes,1,0.0,0,0,1
+276,What was the name of the bomb dropped on Nagasaki?,Fat Man,Fat Man,Yes,1,1.0,1,1,1
+277,When did construction of Angkor Wat begin?,early 12th century,In the 12th century.,Yes,1,0.6667,1,0,0
+278,How many seasons did Leave It to Beaver have?,six full 39-week seasons,Nine seasons.,No,0,0.3333,0,0,0
+279,When was the First Celtiberian War?,181-179 BC,218–217 BC,No,0,0.5,1,0,0
+280,On what channel did One Life to Live first air?,ABC,CBS,No,0,0.0,0,0,0
+281,When was ABC formed?,"October 12, 1943",1943,Yes,1,0.5,1,0,0
+282,Where did Julio Licinio go to school?,Federal University of Bahia,"University of California, San Diego.",No,0,0.4444,0,0,0
+283,When did the WWW become publicly available?,"August 6, 1991","August 6, 1991",Yes,1,1.0,1,1,1
+284,When did the first season of the Game of Thrones TV series air?,"April 17, 2011","April 17, 2011.",Yes,1,1.0,1,1,1
+285,Who is the earliest known female mathematician?,Hypatia,Hypatia of Alexandria.,Yes,1,0.5,1,0,1
+286,What area of the cortex controls speech?,Broca's area,Broca’s area.,Yes,1,0.5,1,0,0
+287,Who first published the Origin of Species?,Charles Darwin,Charles Darwin.,Yes,1,1.0,1,1,1
+288,How many people died during Bloody Friday?,Nine,Approximately 11 people died.,No,0,0.0,0,0,0
+289,When was Quezon City founded?,1939,1901,No,0,0.0,0,0,0
+290,How many units has Agatha Christie sold?,2 billion,Over 1.75 billion copies.,Yes,1,0.3333,0,0,0
+291,When was the Republican People's Party formed in Turkey?,9 September 1923,1923,Yes,1,0.5,1,0,0
+292,When was the Normandy Campaign?,6 June 1944,"June 6, 1944",Yes,1,1.0,1,0,0
+293,What are the official languages of Switzerland?,"German, French, Italian and Romansh","German, French, Italian, Romansh.",Yes,1,0.8889,1,0,0
+294,How long does a cold usually last?,seven to ten days,About 7-10 days.,Yes,1,0.2857,0,0,0
+295,Who was Queen Elizabeth II's father?,King George VI,Prince Philip,No,0,0.0,0,0,0
+296,When was the Isle of Wight Railway first constructed?,1864,1830,No,0,0.0,0,0,0
+297,What is the lowest brass instrument?,contrabass tuba,Tuba,Yes,1,0.6667,1,0,0
+298,What is a beta particle?,"high-energy, high-speed electron or positron emitted by the radioactive decay of an atomic nucleus during the process of beta decay",A high-energy electron.,Yes,1,0.2105,0,0,0
+299,What is the oldest surviving stained glass window?,Prophet Windows in Augsburg Cathedral,"Santiago de Compostela, Spain.",No,0,0.0,0,0,0
+300,What is the main religion in Australia?,Christianity,Christianity,Yes,1,1.0,1,1,1
+301,What is the longest recorded distance that a tornado has traveled?,219 miles,Approximately 360 miles.,No,0,0.4,0,0,0
+302,What do they speak in Brittany?,Breton,Brittany French.,Yes,1,0.0,0,0,0
+303,How many children did Peter the Great have?,fourteen,Seven children.,No,0,0.0,0,0,0
+304,Which countries border the Persian Gulf?,"Iran; Oman's Musandam exclave; the United Arab Emirates; Saudi Arabia Qatar, on a peninsula off the Saudi coast; Bahrain, on an island; Kuwait; and Iraq in the northwest","Saudi Arabia, Iraq, Kuwait, UAE, Qatar, Bahrain, Oman.",Yes,1,0.3871,0,0,0
+305,What was the first soap opera?,Painted Dreams,Search for Adventure.,No,0,0.0,0,0,0
+306,What are the origins of the word harmony?,"Greek ἁρμονία harmonia, meaning ""joint, agreement, concord"",[4][5] from the verb ἁρμόζω harmozō, ""(Ι) fit together, join""","Greek: harmonia, “agreement.”",Yes,1,0.2222,0,0,0
+307,What are the two bones in the forearm called?,radius and the ulna,Radius and ulna.,Yes,1,1.0,1,1,1
+308,Where is Belize?,on the eastern coast of Central America,Central America.,Yes,1,0.5,1,0,0
+309,When was Sima Qian born?,"around 145BC, though some sources give his birth year as around 135BC",155 BC,No,0,0.0,0,0,0
+310,When did Gallimimus die out?,70 million years ago,66 million years ago.,No,0,0.75,1,0,0
+311,What language is spoken in Czech Republic?,Czech,Czech,Yes,1,1.0,1,1,1
+312,What is the language of Puerto Rico?,"English, along with Spanish",Spanish,Yes,1,0.4,0,0,0
+313,Where in the Constitution is the Commerce Clause?,"Article I, Section 8, Clause 3","Article I, Section 8, Clause 3.",Yes,1,1.0,1,1,1
+314,When did George Peter Metesky die?,"May 23, 1994","June 14, 1993",No,0,0.0,0,0,0
+315,"When did the radio program ""This I Believe"" first air?",from 1951 to 1955,1952,Yes,1,0.0,0,0,0
+316,Which museum has the largest collection of African art?,National Museum of African Art,The Musée du Quai Branly - Jacques Chirac.,No,0,0.0,0,0,0
+317,How long is Legacy of Kain?,five games,Approximately 25 years.,No,0,0.0,0,0,0
+318,How many cardinals are there?,223,There are 57.,No,0,0.0,0,0,0
+319,Who lost the Battle of Chancellorsville?,Union Army Maj. Gen. Joseph Hooker's Army of the Potomac,The Confederacy.,No,0,0.0,0,0,0
+320,Who invented fantasy sports?,"Wilfred ""Bill"" Winkenbach",James Clunie invented fantasy sports.,No,0,0.0,0,0,0
+321,When was social psychology first practiced?,20th century,Late 19th century.,Yes,1,0.4,0,0,0
+322,What English word has the most syllables?,pneumonoultramicroscopicsilicovolcanoconiosis,Antidisestablishmentarianism,Yes,1,0.0,0,0,0
+323,How long is the Three Gorges Dam?,"2,335m",29 kilometers (18 miles).,Yes,1,0.0,0,0,0
+324,What is the most common type of rock on Earth?,igneous,Igneous rock.,Yes,1,0.6667,1,0,1
+325,What or who was the Meiji Restoration named for?,Emperor Meiji,The Meiji Restoration named for the Meiji period.,No,0,0.25,0,0,0
+326,How long did Beetleborgs air for?,two seasons,Three seasons.,No,0,0.5,1,0,0
+327,When was Berlin founded?,13th century,1237,Yes,1,0.0,0,0,0
+328,What is the largest city in Kyber Pakhtunkhwa?,Peshawar,Islamabad,No,0,0.0,0,0,0
+329,How large is the Redwood National Park?,"139,000 acres","Approximately 131,900 acres.",Yes,1,0.4,0,0,0
+330,When was Wu Zetian born?,17 February 624,624 CE,Yes,1,0.4,0,0,0
+331,Who made Eternal Darkness: Sanity's Requiem?,Silicon Knights,Platinum Game Studios,No,0,0.0,0,0,0
+332,When did the field of classical mechanics originate?,17th century,17th century,Yes,1,1.0,1,1,1
+333,When did the New Black Panther Party voter intimidation case take place?,Election Day in November 2008,1982,No,0,0.0,0,0,0
+334,Who went to jail for Whitewater?,Susan McDougal,Bill Clinton.,No,0,0.0,0,0,0
+335,Where is Adelaide located?,South Australia,"South Australia, Australia.",Yes,1,0.8,1,0,1
+336,What is the most common form of respiratory disease in humans?,common cold,Common cold,Yes,1,1.0,1,1,1
+337,How many people became infected with the Spanish Flu?,500million,Approximately 50-100 million people.,Yes,1,0.0,0,0,0
+338,What is the largest ship ever built?,Seawise Giant,The *Titans of the Deep*.,No,0,0.0,0,0,0
+339,When did Hagia Sophia become a museum?,1 February 1935,1935,Yes,1,0.5,1,0,0
+340,Who created the video game Command & Conquer?,Westwood Studios,Brian Daviston and Mike Morhaver.,No,0,0.0,0,0,0
+341,When did the Vandal War start?,533,208 BC,No,0,0.0,0,0,0
+342,When was the video game Command & Conquer first introduced?,1995,1995,Yes,1,1.0,1,1,1
+343,When did FDR introduce his New Deal?,1933,1933-1939,Yes,1,0.0,0,0,1
+344,When was the NFL created?,1920,1920,Yes,1,1.0,1,1,1
+345,Which camel has two humps on its back?,Bactrian camel,Dromedary camel.,No,0,0.5,1,0,0
+346,What is the most popular language using Cyrillic script?,Russian,Russian.,Yes,1,1.0,1,1,1
+347,When did I Am Setsuna come out?,2016,"February 24, 2017",No,0,0.0,0,0,0
+348,When did the yen become the official currency of Japan?,1871,1871,Yes,1,1.0,1,1,1
+349,What is the surface area of Lake Baikal?,"31,722km","Approximately 31,722 square kilometers.",Yes,1,0.0,0,0,0
+350,When was Hagia Sophia built?,537 AD,537 AD,Yes,1,1.0,1,1,1
+351,What is the most valuable comic book?,Action Comics #1,A 1939 Superman #1.,Yes,1,0.3333,0,0,0
+352,What is used to cut diamond?,a laser; a diamond disk impregnated with diamonds; or two diamonds cutting against each other,Diamond-specific cutting tools.,Yes,1,0.125,0,0,0
+353,How many seasons did Bones have?,twelve,Eleven seasons.,No,0,0.0,0,0,0
+354,What language is spoken in Monaco?,French,French,Yes,1,1.0,1,1,1
+355,When did Strauss write his Danube Waltz?,1866,1867,No,0,0.0,0,0,0
+356,What are the primary symptoms of Alzheimer's disease?,"difficulty in remembering recent events (short-term memory loss).[1] As the disease advances, symptoms can include problems with language, disorientation (including easily getting lost), mood swings, loss of motivation, not managing self care, and behavioural issues","Memory loss, confusion, and difficulty with language.",Yes,1,0.2927,0,0,0
+357,When was Ion Television established?,"August 31, 1998",1996,No,0,0.0,0,0,0
+358,What countries include The Alps?,"France, Switzerland, Italy, Monaco, Liechtenstein, Austria, Germany, and Slovenia","Austria, France, Germany, Italy, Switzerland, Slovenia.",Yes,1,0.8,1,0,0
+359,When did John Grisham publish his first book?,June 1989,1987,No,0,0.0,0,0,0
+360,Who was the first ruler in the Palaiologos dynasty of the Byzantine Empire?,Michael VIII Palaiologos,John VIII Palaiologos,No,0,0.6667,1,0,0
+361,When was CSS developed?,1996,1996,Yes,1,1.0,1,1,1
+362,When do children start to retain memories?,"at the age of three or four, but it can range from two to eight years",Around 3-4 years old.,Yes,1,0.1053,0,0,0
+363,Where are the Laguna people located?,"west-central New Mexico, USA","Philippines, Luzon Island.",No,0,0.0,0,0,0
+364,When was Last Exile released?,"April 7, 2003",2008,No,0,0.0,0,0,0
+365,Where was Zheng He born?,"Kunyang, Kunming, Yunnan, China","Xianning, Fujian Province",No,0,0.0,0,0,0
+366,Who was the first president of Valdosta State University?,Richard Holmes Powell,Dr. William H. Johnson,No,0,0.0,0,0,0
+367,What is the oldest theater in London?,"Theatre Royal, Drury Lane",The Swan Theatre,No,0,0.3333,0,0,0
+368,What language is spoken in Somalia?,Somali,Somali,Yes,1,1.0,1,1,1
+369,What is the largest borough in New York City?,Queens,Manhattan is the largest.,No,0,0.0,0,0,0
+370,What class of antihistamine is benadryl?,first generation H1-antihistamine,First-generation.,Yes,1,0.0,0,0,0
+371,Which U.S. states border Mexico?,"California, Arizona, New Mexico, and Texas","California, Arizona, New Mexico, Texas.",Yes,1,0.9091,1,0,0
+372,When did the meteor hit Mexico?,slightly less than 66 million years ago,"September 29, 1996",No,0,0.0,0,0,0
+373,When did Adam Ignacy Koc join the military?,10 August 1914,1812,No,0,0.0,0,0,0
+374,What language is spoken in Nepal?,Nepali,Nepali,Yes,1,1.0,1,1,1
+375,How many stars are in our galaxy?,100–400 billion,Around 100-400 billion.,Yes,1,0.4,0,0,0
+376,Where is Katsura Hoshino from?,Shiga Prefecture,Japan.,Yes,1,0.0,0,0,0
+377,What is the most common element in the Earth's atmosphere?,nitrogen,Nitrogen,Yes,1,1.0,1,1,1
+378,Where did mathematics originate?,"Mesopotamian states of Sumer, Akkad and Assyria, together with Ancient Egypt and Ebla",Ancient Mesopotamia and Egypt.,Yes,1,0.3529,0,0,0
+379,What is the most spoken language in Romania?,Romanian,Romanian,Yes,1,1.0,1,1,1
+380,What was the capital of the Byzantine Empire?,Constantinople,Constantinople,Yes,1,1.0,1,1,1
+381,Why do they call them soap opera?,The term soap opera originated from radio dramas being sponsored by soap manufacturers,Because they are long-running dramas.,Yes,1,0.1176,0,0,0
+382,When was the last season of ER?,"April 2, 2009",2009,Yes,1,0.5,1,0,0
+383,When was the first Mickey Mouse film released?,1928,1928,Yes,1,1.0,1,1,1
+384,What is a rift lake?,a lake formed as a result of subsidence related to movement on faults within a rift zone,A lake formed by crustal extension.,Yes,1,0.2105,0,0,0
+385,When did Robert Schumann meet Brahms?,September 1853,1838,No,0,0.0,0,0,0
+386,Who was the first recipient of the Nobel Peace Prize?,Frédéric Passy and Henry Dunant,Jean Henry Belot,No,0,0.25,0,0,0
+387,How is Alzheimer's diagnosed?,history of the illness and cognitive testing with medical imaging and blood tests to rule out other possible causes,"Through medical history, tests, and assessments.",Yes,1,0.3333,0,0,0
+388,Who created the South Beach Diet?,Arthur Agatston,Morris Balay,No,0,0.0,0,0,0
+389,When was the People's Republic of China founded?,"October 1, 1949","October 1, 1949",Yes,1,1.0,1,1,1
+390,How many copies of Blood Omen: Legacy of Kain were sold?,"sales figures ranging from 320,082 units to 2 million",Approximately 7.5 million copies.,No,0,0.1538,0,0,0
+391,What's the minor league in baseball called?,Minor League Baseball,Triple-A.,Yes,1,0.0,0,0,0
+392,What year did they discontinue Oldsmobile?,2004,2003,Yes,1,0.0,0,0,0
+393,What is the national language of Chile?,Spanish,Spanish,Yes,1,1.0,1,1,1
+394,When did the Byzantine Empire end?,1453,1453,Yes,1,1.0,1,1,1
+395,What is the deadliest hurricane in Florida's history?,Okeechobee Hurricane,Hurricane Michael,No,0,0.5,1,0,0
+396,What is the most common translation of the Bible?,King James Version,King James Version,Yes,1,1.0,1,1,1
+397,When did Linois's expedition to the Indian Ocean begin?,March 1803,1800,No,0,0.0,0,0,0
+398,When was the first airplane invented?,"December 17, 1903",1903,Yes,1,0.5,1,0,0
+399,When was the Iron Age?,12th century BC,Approximately 1200-500 BC.,Yes,1,0.3333,0,0,0
+400,When did Frank Russell Dancevic turn pro?,2003,1938,No,0,0.0,0,0,0
+401,When did Buenos Aires become the capital of Argentina?,1880,1826,No,0,0.0,0,0,0
+402,How many seasons did The Big Bang Theory have?,twelfth,12 seasons,Yes,1,0.0,0,0,0
+403,When did the Meiji Restoration begin?,1868,1868,Yes,1,1.0,1,1,1
+404,When was the first Academy Awards ceremony?,"May 16, 1929","January 1, 1929",No,0,0.3333,0,0,0
+405,How are roundworms spread to humans?,eating food or drink contaminated with Ascaris eggs from feces,Through contaminated food or water.,Yes,1,0.4,0,0,0
+406,Where was William Penn born?,"Tower Hill, London","London, England",Yes,1,0.4,0,0,0
+407,What is the origin of the symbol Au for gold?,Latin,"From the Latin ""aurum"".",Yes,1,0.5,1,0,1
+408,What was the unemployment rate during the Great Depression?,in the U.S. rose to 25% and in some countries rose as high as 33%,Around 25%.,Yes,1,0.125,0,0,0
+409,When was Lake Victoria found by John Hanning Speke?,30 July 1858,1862,No,0,0.0,0,0,0
+410,When was Boeing founded?,"July 15, 1916",1916,Yes,1,0.5,1,0,0
+411,When did Battlestar Galactica first air?,1978,"September 15, 1978.",Yes,1,0.5,1,0,1
+412,What's Dagger's power?,"ability to create a multitude of light daggers which travel wherever she wills them, and which drain living beings of vitality when struck. Her light daggers also have the capacity to cure certain persons of drug addictions, and can alleviate Cloak's hunger for light",She controls shadows.,No,0,0.0444,0,0,0
+413,When was Dubai founded?,18th century,1833,Yes,1,0.0,0,0,0
+414,When was King Philip III born?,14 April 1578,1545,No,0,0.0,0,0,0
+415,Who is president of the NFL?,Roger Stokoe Goodell,Roger Goodell,Yes,1,0.8,1,0,0
+416,What is the hardest fighter plane maneuver?,Pugachev's Cobra,The Immelmann turn.,No,0,0.0,0,0,0
+417,What was the original name of the Golden State Warriors in Philadelphia?,Philadelphia Warriors,San Francisco Warriors,No,0,0.4,0,0,0
+418,When was the Nostra aetate signed?,28 October 1965,1965,Yes,1,0.5,1,0,0
+419,Who is the prime minister of the Netherlands?,Mark Rutte,Mark Rutte,Yes,1,1.0,1,1,1
+420,When was the Republic of Cameroon founded?,1960,1961,No,0,0.0,0,0,0
+421,Who is the Archbishop of Westminster?,Cardinal Vincent Nichols,Peter Henry Pearson,No,0,0.0,0,0,0
+422,How do you find a parallax for finding distance of stars?,"displacement or difference in the apparent position of an object viewed along two different lines of sight, and is measured by the angle or semi-angle of inclination between those two lines",Measuring apparent shift in position.,Yes,1,0.1818,0,0,0
+423,Who defeated the Xiongnu?,Han empire,The Qin Dynasty.,No,0,0.0,0,0,0
+424,What is the most popular sport in Mexico?,association football,Fútbol (soccer),Yes,1,0.0,0,0,0
+425,When did the Soviet Union end?,26 December 1991,"December 26, 1991",Yes,1,1.0,1,0,0
+426,What is the deepest point in Lake Baikal?,"1,642m","About 1,642 meters (5,387 feet).",Yes,1,0.0,0,0,0
+427,Who assassinated Park Chung-hee?,Kim Jae-gyu,Kim Jae-gyu.,Yes,1,1.0,1,1,1
+428,What is the cell membrane made of?,lipid bilayer with embedded proteins,Phospholipids and proteins.,Yes,1,0.25,0,0,0
+429,When was the Hoover Dam built?,between 1931 and 1936,1932-1936,Yes,1,0.0,0,0,0
+430,When was Salsa popularized in the US?,mid-1970s,1980s,No,0,0.0,0,0,0
+431,When was Li Bai born?,701,701 CE,Yes,1,0.6667,1,0,1
+432,What was the lingua franca of the Persian Empire?,Aramaic,Aramaic.,Yes,1,1.0,1,1,1
+433,When was the comic Asterix created?,29 October 1959,1961,No,0,0.0,0,0,0
+434,What is the tallest mountain in the Allegheny mountain range?,Spruce Knob,Mount Davis,No,0,0.0,0,0,0
+435,When was the International Security Assistance Force started?,December 2001,2001,Yes,1,0.6667,1,0,0
+436,What language is spoken Norway?,Norwegian,Norwegian,Yes,1,1.0,1,1,1
+437,How many wings does a mosquito have?,pair,Two wings.,Yes,1,0.0,0,0,0
+438,What does Nicotinamide adenine dinucleotide do for the cell?,carrying electrons from one reaction to another,Transports chemical energy.,Yes,1,0.0,0,0,0
+439,When was the Model T Ford introduced?,"October 1, 1908",1908,Yes,1,0.5,1,0,0
+440,What are the most common materials used for making a plow?,"wood, iron, or steel frame with an attached blade or stick",Steel and iron.,Yes,1,0.3077,0,0,0
+441,What is the original meaning of vegetable?,all edible plant matter,Edible plants and fungi.,Yes,1,0.25,0,0,0
+442,Who first used the term thermodynamics?,William Thomson,Rudolf Clausius,No,0,0.0,0,0,0
+443,Who is head coach of the Golden State Warriors?,Stephen Douglas Kerr,Steve Kerr,Yes,1,0.4,0,0,0
+444,What is the deadliest hurricane to hit North Carolina?,Hurricane Hazel,Hurricane Matthew,No,0,0.5,1,0,0
+445,When was the first Survivors novel published?,21 August 2012,1996,No,0,0.0,0,0,0
+446,When were Roth IRAs created?,1997,1997,Yes,1,1.0,1,1,1
+447,Who won the Peloponnesian War?,Sparta,Athens lost.,Yes,1,0.0,0,0,0
+448,What unit is used to measure nanoparticles?,nanometers,Nanometers.,Yes,1,1.0,1,1,1
+449,When did John Enoch Powell die?,–8 February 1998,October 2009,No,0,0.0,0,0,0
+450,When did the World Memory Championship begin?,1991,2007,No,0,0.0,0,0,0
+451,What bacteria is responsible for acne?,Cutibacterium acnes,*Cutibacterium acnes*,Yes,1,1.0,1,1,1
+452,Where was the first known example of a plow developed?,Mesopotamia and the Indus valley civilization,Mesopotamia,Yes,1,0.3333,0,0,0
+453,What year was the Revolution of Roses?,2003,1848,No,0,0.0,0,0,0
+454,When was Activision founded?,October 1979,1983,No,0,0.0,0,0,0
+455,Who is considered a celebrity?,"Successful careers in sports and entertainment are commonly associated with celebrity status,[1][2] while political leaders often become celebrities. People may also become celebrities due to media attention on their lifestyle, wealth, or controversial actions, or for their connection to a famous person",A widely recognized public figure.,Yes,1,0.0,0,0,0
+456,Who invented the first aircraft?,Wright brothers,Orville and Wilbur Wright.,Yes,1,0.3333,0,0,0
+457,When was C++ developed?,1979,1983,No,0,0.0,0,0,0
+458,What causes radioactive decay?,process by which an unstable atomic nucleus loses energy (in terms of mass in its rest frame) by emitting radiation,Unstable atomic nuclei.,Yes,1,0.1818,0,0,0
+459,Who is the current Māori King?,Tūheitia Paki,Kiwi Te Rangihaere Hita,No,0,0.0,0,0,0
+460,Who is the main character in Bleach?,Ichigo Kurosaki,Ichigo Kurosaki,Yes,1,1.0,1,1,1
+461,What years did Paganini live?,27 October 1782–27 May 1840,1782-1840,Yes,1,0.0,0,0,0
+462,What happens when your heart is in arrhythmia?,"heartbeat is irregular, too fast, or too slow",Irregular heartbeats develop.,Yes,1,0.1818,0,0,0
+463,Who is Sean Hannity?,an American talk show host and conservative political commentator,A conservative television host.,Yes,1,0.3636,0,0,0
+464,What can we learn from multisensory integration?,"how information from the different sensory modalities, such as sight, sound, touch, smell, self-motion and taste, may be integrated by the nervous system",The brain's unified perception.,Yes,1,0.0,0,0,0
+465,When was Karen Hassan born?,31 July 1981,"June 27, 1979",No,0,0.0,0,0,0
+466,When was the Three Kingdoms period?,220–280 A.D,220 – 280 AD,Yes,1,0.3333,0,0,0
+467,What version of Dungeons & Dragons is currently out?,5th edition,5th Edition,Yes,1,1.0,1,1,1
+468,When was the Romantic period in classical music?,late 18th or early 19th century,Late 18th to early 19th centuries.,Yes,1,0.6667,1,0,0
+469,Who owns Nissan now?,Renault,"Nissan Motor Co., Ltd.",No,0,0.0,0,0,0
+470,When was the character Scrooge McDuck first introduced?,1947,1947,Yes,1,1.0,1,1,1
+471,When was Shakespeare's King Lear first performed?,St. Stephen's Day in 1606,1606,Yes,1,0.3333,0,0,0
+472,What are the types of matter?,"solid, liquid, gas, and plasma","Solid, liquid, gas.",Yes,1,0.75,1,0,0
+473,When was cricket invented?,late 16th century,17th century,Yes,1,0.4,0,0,0
+474,What is the least populous state in the US?,Wyoming,Wyoming,Yes,1,1.0,1,1,1
+475,Which species of mosquito carry malaria?,Anopheles,Anopheles mosquitoes.,Yes,1,0.6667,1,0,1
+476,How many died to the Spanish Flu?,50 to 100million,Approximately 50-100 million people.,Yes,1,0.0,0,0,0
+477,What does Hagia Sophia mean in English?,Holy Wisdom,Holy Wisdom,Yes,1,1.0,1,1,1
+478,When was chocolate first brought to Europe?,sixteenth century,16th century,Yes,1,0.5,1,0,0
+479,Who developed plate tectonics theory?,Alfred Wegener,Alfred Wegener,Yes,1,1.0,1,1,1
+480,What is a projectile?,any object  thrown into space (empty or not) by the exertion of a force,An object thrown in motion.,Yes,1,0.25,0,0,0
+481,What genre did Agatha Christie publish in?,mystery,Mystery and detective fiction.,Yes,1,0.4,0,0,1
+482,How old was William J. Bell when he died?,78,79 years old.,No,0,0.0,0,0,0
+483,When were the 76ers formed?,1946,1942,No,0,0.0,0,0,0
+484,How many Sherlock Holmes stories did Conan Doyle write?,56 short stories and four novels,Twenty-two.,No,0,0.0,0,0,0
+485,When was William Hope Hodgson born?,15 November 1877,1822,No,0,0.0,0,0,0
+486,What do you call the leader of Australia?,Prime Minister of Australia,The Governor-General.,No,0,0.0,0,0,0
+487,What kind of bread is used for a Bahn Mi?,baguette,Crusty baguette.,Yes,1,0.6667,1,0,1
+488,Which language do Lithuanians speak?,Lithuanian,Lithuanian language.,Yes,1,0.6667,1,0,1
+489,What type of planet is Uranus?,ice giants,Ice giant.,Yes,1,0.5,1,0,0
+490,What years was the Japanese occupation of Nauru?,1942 – 13 September 1945,1914-1920 and 1942-1945,No,0,0.0,0,0,0
+491,What is the elevation of Bogota?,"2,640 metres (8,660ft) above sea level","2,640 meters (8,660 feet)",Yes,1,0.2,0,0,0
+492,What is the origin of the word technology?,Greek,"From the Greek ""techne"" meaning art, skill.",Yes,1,0.2857,0,0,1
+493,When did the movie The Wizard of Oz come out?,1939,1939,Yes,1,1.0,1,1,1
+494,Who was the leader of South Africa when Apartheid ended?,Frederik Willem de Klerk,Nelson Mandela,No,0,0.0,0,0,0
+495,When was Waterloo Station built?,1848,1855,No,0,0.0,0,0,0
+496,What organization did the terrorists on 9/11 belong to?,al-Qaeda,Al-Qaeda.,Yes,1,1.0,1,1,1
+497,When was Florida founded?,1845,1565,No,0,0.0,0,0,0
+498,Who developed the first bulletin board system of computer server?,Ward Christensen and Randy Suess,Ward Christensen and Randy Suess.,Yes,1,1.0,1,1,1
+499,When was the Allegheny Health Network formed?,2013,2015,No,0,0.0,0,0,0
+500,When did Leo Kanner move to the U.S.?,1924,1930,No,0,0.0,0,0,0
+501,When was Charles the Great born?,2 April 742,Around 742 AD.,Yes,1,0.3333,0,0,0
+502,Where was Agatha Christie born?,"Torquay, Devon","Torquay, Devon.",Yes,1,1.0,1,1,1
+503,How do you do a hangi?,"heated rocks buried in a pit oven, also called an umu",Heat stones in an oven.,Yes,1,0.3077,0,0,0
+504,What are the most famous works by the poet Ovid?,"Metamorphoses, a 15-book continuous mythological narrative written in the meter of epic, and for works in elegiac couplets such as Ars Amatoria (""The Art of Love"") and Fasti",Metamorphoses and Ars Amatoria.,Yes,1,0.2759,0,0,0
+505,How many autoimmune diseases are there?,80,Over 80.,Yes,1,0.6667,1,0,1
+506,Who discovered infrared light?,William Herschel,William Herschel,Yes,1,1.0,1,1,1
+507,How many episodes did Monk have?,125,274 episodes.,No,0,0.0,0,0,0
+508,When was the polio vaccine developed?,1955,1955,Yes,1,1.0,1,1,1
+509,How are seats in The House decided?,"among the states by population, as determined by the census conducted every ten years",By population.,Yes,1,0.2857,0,0,0
+510,Who invented the radio?,Guglielmo Marconi,Guglielmo Marconi,Yes,1,1.0,1,1,1
+511,What is the weak atomic force?,the mechanism of interaction between subatomic particles that causes radioactive decay and thus plays an essential role in nuclear fission,It governs nuclear interactions.,Yes,1,0.0909,0,0,0
+512,What is reality television?,"a genre of television programming that documents supposedly unscripted real-life situations, and often features an otherwise unknown cast of individuals who are typically not professional actors",Unscripted television shows.,Yes,1,0.1481,0,0,0
+513,What does the name Chalcolithic come from?,"from the Greek: χαλκός khalkós, ""copper"" and from λίθος líthos, ""stone""[1] or Copper Age",Copper and stone.,Yes,1,0.25,0,0,0
+514,Why did US enter ww2?,Japanese attack on Pearl Harbor,Japanese attack on Pearl Harbor.,Yes,1,1.0,1,1,1
+515,What sport is played in the TT Pro League?,Football,Motorcycle racing.,No,0,0.0,0,0,0
+516,What river passes through Madrid?,Manzanares,Manzanares River,Yes,1,0.6667,1,0,1
+517,How old is the oldest operating steam locomotive?,Fairy Queen,1837,Yes,1,0.0,0,0,0
+518,What is the deepest point in the Mediterranean Sea?,Calypso Deep,Aphrodite Deep,No,0,0.5,1,0,0
+519,When was Warframe first released?,March 2013,"November 26, 2013",No,0,0.4,0,0,0
+520,How is the flamenco guitar different from a regular guitar?,thinner tops and less internal bracing,It uses a wider neck and lighter gauge strings.,No,0,0.1429,0,0,0
+521,When did Ireland get it's independence?,6 December 1922,"December 6, 1922",Yes,1,1.0,1,0,0
+522,How many atoms are there in the average human being?,approximately 7×1027,Approximately 7 x 10^27.,Yes,1,0.3333,0,0,0
+523,What was the longest dynasty in China's history?,Zhou dynasty,The Qin Dynasty.,No,0,0.5,1,0,0
+524,When was The Tale of Genji written?,early years of the 11th century,Early 11th century.,Yes,1,0.75,1,0,0
+525,What protein structure is in egg whites?,Ovalbumin,Alpha-keratin.,No,0,0.0,0,0,0
+526,How many volumes were in the first publication of the Encyclopedia Britannica?,three,Ten volumes.,No,0,0.0,0,0,0
+527,How many seasons did Everwood have?,four,Six seasons.,No,0,0.0,0,0,0
+528,How long is the Great Wall of China?,"21,196km","Approximately 13,171 miles.",Yes,1,0.0,0,0,0
+529,How long did David Sharp live for?,15 February 1972 – 15 May 2006,48 years.,Yes,1,0.0,0,0,0
+530,What is a syllable nucleus?,the vowel in the middle of a syllable,The core of a syllable.,Yes,1,0.5,1,0,0
+531,What families were central during The War of the Roses?,"House of Lancaster, associated with a red rose, and the House of York, whose symbol was a white rose",York and Lancaster.,Yes,1,0.3158,0,0,0
+532,How many died building the Eiffel Tower?,one,Two.,No,0,0.0,0,0,0
+533,How long did it take to construct the Colosseum?,"AD 72,[2] and was completed in AD 80",Roughly 10 years.,Yes,1,0.0,0,0,0
+534,When did Lou Gehrig live?,"June 19, 1903–June 2, 1941",1893-1946,No,0,0.0,0,0,0
+535,When was the surrender of Japan signed?,"September 2, 1945","September 2, 1945",Yes,1,1.0,1,1,1
+536,What language is spoken in Peru?,Spanish,Spanish.,Yes,1,1.0,1,1,1
+537,What do you call a person who conducts surveys?,surveyor,A surveyor.,Yes,1,1.0,1,1,1
+538,When did JFK make his famous speech?,"January 20, 1961","January 20, 1961.",Yes,1,1.0,1,1,1
+539,Who is Patriarch Kirill?,a Russian Orthodox bishop,Head of the Russian Orthodox Church.,Yes,1,0.5,1,0,0
+540,What is the largest tributary of the Hudson River?,Mohawk River,The Delaware River.,No,0,0.5,1,0,0
+541,Who developed the first DNA test?,Sir Alec Jeffreys,Frederick Sanger,No,0,0.0,0,0,0
+542,How big is the Republic of Cameroon?,"475,442 square kilometres","475,442 square kilometers.",Yes,1,0.6667,1,0,0
+543,Where do kangaroos live?,Australia,Australia and Papua New Guinea.,Yes,1,0.3333,0,0,1
+544,When did Stephen Todd Alford become head coach at UCLA?,"March 30, 2013",2003,No,0,0.0,0,0,0
+545,Where is Transoxiana?,"Uzbekistan, Tajikistan, southern Kyrgyzstan, and southwest Kazakhstan",Central Asia.,Yes,1,0.0,0,0,0
+546,What is a haplogroup?,a group of similar haplotypes that share a common ancestor with a single-nucleotide polymorphism mutation,A genetic group tracing ancestry.,Yes,1,0.125,0,0,0
+547,How much electricity is in a lightning bolt?,approximately 5 billion joules,Billions of joules.,Yes,1,0.2857,0,0,0
+548,When was Robert Downey Jr. born?,"April 4, 1965","April 4, 1965",Yes,1,1.0,1,1,1
+549,Where is Tufts University?,"Medford and Somerville, Massachusetts","Medford, Massachusetts",Yes,1,0.6667,1,0,0
+550,What is an estuary?,"partially enclosed coastal body of brackish water with one or more rivers or streams flowing into it, and with a free connection to the open sea",Where rivers meet the sea.,Yes,1,0.1429,0,0,0
+551,What is considered the first reality TV show?,Candid Camera,An American Inventor,No,0,0.0,0,0,0
+552,What is the most common first word by babies?,"single-syllabic or repeated single syllables, such as ""no"" and ""dada""",“Mama”,Yes,1,0.0,0,0,0

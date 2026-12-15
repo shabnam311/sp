@@ -18,8 +18,8 @@
   - **Main input condition:** Feed **raw ASR transcript text** directly to the answering LLMs (lowercased/punctuation-stripped text tested as an explicit ablation).
 - **Text normalization (for `WER`, `CER`, `KWE`, `SemDist-style`):** Whisper `EnglishTextNormalizer`.
 - **Answering LLMs (Ollama `0.40.22` GGUF, closed-book, text-only, `temperature=0`, `seed=42`, `num_predict=64`):**
-  - Primary: `qwen3:8b` (`500a1f067a9f`, 8.2B `Q4_K_M`, `think=False`).
-  - Second: `gemma3:4b` (`68ceab7e468a`, 3.9B `Q4_K_M`).
+  - Primary: `qwen3:14b` (`500a1f067a9f`, 8.2B `Q4_K_M`, `think=False`).
+  - Second: `gemma3:12b` (`68ceab7e468a`, 3.9B `Q4_K_M`).
   - Prompt: `prompts/answer_prompt.txt` (`sha256: 65389877B7F2AB48806AF2054AED7776EF6A2E9D73A6B587E719BB02F1D98141`).
 - **Frozen Judge (Gate G3 winner, different family from Qwen and Gemma):**
   - Primary judge: `mistral:7b` (`6577803aa9a0`, 7.2B `Q4_K_M`, Mistral family).
@@ -50,7 +50,7 @@
 ## 6. Explicit Deviations from Draft Spec
 
 1. **ASR runtime & weights:** Uses `faster-whisper==1.2.1` CTranslate2 conversions (`Systran/faster-whisper-large-v3` and `Systran/faster-whisper-small`, `int8_float16`) instead of raw `openai/whisper-*` bf16/fp16 weights.
-2. **LLM quantization:** Uses Ollama `0.40.22` `Q4_K_M` GGUFs (`qwen3:8b`, `gemma3:4b`, `mistral:7b`) rather than HuggingFace bf16 checkpoints.
+2. **LLM quantization:** Uses Ollama `0.40.22` `Q4_K_M` GGUFs (`qwen3:14b`, `gemma3:12b`, `mistral:7b`) rather than HuggingFace bf16 checkpoints.
 3. **SemDist-style encoder:** Uses `all-MiniLM-L6-v2` rather than the exact encoder in Kim et al. (Interspeech 2021).
 4. **KWE:** Content-lemma miss rate is our own auxiliary metric, labeled as ours.
 5. **Judge prompt:** `prompts/judge_prompt.txt` is adapted from VoiceBench's SD-QA prompt (with two grading-rule sentences covering TyDi-QA span truncation and partial dates).
