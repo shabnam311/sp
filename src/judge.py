@@ -19,11 +19,15 @@ from answer import PROVIDERS, ResponseCache, call_chat, resolve_api_key
 _ARTICLES = re.compile(r"\b(a|an|the)\b", re.UNICODE)
 
 
-def normalize_squad(text: str) -> list[str]:
+def normalize_squad_str(text: str) -> str:
     text = str(text).lower()
     text = "".join(ch for ch in text if ch not in string.punctuation)
     text = _ARTICLES.sub(" ", text)
-    return text.split()
+    return " ".join(text.split())
+
+
+def normalize_squad(text: str) -> list[str]:
+    return normalize_squad_str(text).split()
 
 
 def token_f1(pred: str, gold: str) -> float:
@@ -55,16 +59,18 @@ def parse_yes_no(raw: str) -> int | None:
 
 
 def main() -> None:
+    root = Path(__file__).resolve().parent.parent
     parser = argparse.ArgumentParser()
-    parser.add_argument("--answers-input", default="D:/sp/outputs/pilot_answers.parquet")
-    parser.add_argument("--prompt-file", default="D:/sp/prompts/judge_prompt.txt")
-    parser.add_argument("--output", default="D:/sp/outputs/pilot_judgments.parquet")
-    parser.add_argument("--cache-db", default="D:/sp/outputs/llm_cache.sqlite")
+    parser.add_argument("--answers-input", default=str(root / "outputs" / "pilot_answers.parquet"))
+    parser.add_argument("--prompt-file", default=str(root / "prompts" / "judge_prompt.txt"))
+    parser.add_argument("--output", default=str(root / "outputs" / "pilot_judgments.parquet"))
+    parser.add_argument("--cache-db", default=str(root / "outputs" / "llm_cache.sqlite"))
     parser.add_argument("--provider", required=True, choices=[*PROVIDERS.keys(), "string_f1"])
     parser.add_argument("--model", default="token_f1_0.5")
     parser.add_argument("--judge-name", default=None)
     parser.add_argument("--answerer-filter", nargs="*", default=None)
     parser.add_argument("--f1-threshold", type=float, default=0.5)
+    parser.add_argument("--no-em-shortcircuit", action="store_true")
     parser.add_argument("--append", action="store_true")
     args = parser.parse_args()
 
@@ -77,7 +83,12 @@ def main() -> None:
     if args.provider == "string_f1":
         rows = []
         for _, row in ans_df.iterrows():
-            f1 = token_f1(row["answer"], row["reference"])
+            cand = str(row["answer"] or "").strip()
+            ref = str(row["reference"])
+            f1 = token_f1(cand, ref)
+            nc, nr = normalize_squad_str(cand), normalize_squad_str(ref)
+            em = int(nc == nr and nr != "")
+            cont = int(nr in nc and nr != "")
             rows.append(
                 {
                     "input_type": row["input_type"],
@@ -89,6 +100,9 @@ def main() -> None:
                     "raw_judgment": f"{f1:.4f}",
                     "correct": int(f1 >= args.f1_threshold),
                     "token_f1": float(f1),
+                    "f1_correct": int(f1 >= args.f1_threshold),
+                    "exact_match": em,
+                    "ref_in_answer": cont,
                     "prompt_tokens": 0,
                     "completion_tokens": 0,
                     "seconds": 0.0,
@@ -102,12 +116,21 @@ def main() -> None:
         rows = []
         for _, row in tqdm(ans_df.iterrows(), total=len(ans_df), desc=f"Judging ({judge_id})"):
             cand = str(row["answer"] or "").strip()
+            ref = str(row["reference"])
+            f1 = token_f1(cand, ref)
+            nc, nr = normalize_squad_str(cand), normalize_squad_str(ref)
+            em = int(nc == nr and nr != "")
+            cont = int(nr in nc and nr != "")
+
             if not cand:
                 res = {"response": "No", "prompt_tokens": 0, "completion_tokens": 0, "seconds": 0.0, "cached": True}
+            elif em == 1 and not args.no_em_shortcircuit:
+                res = {"response": "EXACT_MATCH", "prompt_tokens": 0, "completion_tokens": 0, "seconds": 0.0, "cached": True}
+                parsed = 1
             else:
                 prompt_text = (
                     template.replace("{prompt}", str(row["gold_prompt"]))
-                    .replace("{reference}", str(row["reference"]))
+                    .replace("{reference}", ref)
                     .replace("{response}", cand)
                 )
                 res = cache.get(args.provider, args.model, prompt_text)
@@ -129,6 +152,9 @@ def main() -> None:
                         res["completion_tokens"],
                         res["seconds"],
                     )
+                parsed = parse_yes_no(res["response"])
+            if not cand:
+                parsed = 0
             rows.append(
                 {
                     "input_type": row["input_type"],
@@ -138,8 +164,11 @@ def main() -> None:
                     "answerer": row["answerer"],
                     "judge": judge_id,
                     "raw_judgment": res["response"],
-                    "correct": parse_yes_no(res["response"]),
-                    "token_f1": float(token_f1(cand, row["reference"])),
+                    "correct": parsed,
+                    "token_f1": float(f1),
+                    "f1_correct": int(f1 >= args.f1_threshold),
+                    "exact_match": em,
+                    "ref_in_answer": cont,
                     "prompt_tokens": res["prompt_tokens"],
                     "completion_tokens": res["completion_tokens"],
                     "seconds": res["seconds"],

@@ -1,6 +1,8 @@
+from pathlib import Path
 from datasets import load_from_disk
 
-ds = load_from_disk("D:/sp/sdqa_dataset")
+ROOT = Path(__file__).resolve().parent
+ds = load_from_disk(str(ROOT / "sdqa_dataset"))
 splits = list(ds.keys())
 base = ds["usa"]["prompt"]
 

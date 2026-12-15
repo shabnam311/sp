@@ -13,8 +13,9 @@ from pathlib import Path
 import pandas as pd
 from sklearn.metrics import cohen_kappa_score
 
-sys.path.insert(0, "D:/sp")
-sys.path.insert(0, "D:/sp/src")
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "src"))
 from answer import ResponseCache, call_chat, resolve_api_key  # noqa: E402
 from text_baseline import chat, ensure_model, judge_prompt, parse_yes_no  # noqa: E402
 
@@ -24,8 +25,10 @@ def eval_judge(
     df: pd.DataFrame,
     provider: str = "ollama",
     prompt_template: str | None = None,
-    cache_db: str = "D:/sp/outputs/llm_cache.sqlite",
+    cache_db: str | None = None,
 ) -> tuple[pd.DataFrame, dict]:
+    if cache_db is None:
+        cache_db = str(ROOT / "outputs" / "llm_cache.sqlite")
     if provider == "ollama":
         ensure_model(model)
         api_key = None
@@ -107,12 +110,12 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("models", nargs="*")
     parser.add_argument("--gemini-model", default=None, help="Optional Gemini API model ID (e.g., gemini-2.5-flash)")
-    parser.add_argument("--prompt-file", default="D:/sp/prompts/judge_prompt.txt")
+    parser.add_argument("--prompt-file", default=str(ROOT / "prompts" / "judge_prompt.txt"))
     parser.add_argument("--tag", default="rubric_v2")
     args = parser.parse_args()
 
-    gold = pd.read_csv("D:/sp/outputs/g3_pilot_100_gold.csv")
-    key = pd.read_csv("D:/sp/outputs/g3_pilot_100_key.csv")
+    gold = pd.read_csv(ROOT / "outputs" / "g3_pilot_100_gold.csv")
+    key = pd.read_csv(ROOT / "outputs" / "g3_pilot_100_key.csv")
     df = gold.merge(key[["item_id", "answerer", "stratum", "exact_match"]], on="item_id")
 
     tmpl = Path(args.prompt_file).read_text(encoding="utf-8") if args.prompt_file else None
@@ -129,7 +132,7 @@ def main() -> None:
         all_preds.append(sub)
         summaries.append(st)
 
-    out_preds = Path(f"D:/sp/outputs/g3_eval_{args.tag}.csv")
+    out_preds = ROOT / "outputs" / f"g3_eval_{args.tag}.csv"
     pd.concat(all_preds, ignore_index=True).to_csv(out_preds, index=False)
     sum_df = pd.DataFrame(summaries)
     print("\n=== Gate G3 Judge Comparison ===")

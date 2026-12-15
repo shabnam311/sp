@@ -15,7 +15,8 @@ import sys
 from pathlib import Path
 import pandas as pd
 
-sys.path.insert(0, "D:/sp")
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
 from text_baseline import norm_text, token_f1  # noqa: E402
 
 
@@ -41,11 +42,11 @@ def enrich_metrics(df: pd.DataFrame) -> pd.DataFrame:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--seed", type=int, default=42)
-    parser.add_argument("--out-dir", default="D:/sp/outputs")
+    parser.add_argument("--out-dir", default=str(ROOT / "outputs"))
     args = parser.parse_args()
 
-    qwen = enrich_metrics(pd.read_csv("D:/sp/outputs/text_baseline_qwen3_8b__llama3.2_3b.csv")).assign(answerer="qwen3:8b")
-    gemma = enrich_metrics(pd.read_csv("D:/sp/outputs/text_baseline_gemma3_4b__llama3.2_3b.csv")).assign(answerer="gemma3:4b")
+    qwen = enrich_metrics(pd.read_csv(ROOT / "outputs" / "text_baseline_qwen3_8b__llama3.2_3b.csv")).assign(answerer="qwen3:8b")
+    gemma = enrich_metrics(pd.read_csv(ROOT / "outputs" / "text_baseline_gemma3_4b__llama3.2_3b.csv")).assign(answerer="gemma3:4b")
     pool = pd.concat([qwen, gemma], ignore_index=True)
 
     em_pool = pool[pool["exact_match"] == 1]

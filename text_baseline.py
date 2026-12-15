@@ -11,10 +11,11 @@ import ollama
 import pandas as pd
 from datasets import load_from_disk
 
-A_T = Path("D:/sp/prompts/answer_prompt.txt").read_text(encoding="utf-8")
-J_T = Path("D:/sp/prompts/judge_prompt.txt").read_text(encoding="utf-8")
+ROOT = Path(__file__).resolve().parent
+A_T = (ROOT / "prompts" / "answer_prompt.txt").read_text(encoding="utf-8")
+J_T = (ROOT / "prompts" / "judge_prompt.txt").read_text(encoding="utf-8")
 
-CACHE_DB = Path("D:/sp/outputs/ollama_text_cache.sqlite")
+CACHE_DB = ROOT / "outputs" / "ollama_text_cache.sqlite"
 CACHE_DB.parent.mkdir(parents=True, exist_ok=True)
 _CONN = sqlite3.connect(CACHE_DB)
 _CONN.execute(
@@ -166,7 +167,7 @@ def main() -> None:
     if jdg_model != ans_model:
         ensure_model(jdg_model)
 
-    ds = load_from_disk("D:/sp/sdqa_dataset")
+    ds = load_from_disk(str(ROOT / "sdqa_dataset"))
     qs = ds["usa"]["prompt"][:n]
     refs = ds["usa"]["reference"][:n]
 
@@ -203,7 +204,7 @@ def main() -> None:
     df = pd.DataFrame(rows)
     safe_ans = ans_model.replace(":", "_")
     safe_jdg = jdg_model.replace(":", "_")
-    out_pair = Path(f"D:/sp/outputs/text_baseline_{safe_ans}__{safe_jdg}.csv")
+    out_pair = ROOT / "outputs" / f"text_baseline_{safe_ans}__{safe_jdg}.csv"
     out_pair.parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(out_pair, index=False)
 

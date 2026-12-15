@@ -179,9 +179,10 @@ def run_model_on_qids(
 
 
 def main() -> None:
+    ROOT = Path(__file__).resolve().parent.parent
     parser = argparse.ArgumentParser()
-    parser.add_argument("--dataset-dir", default="D:/sp/sdqa_dataset")
-    parser.add_argument("--out-dir", default="D:/sp/outputs")
+    parser.add_argument("--dataset-dir", default=str(ROOT / "sdqa_dataset"))
+    parser.add_argument("--out-dir", default=str(ROOT / "outputs"))
     parser.add_argument("--mode", choices=["pilot", "full"], default="pilot")
     parser.add_argument("--models", nargs="+", default=["small", "large-v3"])
     parser.add_argument("--compute-type", default="int8_float16")

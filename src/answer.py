@@ -93,15 +93,19 @@ class ResponseCache:
         self.conn.commit()
 
 
+_NO_THINK_UNSUPPORTED: set[str] = set()
+
+
 def call_chat(
     provider: str,
     model: str,
     user_prompt: str,
     api_key: str | None = None,
     temperature: float = 0.0,
-    max_tokens: int = 128,
+    max_tokens: int = 64,
     system_prompt: str | None = None,
     max_retries: int = 5,
+    seed: int = 42,
 ) -> dict:
     """Call an LLM chat endpoint with retries and return response + token counts + latency."""
     url = PROVIDERS[provider]
@@ -117,10 +121,15 @@ def call_chat(
                     "model": model,
                     "messages": msgs,
                     "stream": False,
-                    "think": False,
-                    "options": {"temperature": temperature, "num_predict": max_tokens},
+                    "options": {"temperature": temperature, "seed": seed, "num_predict": max_tokens},
                 }
+                if model not in _NO_THINK_UNSUPPORTED:
+                    payload["think"] = False
                 r = requests.post(url, json=payload, timeout=120)
+                if r.status_code == 400 and "think" in payload and "does not support thinking" in r.text.lower():
+                    _NO_THINK_UNSUPPORTED.add(model)
+                    payload.pop("think", None)
+                    r = requests.post(url, json=payload, timeout=120)
                 r.raise_for_status()
                 data = r.json()
                 dt = time.time() - t0
@@ -255,15 +264,18 @@ def build_answer_jobs(asr_df: pd.DataFrame, ds_prompts: dict[int, str], ds_refs:
 
 
 def main() -> None:
+    root = Path(__file__).resolve().parent.parent
     parser = argparse.ArgumentParser()
-    parser.add_argument("--asr-input", default="D:/sp/outputs/pilot_asr.parquet")
-    parser.add_argument("--dataset-dir", default="D:/sp/sdqa_dataset")
-    parser.add_argument("--prompt-file", default="D:/sp/prompts/answer_prompt.txt")
-    parser.add_argument("--output", default="D:/sp/outputs/pilot_answers.parquet")
-    parser.add_argument("--cache-db", default="D:/sp/outputs/llm_cache.sqlite")
+    parser.add_argument("--asr-input", default=str(root / "outputs" / "pilot_asr.parquet"))
+    parser.add_argument("--dataset-dir", default=str(root / "sdqa_dataset"))
+    parser.add_argument("--prompt-file", default=str(root / "prompts" / "answer_prompt.txt"))
+    parser.add_argument("--output", default=str(root / "outputs" / "pilot_answers.parquet"))
+    parser.add_argument("--cache-db", default=str(root / "outputs" / "llm_cache.sqlite"))
     parser.add_argument("--provider", required=True, choices=list(PROVIDERS.keys()))
     parser.add_argument("--model", required=True)
     parser.add_argument("--answerer-name", default=None)
+    parser.add_argument("--max-tokens", type=int, default=64)
+    parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--append", action="store_true")
     args = parser.parse_args()
 
@@ -294,7 +306,8 @@ def main() -> None:
                     user_prompt=prompt_text,
                     api_key=api_key,
                     temperature=0.0,
-                    max_tokens=128,
+                    max_tokens=args.max_tokens,
+                    seed=args.seed,
                 )
                 cache.put(
                     args.provider,

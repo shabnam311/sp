@@ -5,9 +5,10 @@ from datasets import load_from_disk
 
 from text_baseline import chat, ans_prompt, judge_prompt, ensure_model, norm_text, token_f1, parse_yes_no
 
+ROOT = Path(__file__).resolve().parent
 ANS = sys.argv[1] if len(sys.argv) > 1 else "qwen3:8b"
-JDG = sys.argv[2] if len(sys.argv) > 2 else "llama3.2:3b"
-SCORES_CSV = sys.argv[3] if len(sys.argv) > 3 else "D:/sp/outputs/pilot_scores_greedy.csv"
+JDG = sys.argv[2] if len(sys.argv) > 2 else "mistral:7b"
+SCORES_CSV = sys.argv[3] if len(sys.argv) > 3 else str(ROOT / "outputs" / "pilot_scores_greedy.csv")
 
 ensure_model(ANS)
 if JDG != ANS:
@@ -15,7 +16,7 @@ if JDG != ANS:
 
 t0 = time.time()
 df = pd.read_csv(SCORES_CSV)
-ds = load_from_disk("D:/sp/sdqa_dataset")
+ds = load_from_disk(str(ROOT / "sdqa_dataset"))
 refs = ds["usa"]["reference"]
 
 # Pass 1: answer all unique clean-text prompts and ASR hypotheses (no VRAM model swapping)
@@ -70,7 +71,7 @@ out["loss_f1"] = ((out["T_f1"] == 1) & (out["S_f1"] == 0)).astype(int)
 out["recovery_judge"] = ((out["T_correct"] == 0) & (out["S_correct"] == 1)).astype(int)
 
 safe_ans, safe_jdg = ANS.replace(":", "_"), JDG.replace(":", "_")
-out_path = Path(f"D:/sp/outputs/pilot_answers_{safe_ans}__{safe_jdg}.csv")
+out_path = ROOT / "outputs" / f"pilot_answers_{safe_ans}__{safe_jdg}.csv"
 out_path.parent.mkdir(parents=True, exist_ok=True)
 out.to_csv(out_path, index=False)
 

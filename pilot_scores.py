@@ -1,6 +1,9 @@
+from pathlib import Path
 import pandas as pd, jiwer, spacy
 from whisper_normalizer.english import EnglishTextNormalizer
 from sentence_transformers import SentenceTransformer, util
+
+ROOT = Path(__file__).resolve().parent
 
 norm = EnglishTextNormalizer()
 nlp = spacy.load("en_core_web_sm")
@@ -29,14 +32,14 @@ def score_row(truth, hyp):
 
 
 df = pd.concat([
-    pd.read_csv("D:/sp/outputs/pilot_asr_small_cuda_greedy.csv"),
-    pd.read_csv("D:/sp/outputs/pilot_asr_large-v3_cuda_greedy.csv"),
+    pd.read_csv(ROOT / "outputs" / "pilot_asr_small_cuda_greedy.csv"),
+    pd.read_csv(ROOT / "outputs" / "pilot_asr_large-v3_cuda_greedy.csv"),
 ], ignore_index=True)
 
 scores = [score_row(t, h) for t, h in zip(df["truth"], df["hyp"])]
 df[["wer", "cer", "kwe", "semdist"]] = pd.DataFrame(scores, index=df.index)
 
-out = "D:/sp/outputs/pilot_scores_greedy.csv"
+out = ROOT / "outputs" / "pilot_scores_greedy.csv"
 df.to_csv(out, index=False)
 
 print("\nMean error scores by system and accent (higher = worse):")

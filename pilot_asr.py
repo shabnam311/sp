@@ -16,10 +16,12 @@ import numpy as np, pandas as pd, soundfile as sf, librosa
 from datasets import load_from_disk, Audio
 from faster_whisper import WhisperModel
 
+ROOT = Path(__file__).resolve().parent
+
 model_name = sys.argv[1]                                  # "small" or "large-v3"
 device = sys.argv[2] if len(sys.argv) > 2 else "cuda"     # "cuda" or "cpu"
 
-ds = load_from_disk("D:/sp/sdqa_dataset")
+ds = load_from_disk(str(ROOT / "sdqa_dataset"))
 random.seed(42)
 qids = sorted(random.sample(range(553), 9))
 print("pilot question ids:", qids)
@@ -78,7 +80,7 @@ for acc in ds.keys():
             seconds=round(time.time() - t0, 2)))
         print(acc, q, rows[-1]["hyp"])
 
-out = Path(f"D:/sp/outputs/pilot_asr_{model_name}_{device}_greedy.csv")
+out = ROOT / "outputs" / f"pilot_asr_{model_name}_{device}_greedy.csv"
 out.parent.mkdir(parents=True, exist_ok=True)
 pd.DataFrame(rows).to_csv(out, index=False)
 print("saved:", out)
