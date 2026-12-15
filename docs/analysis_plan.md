@@ -1,6 +1,6 @@
-# Pre-Specified Analysis Plan (`v1-frozen`)
+# Pre-Specified Analysis Plan
 
-**Status:** Frozen (`v1-frozen`, 15 December 2026)  
+**Status:** Frozen (15 December 2026)  
 **Dataset:** VoiceBench `sd-qa` (`hlt-lab/voicebench`, config `sd-qa`), 553 questions × 11 English varieties (`aus`, `gbr`, `ind_n`, `ind_s`, `irl`, `kenya`, `nga`, `nzl`, `phl`, `usa`, `zaf`), 6,083 utterances.
 
 ## 1. Research Questions (4-Page Priority Order)

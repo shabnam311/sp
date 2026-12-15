@@ -77,8 +77,8 @@ Frozen plan changed? (yes/no; if yes, tag a new version and say why): No (pre-fr
 ---
 
 Date: 2026-12-15
-Decision: Lock `mistral:7b` (`6577803aa9a0`, `Q4_K_M`) as primary judge, stop judge benchmarking (cancel `llama3.1:8b` pull, skip Gemini cross-check), separate the G3 100-item selection set from a fresh ~200-item uniform random PPI/RQ3 sample, and freeze `docs/analysis_plan.md` as `v1-frozen`.
+Decision: Lock `mistral:7b` (`6577803aa9a0`, `Q4_K_M`) as primary judge, stop judge benchmarking (cancel `llama3.1:8b` pull, skip Gemini cross-check), separate the G3 100-item selection set from a fresh ~200-item uniform random PPI/RQ3 sample, and freeze `docs/analysis_plan.md` before the full run.
 Alternatives considered: Pull and benchmark `llama3.1:8b` and Gemini API; reuse the 100 G3 items for PPI.
 Reason (with evidence or measurement): On `outputs/g3_pilot_100_gold.csv` (n=100), `mistral:7b` achieved `0.970` agreement (Wilson 95% CI `[0.915, 0.990]`), `kappa = 0.911` (`0.914` pre-rubric-edit, `outputs/g3/g3_eval_rubric_v2_local.csv` & `outputs/g3/g3_eval_mistral7b.csv`), and `0/30` exact-match false rejections—beating `phi4-mini` (`kappa = 0.794`, `outputs/g3/g3_eval_phi4mini.csv`) and `llama3.2:3b` (`kappa = 0.668` post-rubric, `0.544` pre-rubric). Reusing G3 items for PPI would violate i.i.d. / non-double-dipping assumptions.
-Affects (RQ / phase): Phase 1 freeze (`v1-frozen`), Phase 2–4 judging & RQ3/PPI.
-Frozen plan changed? (yes/no; if yes, tag a new version and say why): Frozen as `v1-frozen`.
+Affects (RQ / phase): Phase 1 freeze, Phase 2–4 judging & RQ3/PPI.
+Frozen plan changed? (yes/no; if yes, tag a new version and say why): Frozen prior to Phase 2.

@@ -23,7 +23,7 @@ README.md
 requirements.txt
 LICENSE
 docs/
-  analysis_plan.md        # Frozen analysis plan (tagged v1-frozen)
+  analysis_plan.md        # Frozen pre-run analysis plan
   decision_log.md         # Dated log of design and gate decisions
   rubric.md               # Human annotation & judge grading rubric
   data_check.md           # Alignment & SD-QA speaker metadata check
