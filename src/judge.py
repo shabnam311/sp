@@ -61,9 +61,9 @@ def parse_yes_no(raw: str) -> int | None:
 def main() -> None:
     root = Path(__file__).resolve().parent.parent
     parser = argparse.ArgumentParser()
-    parser.add_argument("--answers-input", default=str(root / "outputs" / "pilot_answers.parquet"))
+    parser.add_argument("--answers-input", default=str(root / "outputs" / "full_answers.parquet"))
     parser.add_argument("--prompt-file", default=str(root / "prompts" / "judge_prompt.txt"))
-    parser.add_argument("--output", default=str(root / "outputs" / "pilot_judgments.parquet"))
+    parser.add_argument("--output", default=str(root / "outputs" / "full_judgments.parquet"))
     parser.add_argument("--cache-db", default=str(root / "outputs" / "llm_cache.sqlite"))
     parser.add_argument("--provider", required=True, choices=[*PROVIDERS.keys(), "string_f1"])
     parser.add_argument("--model", default="token_f1_0.5")

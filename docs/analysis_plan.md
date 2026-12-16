@@ -17,9 +17,9 @@
   - Decoding: `language="en"`, greedy (`beam_size=1`, `temperature=0.0`), `condition_on_previous_text=False`.
   - **Main input condition:** Feed **raw ASR transcript text** directly to the answering LLMs (lowercased/punctuation-stripped text tested as an explicit ablation).
 - **Text normalization (for `WER`, `CER`, `KWE`, `SemDist-style`):** Whisper `EnglishTextNormalizer`.
-- **Answering LLMs (Ollama `0.40.22` GGUF, closed-book, text-only, `temperature=0`, `seed=42`, `num_predict=64`):**
-  - Primary: `qwen3:14b` (`500a1f067a9f`, 8.2B `Q4_K_M`, `think=False`).
-  - Second: `gemma3:12b` (`68ceab7e468a`, 3.9B `Q4_K_M`).
+- **Answering LLMs (Ollama GGUF, closed-book, text-only, `temperature=0`, `seed=42`, `num_predict=64`):**
+  - Primary: `qwen3:14b` (`bdbd181c33f2`, `Q4_K_M`, `think=False`).
+  - Second: `gemma3:12b` (`b92b218582c5`, `Q4_K_M`).
   - Prompt: `prompts/answer_prompt.txt` (`sha256: 65389877B7F2AB48806AF2054AED7776EF6A2E9D73A6B587E719BB02F1D98141`).
 - **Frozen Judge (Gate G3 winner, different family from Qwen and Gemma):**
   - Primary judge: `mistral:7b` (`6577803aa9a0`, 7.2B `Q4_K_M`, Mistral family).
@@ -34,7 +34,7 @@
   - `SemDist-style` (`1 - cos_sim` with `sentence-transformers/all-MiniLM-L6-v2` on CPU)
   - Auxiliary: `CER`
 - **Primary correctness definition:** Normalized exact-match short-circuit + `mistral:7b` Yes/No verdict (validated with human labels + PPI). Sensitivity reported across all three automatic variants: normalized `token_f1 >= 0.5`, normalized exact match, and normalized reference contained in answer.
-- **Consistency definition:** All-item semantic/judge equivalence (`speech_answer` vs `text_answer` across all 553 × 11 items), reported alongside normalized string equivalence and a clean-text **noise-floor control** (clean prompt answered twice under perturbed prompt order/seed).
+- **Consistency definition:** Normalized string match between `speech_answer` and `text_answer` across all 553 × 11 items, plus agreement of the two correctness verdicts (`T_correct == S_correct`), alongside a **surface-form control** (each clean question answered again lowercased and without punctuation).
 
 ## 4. Gate G3 & PPI Sampling Separation
 
@@ -43,14 +43,14 @@
 
 ## 5. Statistical Methods
 
-- **RQ1:** Item-level paired bootstrap CIs, McNemar paired tests vs `usa` with Holm correction across the 11 varieties, plus mediation-style decomposition conditioning on `WER`, `KWE`, and `SemDist-style`.
+- **RQ1:** Item-level paired bootstrap CIs, McNemar paired tests vs `usa` with Holm correction across the 10 comparisons against `usa`, plus mediation-style decomposition conditioning on `WER`, `KWE`, and `SemDist-style`.
 - **RQ3:** Uniform random human sample (~200 items) + inter-rater overlap (~100 items), per-accent exploratory judge error rates, and Prediction-Powered Inference (PPI) CIs.
 - **RQ2 (if full-run flip count suffices):** Mixed-effects logistic regression (`item` random intercept) on clean-text-correct items with `WER`/`KWE`/`SemDist-style`, `accent`, and `accent × error`.
 
 ## 6. Explicit Deviations from Draft Spec
 
 1. **ASR runtime & weights:** Uses `faster-whisper==1.2.1` CTranslate2 conversions (`Systran/faster-whisper-large-v3` and `Systran/faster-whisper-small`, `int8_float16`) instead of raw `openai/whisper-*` bf16/fp16 weights.
-2. **LLM quantization:** Uses Ollama `0.40.22` `Q4_K_M` GGUFs (`qwen3:14b`, `gemma3:12b`, `mistral:7b`) rather than HuggingFace bf16 checkpoints.
+2. **LLM quantization:** Uses Ollama `Q4_K_M` GGUFs (`qwen3:14b`, `gemma3:12b`, `mistral:7b`) rather than HuggingFace bf16 checkpoints.
 3. **SemDist-style encoder:** Uses `all-MiniLM-L6-v2` rather than the exact encoder in Kim et al. (Interspeech 2021).
 4. **KWE:** Content-lemma miss rate is our own auxiliary metric, labeled as ours.
 5. **Judge prompt:** `prompts/judge_prompt.txt` is adapted from VoiceBench's SD-QA prompt (with two grading-rule sentences covering TyDi-QA span truncation and partial dates).

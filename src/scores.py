@@ -93,8 +93,8 @@ def compute_scores(df: pd.DataFrame, ds_prompts: dict[int, str], ds_refs: dict[i
 def main() -> None:
     root = Path(__file__).resolve().parent.parent
     parser = argparse.ArgumentParser()
-    parser.add_argument("--input", default=str(root / "outputs" / "pilot_asr.parquet"))
-    parser.add_argument("--output", default=str(root / "outputs" / "pilot_scores.parquet"))
+    parser.add_argument("--input", default=str(root / "outputs" / "full_asr.parquet"))
+    parser.add_argument("--output", default=str(root / "outputs" / "full_scores.parquet"))
     parser.add_argument("--dataset-dir", default=str(root / "sdqa_dataset"))
     args = parser.parse_args()
 

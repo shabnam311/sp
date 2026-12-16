@@ -88,3 +88,12 @@ Decision: qwen3:14b (bdbd181c33f2) and gemma3:12b (b92b218582c5), think=False, Q
 Evidence (judge-correct /553): gemma3:12b 410, qwen3:14b 409, qwen3:8b 368, gemma3:4b 339.
 Reason: 14B beats 8B by ~11% and 12B beats 4B by ~21%, so more clean-correct items can flip under ASR. Different families. Chosen before any accent results. 70B not used (outside scope).
 Caveat: the judge was validated earlier on 8B/4B answers; re-checked on 20 sampled long answers (about 16/19 readable rows fine; judge lenient on partial dates and some near-misses, to be quantified in the Phase 3 human sample) and covered again in the Phase 3 human sample.
+
+---
+
+Date: 2026-12-16
+Decision: Apply six pre-run fixes before Phase 2: (1) update `docs/analysis_plan.md` §2 to final model digests (`bdbd181c33f2`, `b92b218582c5`) and remove stale 8B/4B sizes; (2) replace repeated-prompt noise-floor control with a lowercased, punctuation-stripped surface-form control (`--skip-surface-control` to disable in `src/answer.py`); (3) define consistency as normalized string match plus agreement of correctness verdicts; (4) fix Holm correction count to 10 comparisons vs `usa`; (5) read `OLLAMA_HOST` dynamically in `src/answer.py`; (6) switch `src/` script defaults to `full_*` outputs and document Phase 2 commands in `README.md`.
+Alternatives considered: Keep pilot defaults and hardcoded port `11435`; repeat identical clean prompts despite SQLite prompt-hash caching.
+Reason (with evidence or measurement): Prompt-hash caching makes identical-prompt repeats return zero variance; a surface-form control directly isolates casing/punctuation sensitivity from ASR lexical errors. Reading `OLLAMA_HOST` avoids port mismatches between laptop (`11434`) and server (`11435`).
+Affects (RQ / phase): Phase 2 full run and Phase 4 analysis.
+Frozen plan changed? (yes/no; if yes, tag a new version and say why): Yes (pre-run corrections prior to Phase 2 execution).

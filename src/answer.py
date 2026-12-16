@@ -9,7 +9,9 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import sqlite3
+import string
 import time
 from pathlib import Path
 
@@ -19,13 +21,20 @@ from datasets import load_from_disk
 from tqdm import tqdm
 
 
+def _ollama_chat_url() -> str:
+    host = os.environ.get("OLLAMA_HOST", "http://127.0.0.1:11434").strip().rstrip("/")
+    if not host.startswith(("http://", "https://")):
+        host = f"http://{host}"
+    return f"{host}/api/chat"
+
+
 PROVIDERS = {
     "openai": "https://api.openai.com/v1/chat/completions",
     "openrouter": "https://openrouter.ai/api/v1/chat/completions",
     "groq": "https://api.groq.com/openai/v1/chat/completions",
     "deepseek": "https://api.deepseek.com/v1/chat/completions",
     "gemini": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
-    "ollama": "http://127.0.0.1:11435/api/chat",
+    "ollama": _ollama_chat_url(),
     "anthropic": "https://api.anthropic.com/v1/messages",
 }
 
@@ -108,7 +117,7 @@ def call_chat(
     seed: int = 42,
 ) -> dict:
     """Call an LLM chat endpoint with retries and return response + token counts + latency."""
-    url = PROVIDERS[provider]
+    url = _ollama_chat_url() if provider == "ollama" else PROVIDERS[provider]
     for attempt in range(max_retries):
         t0 = time.time()
         try:
@@ -232,9 +241,20 @@ def resolve_api_key(provider: str, explicit_key: str | None = None) -> str | Non
     return val
 
 
-def build_answer_jobs(asr_df: pd.DataFrame, ds_prompts: dict[int, str], ds_refs: dict[int, str]) -> list[dict]:
+def strip_surface_form(text: str) -> str:
+    s = "".join(ch for ch in str(text).lower() if ch not in string.punctuation)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def build_answer_jobs(
+    asr_df: pd.DataFrame,
+    ds_prompts: dict[int, str],
+    ds_refs: dict[int, str],
+    include_surface_control: bool = True,
+) -> list[dict]:
     jobs = []
-    for q in sorted(asr_df["qid"].unique().tolist()):
+    unique_qids = sorted(asr_df["qid"].unique().tolist())
+    for q in unique_qids:
         q = int(q)
         jobs.append(
             {
@@ -247,6 +267,20 @@ def build_answer_jobs(asr_df: pd.DataFrame, ds_prompts: dict[int, str], ds_refs:
                 "reference": ds_refs[q],
             }
         )
+    if include_surface_control:
+        for q in unique_qids:
+            q = int(q)
+            jobs.append(
+                {
+                    "input_type": "text_surface",
+                    "accent": "text_surface",
+                    "qid": q,
+                    "asr_system": "gold_text_lower_nopunct",
+                    "question_text": strip_surface_form(ds_prompts[q]),
+                    "gold_prompt": ds_prompts[q],
+                    "reference": ds_refs[q],
+                }
+            )
     for _, row in asr_df.iterrows():
         q = int(row["qid"])
         jobs.append(
@@ -266,16 +300,17 @@ def build_answer_jobs(asr_df: pd.DataFrame, ds_prompts: dict[int, str], ds_refs:
 def main() -> None:
     root = Path(__file__).resolve().parent.parent
     parser = argparse.ArgumentParser()
-    parser.add_argument("--asr-input", default=str(root / "outputs" / "pilot_asr.parquet"))
+    parser.add_argument("--asr-input", default=str(root / "outputs" / "full_asr.parquet"))
     parser.add_argument("--dataset-dir", default=str(root / "sdqa_dataset"))
     parser.add_argument("--prompt-file", default=str(root / "prompts" / "answer_prompt.txt"))
-    parser.add_argument("--output", default=str(root / "outputs" / "pilot_answers.parquet"))
+    parser.add_argument("--output", default=str(root / "outputs" / "full_answers.parquet"))
     parser.add_argument("--cache-db", default=str(root / "outputs" / "llm_cache.sqlite"))
     parser.add_argument("--provider", required=True, choices=list(PROVIDERS.keys()))
     parser.add_argument("--model", required=True)
     parser.add_argument("--answerer-name", default=None)
     parser.add_argument("--max-tokens", type=int, default=64)
     parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument("--skip-surface-control", action="store_true")
     parser.add_argument("--append", action="store_true")
     args = parser.parse_args()
 
@@ -286,7 +321,12 @@ def main() -> None:
     ds_prompts = {i: p for i, p in enumerate(usa["prompt"])}
     ds_refs = {i: r for i, r in enumerate(usa["reference"])}
 
-    jobs = build_answer_jobs(asr_df, ds_prompts, ds_refs)
+    jobs = build_answer_jobs(
+        asr_df,
+        ds_prompts,
+        ds_refs,
+        include_surface_control=not args.skip_surface_control,
+    )
     cache = ResponseCache(args.cache_db)
     api_key = resolve_api_key(args.provider)
     answerer_id = args.answerer_name or f"{args.provider}:{args.model}"
