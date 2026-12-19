@@ -97,3 +97,10 @@ Alternatives considered: Keep pilot defaults and hardcoded port `11435`; repeat 
 Reason (with evidence or measurement): Prompt-hash caching makes identical-prompt repeats return zero variance; a surface-form control directly isolates casing/punctuation sensitivity from ASR lexical errors. Reading `OLLAMA_HOST` avoids port mismatches between laptop (`11434`) and server (`11435`).
 Affects (RQ / phase): Phase 2 full run and Phase 4 analysis.
 Frozen plan changed? (yes/no; if yes, tag a new version and say why): Yes (pre-run corrections prior to Phase 2 execution).
+
+Date: 2026-12-19
+Decision: Phase 2 full run completed (6 steps, 17:51-19:07 IST): Whisper small + large-v3 on 6,083 clips, scores, answers from qwen3:14b and gemma3:12b, mistral:7b judge, string-F1 judgments. Outputs: outputs/full_*.parquet.
+Alternatives considered: none (ran the frozen README commands unchanged).
+Reason (with evidence or measurement): 26,544 judgments saved (judge acc 0.635 and string-F1 acc 0.493 pooled over all rows, not an accent-level result). Row counts and duplicate checks are still to be verified before analysis.
+Affects (RQ / phase): Phase 2 to Phase 3
+Frozen plan changed? (no)
