@@ -104,3 +104,16 @@ Alternatives considered: none (ran the frozen README commands unchanged).
 Reason (with evidence or measurement): 26,544 judgments saved (judge acc 0.635 and string-F1 acc 0.493 pooled over all rows, not an accent-level result). Row counts and duplicate checks are still to be verified before analysis.
 Affects (RQ / phase): Phase 2 to Phase 3
 Frozen plan changed? (no)
+
+Date: 2026-12-22
+Decision: v2 pre-specification (metric validity analysis), written before any per-accent result was viewed. Only pooled counts were seen (flips by ASR x answerer, flip rate by has-word-error, surface control).
+Outcome: flip = oracle-correct (mistral verdict) and ASR-answer-incorrect. Unit: (qid, accent, asr_system, answerer). Reverse flips reported, not part of the outcome.
+Metric (name provisional): causal flip risk (CFR). Align each transcript to the clean question (jiwer); type each error span (question word, named entity, number/date, other content word, function word, insertion, deletion; spaCy on the reference). For each span, put only that error into the clean question and re-ask; w_type = flip rate of that type minus the primary noise floor. CFR = 1 - product(1 - w_type) over the transcript's errors. Weights are fitted on training folds only.
+Noise floor: primary = flip rate on transcripts with no word error; the lowercased/no-punctuation control is reported as an upper bound.
+Baselines: WER (capped at 1), KWE, SemDist, and a logistic combination of the three.
+Evaluation: AUROC, Brier, calibration error, likelihood-ratio test of each metric against WER alone. 5-fold CV grouped by qid. Transfer: fit on (qwen3:14b, small), test on (gemma3:12b, large-v3), and the reverse.
+Accent validity: per-accent AUROC and calibration for every metric; mixed-effects logistic model with a qid random intercept and an accent x metric interaction; Holm correction over 10 comparisons vs usa; cluster bootstrap by qid.
+Sensitivity: drop the 2 empty small transcripts (ind_s 423, kenya 338); repeat with f1_correct and ref_in_answer as the correctness definition.
+Frozen plan changed? (v1 unchanged; this is an addition, tag v2-prespec)
+
+Correction (2026-12-22): the entry above says "Runtime: Ollama on A100". The hardware was NVIDIA RTX 6000 Ada Generation (48 GB); see docs/run_manifest_phase2.md. Results are unaffected.
